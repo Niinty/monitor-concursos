@@ -1,15 +1,15 @@
 {
  "versao": "1.0",
- "gerado_em": "2026-11-30T12:54:09.026422-03:00",
- "execucoes": 2,
+ "gerado_em": "2026-11-30T13:02:56.520469-03:00",
+ "execucoes": 3,
  "ultima_execucao": {
-  "quando": "2026-11-30T12:54:09.022144-03:00",
+  "quando": "2026-11-30T13:02:56.513661-03:00",
   "gatilho": "push",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
-  "notificados": 5,
-  "duracao_s": 25
+  "notificados": 0,
+  "duracao_s": 22
  },
  "fontes": [
   {
@@ -25,16 +25,16 @@
    "nome": "Google Notícias",
    "tipo": "google_news",
    "status": "ok",
-   "ultimo_ok": "2026-11-30T12:53:56.503182-03:00",
+   "ultimo_ok": "2026-11-30T13:02:47.456334-03:00",
    "erro": null,
-   "itens": 291,
+   "itens": 346,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Sudeste (MG)",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-11-30T12:53:57.196466-03:00",
+   "ultimo_ok": "2026-11-30T13:02:48.340571-03:00",
    "erro": null,
    "itens": 348,
    "falhas_seguidas": 0
@@ -43,7 +43,7 @@
    "nome": "PCI Concursos — Nacional",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-11-30T12:53:57.257639-03:00",
+   "ultimo_ok": "2026-11-30T13:02:48.452094-03:00",
    "erro": null,
    "itens": 36,
    "falhas_seguidas": 0
@@ -52,7 +52,7 @@
    "nome": "Estratégia Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-11-30T12:53:57.743117-03:00",
+   "ultimo_ok": "2026-11-30T13:02:48.813102-03:00",
    "erro": null,
    "itens": 10,
    "falhas_seguidas": 0
@@ -61,7 +61,7 @@
    "nome": "Gran Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-11-30T12:54:00.282437-03:00",
+   "ultimo_ok": "2026-11-30T13:02:51.342664-03:00",
    "erro": null,
    "itens": 30,
    "falhas_seguidas": 0
@@ -70,7 +70,7 @@
    "nome": "UFMG — página de concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-11-30T12:54:01.659177-03:00",
+   "ultimo_ok": "2026-11-30T13:02:53.156949-03:00",
    "erro": null,
    "itens": 85,
    "falhas_seguidas": 0
@@ -79,7 +79,7 @@
    "nome": "CEFET-MG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-11-30T12:54:02.454306-03:00",
+   "ultimo_ok": "2026-11-30T13:02:54.128978-03:00",
    "erro": null,
    "itens": 5,
    "falhas_seguidas": 0
@@ -88,7 +88,7 @@
    "nome": "IFMG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-11-30T12:54:03.444533-03:00",
+   "ultimo_ok": "2026-11-30T13:02:55.380709-03:00",
    "erro": null,
    "itens": 6,
    "falhas_seguidas": 0
@@ -97,7 +97,7 @@
    "nome": "TRT-3 — concursos de servidores",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-11-30T12:54:03.661476-03:00",
+   "ultimo_ok": "2026-11-30T13:02:56.512219-03:00",
    "erro": null,
    "itens": 15,
    "falhas_seguidas": 0
@@ -114,6 +114,176 @@
  ],
  "itens": [
   {
+   "id": "10f1945f56d2d3ef",
+   "titulo": "Concurso TCU apenas para mulheres está em estudo",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWU5veENMbFphTEE1d1N2blFZZFF3bk1vbERVZGN4VlRrd3RMVWlmY1ZVU0hOX1RxenFsMF9hXzRSZHdIaDdBNGM2dl9kV2EyeUh5c3dmd3plVmQ1TDRjTDVWV09zMGlkUDh6TUVIUFlISmlzM1BsbjExZ0t0QWp0ZEx3OEFKTERHUm9rVWdPZw?oc=5",
+   "data": "2026-11-23T06:31:00-03:00",
+   "encontrado_em": "2026-11-30T13:02:47.502356-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Degrau Cultural",
+   "orgao": "CGU / TCU",
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "8252d459b6701243",
+   "titulo": "Concurso IBGE 2026: inscrições prorrogadas para 27 mil vagas; 67 localidades não tinham inscritos",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQckpFcm5yMU1YQVduTlJCeENRUmh1Yk1uYlY0OFo0N0lRaVJDZGJZME1OYS00UVdNUWlGQk5kbVFuaXE5N0lHQmNwLUs3OFJLS1Vta1huZXRIV2FlUEREeG9wS3ZCREpxSGwzWUE5N3VDTmtyWF93RERVLVNCSlFCQ2RVbVhvaUVUU2NtN0VPNmszNko0bTdGVWE3dV9WSHlvR1psc0RXSFNvYnIybjMwUWNtQm96ZEdYbF9FbE1DRm5sVTFhRVFxc29n?oc=5",
+   "data": "2026-11-26T16:22:18-03:00",
+   "encontrado_em": "2026-11-30T13:02:47.492997-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Proximos Concursos",
+   "orgao": "IBGE",
+   "local": "nacional",
+   "fase": "aberto",
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "notícia não é de agora"
+  },
+  {
+   "id": "4accdf6ec198bb7a",
+   "titulo": "Concurso PRF: estudo prevê 511 vagas em 2027",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGbTdXendVNGF2X0IzQlBvcmtoZXlVejVVYllhQVBkQkV5eV9BNGFyVTZFa0trYzE1LVUtWWFjbXNEWDdFN3RYbDJvRWZYczl3QlB2SmVtZkJBZzFlWXoyUFBFV2ZYbkFFSFhfR1U4VzJLRUE?oc=5",
+   "data": "2026-11-24T17:15:35-03:00",
+   "encontrado_em": "2026-11-30T13:02:47.488215-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Monster Concursos",
+   "orgao": "PRF",
+   "local": "nacional",
+   "fase": "previsto",
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "2d32ed24b3d26068",
+   "titulo": "Concurso PRF: quantas nomeações já foram feitas e o que esperar?",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNS3U5aFFIQzBIUklmVXBFcV80REREdE1Rai0yVlVBSTBsbm9uRUItdXlSRW5SeTFwNDZUaWlvRmo0aVZYS0YxMi03Z2gyZkJEQk5td0JSVGs2akZabENBOUhZNjhvbFlSdVpXdDI2VTd6U1dYLXFSZDhYUFQzNUpYNw?oc=5",
+   "data": "2026-11-24T11:52:00-03:00",
+   "encontrado_em": "2026-11-30T13:02:47.481522-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Blog Gran Cursos Online",
+   "orgao": "PRF",
+   "local": "nacional",
+   "fase": "andamento",
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "c2abc5523c294379",
+   "titulo": "CPNU: Esther Dweck prevê possibilidade de vagas adicionais",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcDF4NHJaVlhOMm8zbndELVJZYXVKUEVOVG1ZbGUzYzU5WWI1REhjWXdiODV3Mm5qNUtVZjNEaDlhcVVmZ1F5d1hFcWJzdWkxMzlveGFlNVgtODIwdW5oMzBCR1BvZ1RKV0FLak13U0JEVlk0M2JIOVFQLWpLWE5MQ3dpUlRmem9YZF9xbWtiN29yNWVoOG82d05zYnR4bzjSAaQBQVVfeXFMTjlVRkVnMHkzSW1JbWxTNmQ1MU82Yy12WnNnc0NleWdDUnozMWkyY2FWa0ZxVWI5dktfLUwzWHA1X2l3RUpYdHMtWWJNemM5Y3NYSnlEMHFMM1p1QjZEUmRBZWJYdUdvX0VESHRsa1lNS1FiMEhvbFJmNmI5SE1wWWpvUjVEY2hHOVM4ZlpsTGxaRktFa1ZQeXo1elFNQmVjS2VSX0M?oc=5",
+   "data": "2026-11-23T09:23:26-03:00",
+   "encontrado_em": "2026-11-30T13:02:47.476387-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Estratégia Concursos",
+   "orgao": "CNU (Concurso Nacional Unificado)",
+   "local": "nacional",
+   "fase": "previsto",
+   "minha_area": false,
+   "favorito": "CNU",
+   "notificado": false,
+   "obs": "notícia não é de agora"
+  },
+  {
+   "id": "1c1d642ef460ccb2",
+   "titulo": "CNU 2025: governo republica edital com novas listas de espera",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaFVnaU5DaGkzVmViOHpsTUYzWUpFdTNjX3lkOHRUOWJ4ZUdvZENBdWRtcVluc3pOUk9KSFBiVEpmdXN4VXZndTZacGowcE42aWJMaVFKZy1EVFdFZlRlYUFRbndPRS1RWmlFZlBRSzVEZUctSEJTQVJ2Smp4QzlvUFFrOGlBUG8tR3BEbHg2Q0c2WTZTakF2NlRBWF9tcHl0NmVzelFwVERHX3F2RUHSAa4BQVVfeXFMTTJxMjhTdmVNWEJKc1BoV3dxU2NTa1JQQzAtV1ZBdkxDTlVBbGV2bVhJOWctanZ3U2M1bDVOTFVYelhPYWpnRWxVQXkyUWxXWm9Pdi1TTThfQkxOTnFGSFFPMjJhYkYwRC04d09uXzdvM3NHai03a1NUMlVBVWVCUFBPdW5TSXBOMFRCaTNWd09JSUcwc0pibzYwdWNzdklmemJWTWt1dE4tWHpGZ3l3?oc=5",
+   "data": "2026-11-18T05:00:00-03:00",
+   "encontrado_em": "2026-11-30T13:02:47.473627-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "diariodigital.com.br",
+   "orgao": "CNU (Concurso Nacional Unificado)",
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "favorito": "CNU",
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "798cc813f811756d",
+   "titulo": "Ministério da Saúde abre 300 vagas temporárias com salários de até R$ 10,3 mil e oportunidades em BH",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNG0xdWJzbzk5VnRsaldqc280bWtyWTI5b2NTU3lsZ3ROZ1owWTQzVk9IS3JqOG9ZbUNyR3FoTURtRUFtbVhwbmxaOTliNWlnaGtGRjRXbF91dlZaWlZFd0VIX1ZXUHdOZDctMGJKQ1JJMWlqVFdhSERNRkROTlJCZUs0YjZZMExvNTFDNWFqN2N5MHQxUlEtaVNBRDFVdUs5alo2US1IamhzZEstS2ZUbFNzTkV4bU5RTGk1dWNEeVltcFFIU2ZrMHNIQnVtbmlmMzBiNW5qNGQ?oc=5",
+   "data": "2026-11-16T14:55:00-03:00",
+   "encontrado_em": "2026-11-30T13:02:47.467891-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Mais Minas",
+   "orgao": "Ministérios (federal)",
+   "local": "bh",
+   "fase": "aberto",
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "notícia não é de agora"
+  },
+  {
+   "id": "c24bcf9487be7541",
+   "titulo": "Edital CRF MG publicado: 6 vagas e 204 de reserva",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaWYwM080d0dFd3pWMWpoejFXMERIMTJBdU5OVDdXWmNncTlwZ1ZPTm1ncE9Ycjk2aEd5TDJHenZDUHA3ODd1d3lNSURTeWl0V25ZQThVX1I0UFB0UGtJYk1BVWljTEhpbFM5M18wRzJsZmFmdlVlU3FJUHotN2NscWR0Y3MwOUw1RWYzTTc1TFIxRjRDUE01ejVDeHdSRktsenVpUw?oc=5",
+   "data": "2026-11-27T08:23:06-03:00",
+   "encontrado_em": "2026-11-30T13:02:47.464621-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Nova Concursos",
+   "orgao": "Conselho profissional (autarquia federal)",
+   "local": "mg",
+   "fase": null,
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "2465d01bc6849747",
+   "titulo": "Edital CRF MG publicado! 6 vagas + 204 CR e inscrições abertas",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaEFoSkdYdDJVT21YUG45dUZsNllndFFtYm96Z1VPbTA3VkNTdUxWYVhwaEpYZ0VXak1waWh5RjZlaUNxX0NGTU01VmxnYkJYWUxoSGNxYl91RHFMSGNvTWlBcU9NOE9kNVFIOGg3U2picU5IOFkxOGtMdF9GVjEydg?oc=5",
+   "data": "2026-11-26T04:24:58-03:00",
+   "encontrado_em": "2026-11-30T13:02:47.462061-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Blog Gran Cursos Online",
+   "orgao": "Conselho profissional (autarquia federal)",
+   "local": "mg",
+   "fase": "aberto",
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "notícia não é de agora"
+  },
+  {
+   "id": "049172dea58096d8",
+   "titulo": "Concurso CRF-MG abre 210 vagas com salários de até R$ 8,8 mil",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRnh0TU5BTDI4aDhBTWtxX2RpVi0xMHVmQm9kMlNnVUpYQmI0azFacDlZbEl2cm9UdURpVWNzNWxSUzhOcnVzaUxTY2RwaEhHaklpVXVVTGxCeFRkVExfUVVUbEhUZ0lyV2FSajlzbWxwSXdkdmgyWGcwRHA0LVBZajkzbHVxcnRNaWZjN3pZZmsxMFBpQlJnbUtkTC1oaDlQZWJPY3hVZjdhV1RwVG1JUjBISmhYQQ?oc=5",
+   "data": "2026-11-26T10:35:19-03:00",
+   "encontrado_em": "2026-11-30T13:02:47.459167-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "TV Sim Brasil",
+   "orgao": "Conselho profissional (autarquia federal)",
+   "local": "mg",
+   "fase": "aberto",
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "notícia não é de agora"
+  },
+  {
    "id": "585000ead10d5d33",
    "titulo": "Local de prova do concurso CGU 2026: veja como consultar",
    "resumo": "",
@@ -126,6 +296,7 @@
    "local": "nacional",
    "fase": "andamento",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "fase não avisada"
   },
@@ -142,6 +313,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "fase não avisada"
   },
@@ -158,6 +330,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "fase não avisada"
   },
@@ -174,6 +347,7 @@
    "local": "nacional",
    "fase": "aberto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "mesmo órgão já avisado há pouco"
   },
@@ -190,6 +364,7 @@
    "local": "nacional",
    "fase": "aberto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "mesmo órgão já avisado há pouco"
   },
@@ -206,6 +381,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "fase não avisada"
   },
@@ -222,6 +398,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "fase não avisada"
   },
@@ -238,6 +415,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": true,
    "obs": ""
   },
@@ -254,6 +432,7 @@
    "local": "nacional",
    "fase": "aberto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "mesmo órgão já avisado há pouco"
   },
@@ -270,6 +449,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": true,
    "obs": ""
   },
@@ -286,6 +466,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": true,
    "obs": ""
   },
@@ -302,6 +483,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "fase não avisada"
   },
@@ -318,6 +500,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "fase não avisada"
   },
@@ -334,6 +517,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "fase não avisada"
   },
@@ -350,6 +534,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "fase não avisada"
   },
@@ -366,6 +551,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "fase não avisada"
   },
@@ -382,6 +568,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": true,
    "obs": ""
   },
@@ -398,6 +585,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "fase não avisada"
   },
@@ -414,6 +602,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": true,
    "obs": ""
   },
@@ -430,6 +619,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "fase não avisada"
   },
@@ -446,6 +636,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "fase não avisada"
   },
@@ -462,6 +653,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "fase não avisada"
   },
@@ -478,6 +670,7 @@
    "local": "nacional",
    "fase": "aberto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "mesmo órgão já avisado há pouco"
   },
@@ -494,6 +687,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "fase não avisada"
   },
@@ -510,6 +704,7 @@
    "local": "nacional",
    "fase": "aberto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "mesmo órgão já avisado há pouco"
   },
@@ -526,6 +721,7 @@
    "local": "mg",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -542,6 +738,7 @@
    "local": "nacional",
    "fase": "andamento",
    "minha_area": false,
+   "favorito": "CNU",
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -558,6 +755,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": "CNU",
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -574,6 +772,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -590,6 +789,7 @@
    "local": "nacional",
    "fase": "aberto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -606,6 +806,7 @@
    "local": "nacional",
    "fase": "aberto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -622,6 +823,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -638,6 +840,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -654,6 +857,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -670,6 +874,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -686,6 +891,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -702,6 +908,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -718,6 +925,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -734,6 +942,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -750,6 +959,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -766,6 +976,7 @@
    "local": "nacional",
    "fase": "andamento",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -782,6 +993,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -798,6 +1010,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -814,6 +1027,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -830,6 +1044,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -846,6 +1061,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -862,6 +1078,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -878,6 +1095,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -894,6 +1112,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -910,6 +1129,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -926,6 +1146,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -942,6 +1163,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -958,6 +1180,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -974,6 +1197,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -990,6 +1214,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1006,6 +1231,7 @@
    "local": "nacional",
    "fase": "andamento",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1022,6 +1248,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1038,6 +1265,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1054,6 +1282,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1070,6 +1299,7 @@
    "local": "nacional",
    "fase": "andamento",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1086,6 +1316,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1102,6 +1333,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1118,6 +1350,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1134,6 +1367,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1150,6 +1384,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1166,6 +1401,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1182,6 +1418,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1198,6 +1435,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1214,6 +1452,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1230,6 +1469,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1246,6 +1486,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1262,6 +1503,7 @@
    "local": "nacional",
    "fase": "aberto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1278,6 +1520,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1294,6 +1537,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1310,6 +1554,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1326,6 +1571,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1342,6 +1588,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1358,6 +1605,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1374,6 +1622,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1390,6 +1639,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1406,6 +1656,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1422,6 +1673,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1438,6 +1690,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1454,6 +1707,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1470,6 +1724,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1486,6 +1741,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1502,6 +1758,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1518,6 +1775,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1534,6 +1792,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1550,6 +1809,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1566,6 +1826,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1582,6 +1843,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1598,6 +1860,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1614,6 +1877,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1630,6 +1894,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1646,6 +1911,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1662,6 +1928,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1678,6 +1945,7 @@
    "local": "nacional",
    "fase": "andamento",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1694,6 +1962,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1710,6 +1979,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1726,6 +1996,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1742,6 +2013,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1758,6 +2030,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1774,6 +2047,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1790,6 +2064,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1806,6 +2081,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1822,6 +2098,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1838,6 +2115,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1854,6 +2132,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1870,6 +2149,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1886,6 +2166,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1902,6 +2183,7 @@
    "local": "nacional",
    "fase": "aberto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1918,6 +2200,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1934,6 +2217,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1950,6 +2234,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1966,6 +2251,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1982,6 +2268,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -1998,6 +2285,7 @@
    "local": "nacional",
    "fase": "aberto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2014,6 +2302,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2030,6 +2319,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2046,6 +2336,7 @@
    "local": "nacional",
    "fase": "aberto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2062,6 +2353,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2078,6 +2370,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2094,6 +2387,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2110,6 +2404,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2126,6 +2421,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2142,6 +2438,7 @@
    "local": "nacional",
    "fase": "andamento",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2158,6 +2455,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2174,6 +2472,7 @@
    "local": "nacional",
    "fase": "aberto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2190,6 +2489,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2206,6 +2506,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2222,6 +2523,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2238,6 +2540,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2254,6 +2557,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2270,6 +2574,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2286,6 +2591,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2302,6 +2608,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2318,6 +2625,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2334,6 +2642,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2350,6 +2659,7 @@
    "local": "nacional",
    "fase": "aberto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2366,6 +2676,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2382,6 +2693,7 @@
    "local": "nacional",
    "fase": "aberto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2398,6 +2710,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2414,6 +2727,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2430,6 +2744,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2446,6 +2761,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2462,6 +2778,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2478,6 +2795,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2494,6 +2812,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2510,6 +2829,7 @@
    "local": "nacional",
    "fase": "aberto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2526,6 +2846,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2542,6 +2863,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2558,6 +2880,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2574,6 +2897,7 @@
    "local": "nacional",
    "fase": "aberto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2590,6 +2914,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2606,6 +2931,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2622,6 +2948,7 @@
    "local": "nacional",
    "fase": "aberto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2638,6 +2965,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2654,6 +2982,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": "CNU",
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2670,6 +2999,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": "CNU",
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2686,6 +3016,7 @@
    "local": "bh",
    "fase": null,
    "minha_area": false,
+   "favorito": "UFMG",
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2702,6 +3033,7 @@
    "local": "nacional",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2718,6 +3050,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2734,6 +3067,7 @@
    "local": "bh",
    "fase": null,
    "minha_area": false,
+   "favorito": "TRT-3",
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2750,6 +3084,7 @@
    "local": "bh",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": "TRT-3",
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2766,6 +3101,7 @@
    "local": "bh",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": "TRT-3",
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2782,6 +3118,7 @@
    "local": "bh",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": "TRT-3",
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2798,6 +3135,7 @@
    "local": "bh",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": "TRT-3",
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2814,6 +3152,7 @@
    "local": "bh",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": "TRT-3",
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2830,6 +3169,7 @@
    "local": "bh",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": "TRT-3",
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2846,6 +3186,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2862,6 +3203,7 @@
    "local": "mg",
    "fase": "aberto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2878,6 +3220,7 @@
    "local": "mg",
    "fase": "aberto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2894,6 +3237,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2910,6 +3254,7 @@
    "local": "mg",
    "fase": null,
    "minha_area": true,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2926,6 +3271,7 @@
    "local": "mg",
    "fase": "aberto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2942,6 +3288,7 @@
    "local": "nacional",
    "fase": "aberto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2958,6 +3305,7 @@
    "local": "bh",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": "TRT-3",
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2974,6 +3322,7 @@
    "local": "nacional",
    "fase": "aberto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -2990,6 +3339,7 @@
    "local": "bh",
    "fase": null,
    "minha_area": false,
+   "favorito": "TRT-3",
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -3006,6 +3356,7 @@
    "local": "mg",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -3022,6 +3373,7 @@
    "local": "mg",
    "fase": "aberto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -3038,6 +3390,7 @@
    "local": "mg",
    "fase": "aberto",
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -3054,6 +3407,7 @@
    "local": "nacional",
    "fase": null,
    "minha_area": false,
+   "favorito": null,
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   },
@@ -3070,6 +3424,7 @@
    "local": "bh",
    "fase": "previsto",
    "minha_area": false,
+   "favorito": "TRT-3",
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte"
   }

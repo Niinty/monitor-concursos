@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 2,
+ "execucoes": 3,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -440,9 +440,259 @@
   "0e46aad7c6c720b4": "2026-11-30T12:53:56.627987-03:00",
   "e22164636b71a842": "2026-11-30T12:53:56.627987-03:00",
   "585000ead10d5d33": "2026-11-30T12:53:56.640042-03:00",
-  "47c4715b910e4331": "2026-11-30T12:53:56.640042-03:00"
+  "47c4715b910e4331": "2026-11-30T12:53:56.640042-03:00",
+  "049172dea58096d8": "2026-11-30T13:02:47.461648-03:00",
+  "5a1686e2cdc10d92": "2026-11-30T13:02:47.461648-03:00",
+  "2465d01bc6849747": "2026-11-30T13:02:47.464412-03:00",
+  "3fbee4ba8cc40ce2": "2026-11-30T13:02:47.464412-03:00",
+  "c24bcf9487be7541": "2026-11-30T13:02:47.466752-03:00",
+  "310d53575acc799a": "2026-11-30T13:02:47.466752-03:00",
+  "798cc813f811756d": "2026-11-30T13:02:47.470734-03:00",
+  "18f6b3263c073fe3": "2026-11-30T13:02:47.470734-03:00",
+  "1c1d642ef460ccb2": "2026-11-30T13:02:47.475891-03:00",
+  "65d618e2d534b0c0": "2026-11-30T13:02:47.475891-03:00",
+  "c2abc5523c294379": "2026-11-30T13:02:47.478629-03:00",
+  "278660081cb43dd5": "2026-11-30T13:02:47.478629-03:00",
+  "2d32ed24b3d26068": "2026-11-30T13:02:47.483932-03:00",
+  "e1ae1e56023de6a7": "2026-11-30T13:02:47.483932-03:00",
+  "4accdf6ec198bb7a": "2026-11-30T13:02:47.490370-03:00",
+  "64aead427ba88df4": "2026-11-30T13:02:47.490370-03:00",
+  "8252d459b6701243": "2026-11-30T13:02:47.495805-03:00",
+  "53c0bd1565a69dac": "2026-11-30T13:02:47.495805-03:00",
+  "10f1945f56d2d3ef": "2026-11-30T13:02:47.504590-03:00",
+  "adea87067ef08186": "2026-11-30T13:02:47.504590-03:00"
  },
  "historico": [
+  {
+   "id": "10f1945f56d2d3ef",
+   "titulo": "Concurso TCU apenas para mulheres está em estudo",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWU5veENMbFphTEE1d1N2blFZZFF3bk1vbERVZGN4VlRrd3RMVWlmY1ZVU0hOX1RxenFsMF9hXzRSZHdIaDdBNGM2dl9kV2EyeUh5c3dmd3plVmQ1TDRjTDVWV09zMGlkUDh6TUVIUFlISmlzM1BsbjExZ0t0QWp0ZEx3OEFKTERHUm9rVWdPZw?oc=5",
+   "data": "2026-11-23T06:31:00-03:00",
+   "encontrado_em": "2026-11-30T13:02:47.502356-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Degrau Cultural",
+   "orgao": "CGU / TCU",
+   "orgaos": [
+    "CGU / TCU"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "tcu",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "8252d459b6701243",
+   "titulo": "Concurso IBGE 2026: inscrições prorrogadas para 27 mil vagas; 67 localidades não tinham inscritos",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQckpFcm5yMU1YQVduTlJCeENRUmh1Yk1uYlY0OFo0N0lRaVJDZGJZME1OYS00UVdNUWlGQk5kbVFuaXE5N0lHQmNwLUs3OFJLS1Vta1huZXRIV2FlUEREeG9wS3ZCREpxSGwzWUE5N3VDTmtyWF93RERVLVNCSlFCQ2RVbVhvaUVUU2NtN0VPNmszNko0bTdGVWE3dV9WSHlvR1psc0RXSFNvYnIybjMwUWNtQm96ZEdYbF9FbE1DRm5sVTFhRVFxc29n?oc=5",
+   "data": "2026-11-26T16:22:18-03:00",
+   "encontrado_em": "2026-11-30T13:02:47.492997-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Proximos Concursos",
+   "orgao": "IBGE",
+   "orgaos": [
+    "IBGE"
+   ],
+   "local": "nacional",
+   "fase": "aberto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "notícia não é de agora"
+  },
+  {
+   "id": "4accdf6ec198bb7a",
+   "titulo": "Concurso PRF: estudo prevê 511 vagas em 2027",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGbTdXendVNGF2X0IzQlBvcmtoZXlVejVVYllhQVBkQkV5eV9BNGFyVTZFa0trYzE1LVUtWWFjbXNEWDdFN3RYbDJvRWZYczl3QlB2SmVtZkJBZzFlWXoyUFBFV2ZYbkFFSFhfR1U4VzJLRUE?oc=5",
+   "data": "2026-11-24T17:15:35-03:00",
+   "encontrado_em": "2026-11-30T13:02:47.488215-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Monster Concursos",
+   "orgao": "PRF",
+   "orgaos": [
+    "PRF"
+   ],
+   "local": "nacional",
+   "fase": "previsto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "2d32ed24b3d26068",
+   "titulo": "Concurso PRF: quantas nomeações já foram feitas e o que esperar?",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNS3U5aFFIQzBIUklmVXBFcV80REREdE1Rai0yVlVBSTBsbm9uRUItdXlSRW5SeTFwNDZUaWlvRmo0aVZYS0YxMi03Z2gyZkJEQk5td0JSVGs2akZabENBOUhZNjhvbFlSdVpXdDI2VTd6U1dYLXFSZDhYUFQzNUpYNw?oc=5",
+   "data": "2026-11-24T11:52:00-03:00",
+   "encontrado_em": "2026-11-30T13:02:47.481522-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Blog Gran Cursos Online",
+   "orgao": "PRF",
+   "orgaos": [
+    "PRF"
+   ],
+   "local": "nacional",
+   "fase": "andamento",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "c2abc5523c294379",
+   "titulo": "CPNU: Esther Dweck prevê possibilidade de vagas adicionais",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcDF4NHJaVlhOMm8zbndELVJZYXVKUEVOVG1ZbGUzYzU5WWI1REhjWXdiODV3Mm5qNUtVZjNEaDlhcVVmZ1F5d1hFcWJzdWkxMzlveGFlNVgtODIwdW5oMzBCR1BvZ1RKV0FLak13U0JEVlk0M2JIOVFQLWpLWE5MQ3dpUlRmem9YZF9xbWtiN29yNWVoOG82d05zYnR4bzjSAaQBQVVfeXFMTjlVRkVnMHkzSW1JbWxTNmQ1MU82Yy12WnNnc0NleWdDUnozMWkyY2FWa0ZxVWI5dktfLUwzWHA1X2l3RUpYdHMtWWJNemM5Y3NYSnlEMHFMM1p1QjZEUmRBZWJYdUdvX0VESHRsa1lNS1FiMEhvbFJmNmI5SE1wWWpvUjVEY2hHOVM4ZlpsTGxaRktFa1ZQeXo1elFNQmVjS2VSX0M?oc=5",
+   "data": "2026-11-23T09:23:26-03:00",
+   "encontrado_em": "2026-11-30T13:02:47.476387-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Estratégia Concursos",
+   "orgao": "CNU (Concurso Nacional Unificado)",
+   "orgaos": [
+    "CNU (Concurso Nacional Unificado)"
+   ],
+   "local": "nacional",
+   "fase": "previsto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": "CNU",
+   "notificado": false,
+   "obs": "notícia não é de agora"
+  },
+  {
+   "id": "1c1d642ef460ccb2",
+   "titulo": "CNU 2025: governo republica edital com novas listas de espera",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaFVnaU5DaGkzVmViOHpsTUYzWUpFdTNjX3lkOHRUOWJ4ZUdvZENBdWRtcVluc3pOUk9KSFBiVEpmdXN4VXZndTZacGowcE42aWJMaVFKZy1EVFdFZlRlYUFRbndPRS1RWmlFZlBRSzVEZUctSEJTQVJ2Smp4QzlvUFFrOGlBUG8tR3BEbHg2Q0c2WTZTakF2NlRBWF9tcHl0NmVzelFwVERHX3F2RUHSAa4BQVVfeXFMTTJxMjhTdmVNWEJKc1BoV3dxU2NTa1JQQzAtV1ZBdkxDTlVBbGV2bVhJOWctanZ3U2M1bDVOTFVYelhPYWpnRWxVQXkyUWxXWm9Pdi1TTThfQkxOTnFGSFFPMjJhYkYwRC04d09uXzdvM3NHai03a1NUMlVBVWVCUFBPdW5TSXBOMFRCaTNWd09JSUcwc0pibzYwdWNzdklmemJWTWt1dE4tWHpGZ3l3?oc=5",
+   "data": "2026-11-18T05:00:00-03:00",
+   "encontrado_em": "2026-11-30T13:02:47.473627-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "diariodigital.com.br",
+   "orgao": "CNU (Concurso Nacional Unificado)",
+   "orgaos": [
+    "CNU (Concurso Nacional Unificado)"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": "CNU",
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "798cc813f811756d",
+   "titulo": "Ministério da Saúde abre 300 vagas temporárias com salários de até R$ 10,3 mil e oportunidades em BH",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNG0xdWJzbzk5VnRsaldqc280bWtyWTI5b2NTU3lsZ3ROZ1owWTQzVk9IS3JqOG9ZbUNyR3FoTURtRUFtbVhwbmxaOTliNWlnaGtGRjRXbF91dlZaWlZFd0VIX1ZXUHdOZDctMGJKQ1JJMWlqVFdhSERNRkROTlJCZUs0YjZZMExvNTFDNWFqN2N5MHQxUlEtaVNBRDFVdUs5alo2US1IamhzZEstS2ZUbFNzTkV4bU5RTGk1dWNEeVltcFFIU2ZrMHNIQnVtbmlmMzBiNW5qNGQ?oc=5",
+   "data": "2026-11-16T14:55:00-03:00",
+   "encontrado_em": "2026-11-30T13:02:47.467891-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Mais Minas",
+   "orgao": "Ministérios (federal)",
+   "orgaos": [
+    "Ministérios (federal)"
+   ],
+   "local": "bh",
+   "fase": "aberto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "ministerio da saude",
+   "favorito": null,
+   "notificado": false,
+   "obs": "notícia não é de agora"
+  },
+  {
+   "id": "c24bcf9487be7541",
+   "titulo": "Edital CRF MG publicado: 6 vagas e 204 de reserva",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaWYwM080d0dFd3pWMWpoejFXMERIMTJBdU5OVDdXWmNncTlwZ1ZPTm1ncE9Ycjk2aEd5TDJHenZDUHA3ODd1d3lNSURTeWl0V25ZQThVX1I0UFB0UGtJYk1BVWljTEhpbFM5M18wRzJsZmFmdlVlU3FJUHotN2NscWR0Y3MwOUw1RWYzTTc1TFIxRjRDUE01ejVDeHdSRktsenVpUw?oc=5",
+   "data": "2026-11-27T08:23:06-03:00",
+   "encontrado_em": "2026-11-30T13:02:47.464621-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Nova Concursos",
+   "orgao": "Conselho profissional (autarquia federal)",
+   "orgaos": [
+    "Conselho profissional (autarquia federal)"
+   ],
+   "local": "mg",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "crf mg",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "2465d01bc6849747",
+   "titulo": "Edital CRF MG publicado! 6 vagas + 204 CR e inscrições abertas",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaEFoSkdYdDJVT21YUG45dUZsNllndFFtYm96Z1VPbTA3VkNTdUxWYVhwaEpYZ0VXak1waWh5RjZlaUNxX0NGTU01VmxnYkJYWUxoSGNxYl91RHFMSGNvTWlBcU9NOE9kNVFIOGg3U2picU5IOFkxOGtMdF9GVjEydg?oc=5",
+   "data": "2026-11-26T04:24:58-03:00",
+   "encontrado_em": "2026-11-30T13:02:47.462061-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Blog Gran Cursos Online",
+   "orgao": "Conselho profissional (autarquia federal)",
+   "orgaos": [
+    "Conselho profissional (autarquia federal)"
+   ],
+   "local": "mg",
+   "fase": "aberto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "crf mg",
+   "favorito": null,
+   "notificado": false,
+   "obs": "notícia não é de agora"
+  },
+  {
+   "id": "049172dea58096d8",
+   "titulo": "Concurso CRF-MG abre 210 vagas com salários de até R$ 8,8 mil",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRnh0TU5BTDI4aDhBTWtxX2RpVi0xMHVmQm9kMlNnVUpYQmI0azFacDlZbEl2cm9UdURpVWNzNWxSUzhOcnVzaUxTY2RwaEhHaklpVXVVTGxCeFRkVExfUVVUbEhUZ0lyV2FSajlzbWxwSXdkdmgyWGcwRHA0LVBZajkzbHVxcnRNaWZjN3pZZmsxMFBpQlJnbUtkTC1oaDlQZWJPY3hVZjdhV1RwVG1JUjBISmhYQQ?oc=5",
+   "data": "2026-11-26T10:35:19-03:00",
+   "encontrado_em": "2026-11-30T13:02:47.459167-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "TV Sim Brasil",
+   "orgao": "Conselho profissional (autarquia federal)",
+   "orgaos": [
+    "Conselho profissional (autarquia federal)"
+   ],
+   "local": "mg",
+   "fase": "aberto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "crf mg",
+   "favorito": null,
+   "notificado": false,
+   "obs": "notícia não é de agora"
+  },
   {
    "id": "585000ead10d5d33",
    "titulo": "Local de prova do concurso CGU 2026: veja como consultar",
@@ -463,7 +713,8 @@
    "termo_area": null,
    "membro": "cgu",
    "notificado": false,
-   "obs": "fase não avisada"
+   "obs": "fase não avisada",
+   "favorito": null
   },
   {
    "id": "0e46aad7c6c720b4",
@@ -485,7 +736,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "fase não avisada"
+   "obs": "fase não avisada",
+   "favorito": null
   },
   {
    "id": "da97f1c6f34c7c63",
@@ -507,7 +759,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "fase não avisada"
+   "obs": "fase não avisada",
+   "favorito": null
   },
   {
    "id": "f62852aed3d2ccea",
@@ -529,7 +782,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "mesmo órgão já avisado há pouco"
+   "obs": "mesmo órgão já avisado há pouco",
+   "favorito": null
   },
   {
    "id": "d06ee3688cf92e30",
@@ -551,7 +805,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "mesmo órgão já avisado há pouco"
+   "obs": "mesmo órgão já avisado há pouco",
+   "favorito": null
   },
   {
    "id": "d0a10fa7a5b6e0d5",
@@ -573,7 +828,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "fase não avisada"
+   "obs": "fase não avisada",
+   "favorito": null
   },
   {
    "id": "01f10179ed917a13",
@@ -595,7 +851,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "fase não avisada"
+   "obs": "fase não avisada",
+   "favorito": null
   },
   {
    "id": "2f99ffe3c161e688",
@@ -617,7 +874,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": true,
-   "obs": ""
+   "obs": "",
+   "favorito": null
   },
   {
    "id": "2667f5ede20c7ec9",
@@ -639,7 +897,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "mesmo órgão já avisado há pouco"
+   "obs": "mesmo órgão já avisado há pouco",
+   "favorito": null
   },
   {
    "id": "35ef53d1525ca5ee",
@@ -661,7 +920,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": true,
-   "obs": ""
+   "obs": "",
+   "favorito": null
   },
   {
    "id": "642ee5cdcd30808c",
@@ -683,7 +943,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": true,
-   "obs": ""
+   "obs": "",
+   "favorito": null
   },
   {
    "id": "7e4cf96d8c8dbf83",
@@ -705,7 +966,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "fase não avisada"
+   "obs": "fase não avisada",
+   "favorito": null
   },
   {
    "id": "a147368a7576a82a",
@@ -727,7 +989,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "fase não avisada"
+   "obs": "fase não avisada",
+   "favorito": null
   },
   {
    "id": "89f947401bfb511f",
@@ -749,7 +1012,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "fase não avisada"
+   "obs": "fase não avisada",
+   "favorito": null
   },
   {
    "id": "bcd80f0c288ba98e",
@@ -771,7 +1035,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "fase não avisada"
+   "obs": "fase não avisada",
+   "favorito": null
   },
   {
    "id": "4099b59f9e7c4b95",
@@ -793,7 +1058,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "fase não avisada"
+   "obs": "fase não avisada",
+   "favorito": null
   },
   {
    "id": "fd5faf7112ea7468",
@@ -815,7 +1081,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": true,
-   "obs": ""
+   "obs": "",
+   "favorito": null
   },
   {
    "id": "23215e285954ad51",
@@ -837,7 +1104,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "fase não avisada"
+   "obs": "fase não avisada",
+   "favorito": null
   },
   {
    "id": "48e43dba1c45124b",
@@ -859,7 +1127,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": true,
-   "obs": ""
+   "obs": "",
+   "favorito": null
   },
   {
    "id": "dec8bc77860adaa4",
@@ -881,7 +1150,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "fase não avisada"
+   "obs": "fase não avisada",
+   "favorito": null
   },
   {
    "id": "b5cfd3ec3e7a9349",
@@ -903,7 +1173,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "fase não avisada"
+   "obs": "fase não avisada",
+   "favorito": null
   },
   {
    "id": "d10e9122c352cdf4",
@@ -925,7 +1196,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "fase não avisada"
+   "obs": "fase não avisada",
+   "favorito": null
   },
   {
    "id": "a5eecd1f3441f7ff",
@@ -947,7 +1219,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "mesmo órgão já avisado há pouco"
+   "obs": "mesmo órgão já avisado há pouco",
+   "favorito": null
   },
   {
    "id": "671cb05067ebedab",
@@ -969,7 +1242,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "fase não avisada"
+   "obs": "fase não avisada",
+   "favorito": null
   },
   {
    "id": "5cbcdaa942e52aac",
@@ -992,7 +1266,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "mesmo órgão já avisado há pouco"
+   "obs": "mesmo órgão já avisado há pouco",
+   "favorito": null
   },
   {
    "id": "25b16eb78bab272b",
@@ -1014,7 +1289,8 @@
    "termo_area": null,
    "membro": "crf mg",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "7c189173c303bf1f",
@@ -1036,7 +1312,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": "CNU"
   },
   {
    "id": "aa628cdeaa6db071",
@@ -1059,7 +1336,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": "CNU"
   },
   {
    "id": "bdde1aefb3b0af40",
@@ -1081,7 +1359,8 @@
    "termo_area": null,
    "membro": "cgu",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "b6c59efba8a7cc75",
@@ -1103,7 +1382,8 @@
    "termo_area": null,
    "membro": "ministerio da saude",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "5eba3f17643d0bba",
@@ -1125,7 +1405,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "eabf47d75c29c698",
@@ -1147,7 +1428,8 @@
    "termo_area": null,
    "membro": "tcu",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "cb8271c93a364ad2",
@@ -1169,7 +1451,8 @@
    "termo_area": null,
    "membro": "agu",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "9548cdb4d4437f7f",
@@ -1192,7 +1475,8 @@
    "termo_area": null,
    "membro": "agu",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "18efae3d10e1daf1",
@@ -1214,7 +1498,8 @@
    "termo_area": null,
    "membro": "agu",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "203513c606ccdcc4",
@@ -1236,7 +1521,8 @@
    "termo_area": null,
    "membro": "cgu",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "19052ca30d302f68",
@@ -1258,7 +1544,8 @@
    "termo_area": null,
    "membro": "agu",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "448456b8c3fc060d",
@@ -1280,7 +1567,8 @@
    "termo_area": null,
    "membro": "agu",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "f17a1c7513d809d7",
@@ -1302,7 +1590,8 @@
    "termo_area": null,
    "membro": "tcu",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "6f3b614748368307",
@@ -1324,7 +1613,8 @@
    "termo_area": null,
    "membro": "tcu",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "8df14620fd5f00f3",
@@ -1346,7 +1636,8 @@
    "termo_area": null,
    "membro": "cgu",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "bda64de878f519a8",
@@ -1368,7 +1659,8 @@
    "termo_area": null,
    "membro": "agu",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "bed318c988235a1e",
@@ -1390,7 +1682,8 @@
    "termo_area": null,
    "membro": "cgu",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "aebf14ddcda4ebc1",
@@ -1412,7 +1705,8 @@
    "termo_area": null,
    "membro": "tcu",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "199bd501c766b545",
@@ -1434,7 +1728,8 @@
    "termo_area": null,
    "membro": "tcu",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "4a1cf943ce04d597",
@@ -1456,7 +1751,8 @@
    "termo_area": null,
    "membro": "tcu",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "d9a1acb9abb45457",
@@ -1478,7 +1774,8 @@
    "termo_area": null,
    "membro": "cgu",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "97d0a72bc5080f0a",
@@ -1500,7 +1797,8 @@
    "termo_area": null,
    "membro": "cgu",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "24e04d348e7aa6da",
@@ -1522,7 +1820,8 @@
    "termo_area": null,
    "membro": "cgu",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "e689cf85d5aa50cd",
@@ -1544,7 +1843,8 @@
    "termo_area": null,
    "membro": "agu",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "13b749286847d9af",
@@ -1566,7 +1866,8 @@
    "termo_area": null,
    "membro": "agu",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "e17219139abcbfdf",
@@ -1588,7 +1889,8 @@
    "termo_area": null,
    "membro": "agu",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "92be280af38465f3",
@@ -1610,7 +1912,8 @@
    "termo_area": null,
    "membro": "tcu",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "30d24369cb2f479a",
@@ -1632,7 +1935,8 @@
    "termo_area": null,
    "membro": "tcu",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "0d42d46f56a0867a",
@@ -1654,7 +1958,8 @@
    "termo_area": null,
    "membro": "tcu",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "3b2110a6a6437501",
@@ -1676,7 +1981,8 @@
    "termo_area": null,
    "membro": "mpu",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "5706dc8a3f0009ec",
@@ -1698,7 +2004,8 @@
    "termo_area": null,
    "membro": "agu",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "d33c45065166eaf1",
@@ -1720,7 +2027,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "bc57d031ffc4d566",
@@ -1740,7 +2048,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "e3f32ff53ebdda33",
@@ -1762,7 +2071,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "dfbe565117f006ca",
@@ -1784,7 +2094,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "9cfdd57591a1b88f",
@@ -1806,7 +2117,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "444c5d3f4969b41f",
@@ -1828,7 +2140,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "50a829c29b7c9b41",
@@ -1850,7 +2163,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "23e3ae2df5406dc0",
@@ -1872,7 +2186,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "fb450cd61eea2996",
@@ -1894,7 +2209,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "f1b154102579eec4",
@@ -1916,7 +2232,8 @@
    "termo_area": null,
    "membro": "agu",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "baaff497ff15f452",
@@ -1938,7 +2255,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "55f269bb2a046acb",
@@ -1960,7 +2278,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "ca05916af9d63d3c",
@@ -1982,7 +2301,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "92148af46bca2f2b",
@@ -2004,7 +2324,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "f5aca9e36f95ac1e",
@@ -2026,7 +2347,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "6bcea15c64add39d",
@@ -2048,7 +2370,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "71911b79a86cc0e4",
@@ -2070,7 +2393,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "3ba91d0cc62d3b60",
@@ -2092,7 +2416,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "ceee1f74c08d5ce6",
@@ -2114,7 +2439,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "170e280cfd8c1b7a",
@@ -2136,7 +2462,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "768553e7a38513af",
@@ -2158,7 +2485,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "0163bf196e3ce87c",
@@ -2180,7 +2508,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "995f54f342a74e47",
@@ -2203,7 +2532,8 @@
    "termo_area": null,
    "membro": "mgi",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "e1d770902f52f624",
@@ -2225,7 +2555,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "cc19e29a8475e91c",
@@ -2247,7 +2578,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "d8651202b44b3b3d",
@@ -2269,7 +2601,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "310a2f4befe3cac4",
@@ -2291,7 +2624,8 @@
    "termo_area": null,
    "membro": "cvm",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "afa11de3fb38a269",
@@ -2313,7 +2647,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "12a143b694c604d0",
@@ -2335,7 +2670,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "fd08906060625e1e",
@@ -2357,7 +2693,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "78452ed1d110609a",
@@ -2379,7 +2716,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "909c0b83e2c63114",
@@ -2401,7 +2739,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "2e5c369cdfa7e994",
@@ -2423,7 +2762,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "02849dca8166e2bf",
@@ -2445,7 +2785,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "01f0498fb5ee4876",
@@ -2467,7 +2808,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "21fd704b0ef94aad",
@@ -2489,7 +2831,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "5227696cbdf7b979",
@@ -2511,7 +2854,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "38c37d726e099b7d",
@@ -2533,7 +2877,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "39b64792cf4e7073",
@@ -2555,7 +2900,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "b0dd6912fb1955e9",
@@ -2577,7 +2923,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "b1d6b233590bf860",
@@ -2599,7 +2946,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "6d9c7e5d3f0af58b",
@@ -2621,7 +2969,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "f74afb06b2da4563",
@@ -2643,7 +2992,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "85ab4ef6a3471817",
@@ -2665,7 +3015,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "ca4ff1c2dd711ba8",
@@ -2687,7 +3038,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "fdf1d97e1e68f213",
@@ -2709,7 +3061,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "ec79ffd63f128cad",
@@ -2731,7 +3084,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "0ebb8e61c0f068ba",
@@ -2753,7 +3107,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "e39ea502b986f84d",
@@ -2775,7 +3130,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "c2ae46cd9cf2234b",
@@ -2797,7 +3153,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "fd37df81b1db88a9",
@@ -2819,7 +3176,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "f3b8b49979c9dc00",
@@ -2841,7 +3199,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "0260ee88094081ba",
@@ -2863,7 +3222,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "d2d0cdc80773c271",
@@ -2885,7 +3245,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "8c6288532f0bae43",
@@ -2907,7 +3268,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "31ee55a5e6d75582",
@@ -2929,7 +3291,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "895230a9be00b722",
@@ -2951,7 +3314,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "13d00f21c75089d9",
@@ -2973,7 +3337,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "de024c0e19371722",
@@ -2995,7 +3360,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "9db1dca0f0b9ec54",
@@ -3017,7 +3383,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "61fe7e337f17d15b",
@@ -3039,7 +3406,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "d6a76c93a8e23270",
@@ -3061,7 +3429,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "bc65369d08400dd5",
@@ -3083,7 +3452,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "812c3e3a74ccccd2",
@@ -3105,7 +3475,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "d1481310f87775cf",
@@ -3127,7 +3498,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "24fa50cb6f07a0dc",
@@ -3149,7 +3521,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "ba1ab41613b35417",
@@ -3171,7 +3544,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "66e4a21f99d01a45",
@@ -3193,7 +3567,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "e61c21a7bd223702",
@@ -3215,7 +3590,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "361dda4b991b3758",
@@ -3237,7 +3613,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "f19aeb8c6a30f8e4",
@@ -3259,7 +3636,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "15e6a9cdac2c47be",
@@ -3281,7 +3659,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "8b47c31252105490",
@@ -3303,7 +3682,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "489dccc95826e50a",
@@ -3325,7 +3705,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "4445b9c7f88aeb56",
@@ -3347,7 +3728,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "05a1242c6a76fda6",
@@ -3369,7 +3751,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "6c30b335b2b36db8",
@@ -3391,7 +3774,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "45a8136836833855",
@@ -3413,7 +3797,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "6acbea7dbaae9375",
@@ -3435,7 +3820,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "183bfdd0735df23b",
@@ -3457,7 +3843,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "f3ae64fa6bad6075",
@@ -3479,7 +3866,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "90da57015d1baf6f",
@@ -3501,7 +3889,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "b719a17f8355c229",
@@ -3523,7 +3912,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "ac5886c99790abca",
@@ -3545,7 +3935,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "1e7db147ba1dbeb3",
@@ -3567,7 +3958,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "e3043041b325aebe",
@@ -3589,7 +3981,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "32265540bcc480e0",
@@ -3611,7 +4004,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "1c234463feaadf2a",
@@ -3633,7 +4027,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "a29b03e1d90a5765",
@@ -3655,7 +4050,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "aee7712d6d9ca884",
@@ -3677,7 +4073,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "9fa3771e3735cb32",
@@ -3699,7 +4096,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "9110d0193ae4dc2a",
@@ -3721,7 +4119,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "9ee1fc01300a73bc",
@@ -3743,7 +4142,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "7cde27aa979617ba",
@@ -3765,7 +4165,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "89971674c0e74738",
@@ -3787,7 +4188,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "c4716a2e1fd84f89",
@@ -3809,7 +4211,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "151e697fe3eaa407",
@@ -3831,7 +4234,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "723bc1efc052debd",
@@ -3853,7 +4257,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "ff916bddf54e46d8",
@@ -3876,7 +4281,8 @@
    "termo_area": null,
    "membro": "mgi",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "9036c7a936e1a76e",
@@ -3898,7 +4304,8 @@
    "termo_area": null,
    "membro": "ministerio da saude",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "d92d87e14e230ccb",
@@ -3920,7 +4327,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "ab545c254b64a973",
@@ -3942,7 +4350,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": "CNU"
   },
   {
    "id": "54c71382cab8d625",
@@ -3964,7 +4373,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": "CNU"
   },
   {
    "id": "2c45230cd9874946",
@@ -3986,7 +4396,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": "UFMG"
   },
   {
    "id": "bd68da0f9fd9a4ae",
@@ -4008,7 +4419,8 @@
    "termo_area": null,
    "membro": "tcu",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "8c3e43e42874f3a8",
@@ -4030,7 +4442,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "3012543ff1c4f149",
@@ -4053,7 +4466,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": "TRT-3"
   },
   {
    "id": "012f80f6218152af",
@@ -4075,7 +4489,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": "TRT-3"
   },
   {
    "id": "c39df838b0c54da7",
@@ -4097,7 +4512,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": "TRT-3"
   },
   {
    "id": "885240d5ecb5a05c",
@@ -4119,7 +4535,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": "TRT-3"
   },
   {
    "id": "8e5f713c4dcd5ab4",
@@ -4141,7 +4558,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": "TRT-3"
   },
   {
    "id": "3cf5241b5c1fcda6",
@@ -4163,7 +4581,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": "TRT-3"
   },
   {
    "id": "a0c0296706e41fba",
@@ -4185,7 +4604,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": "TRT-3"
   },
   {
    "id": "eb7a9b8b76c98b88",
@@ -4207,7 +4627,8 @@
    "termo_area": null,
    "membro": "ministerio da saude",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "961494aad0f2fadf",
@@ -4229,7 +4650,8 @@
    "termo_area": null,
    "membro": "crf mg",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "5606310f2ef80ecd",
@@ -4251,7 +4673,8 @@
    "termo_area": null,
    "membro": "crf mg",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "477ef115e5178f25",
@@ -4273,7 +4696,8 @@
    "termo_area": null,
    "membro": "fiocruz",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "fff4cedd1b9213e0",
@@ -4295,7 +4719,8 @@
    "termo_area": "analista de sistemas",
    "membro": "crf mg",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "cc70c34d15c3dfb6",
@@ -4317,7 +4742,8 @@
    "termo_area": null,
    "membro": "crf mg",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "3c04f02c28097440",
@@ -4339,7 +4765,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "e3ac7bb605c91461",
@@ -4361,7 +4788,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": "TRT-3"
   },
   {
    "id": "5ddebf6e456eebd6",
@@ -4383,7 +4811,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "f5e5dd26ac4e0b67",
@@ -4405,7 +4834,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": "TRT-3"
   },
   {
    "id": "a79b1ee31d916caa",
@@ -4427,7 +4857,8 @@
    "termo_area": null,
    "membro": "crf mg",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "6be5f16d5731f27d",
@@ -4449,7 +4880,8 @@
    "termo_area": null,
    "membro": "crf mg",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "1c1f1585fb5d0d1a",
@@ -4471,7 +4903,8 @@
    "termo_area": null,
    "membro": "conselho regional",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "f131dfae9fcbc997",
@@ -4493,7 +4926,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": null
   },
   {
    "id": "c102d278f220155b",
@@ -4515,7 +4949,8 @@
    "termo_area": null,
    "membro": "",
    "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
+   "obs": "encontrado na 1ª verificação desta fonte",
+   "favorito": "TRT-3"
   }
  ],
  "avisos_recentes": {
@@ -4534,81 +4969,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-11-30T12:53:56.503170-03:00",
+   "ultima_tentativa": "2026-11-30T13:02:47.456305-03:00",
    "ok": true,
-   "ultimo_ok": "2026-11-30T12:53:56.503182-03:00",
-   "itens": 291,
+   "ultimo_ok": "2026-11-30T13:02:47.456334-03:00",
+   "itens": 346,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-11-30T12:53:57.196451-03:00",
+   "ultima_tentativa": "2026-11-30T13:02:48.340553-03:00",
    "ok": true,
-   "ultimo_ok": "2026-11-30T12:53:57.196466-03:00",
+   "ultimo_ok": "2026-11-30T13:02:48.340571-03:00",
    "itens": 348,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-11-30T12:53:57.257632-03:00",
+   "ultima_tentativa": "2026-11-30T13:02:48.452077-03:00",
    "ok": true,
-   "ultimo_ok": "2026-11-30T12:53:57.257639-03:00",
+   "ultimo_ok": "2026-11-30T13:02:48.452094-03:00",
    "itens": 36,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-11-30T12:53:57.743112-03:00",
+   "ultima_tentativa": "2026-11-30T13:02:48.813097-03:00",
    "ok": true,
-   "ultimo_ok": "2026-11-30T12:53:57.743117-03:00",
+   "ultimo_ok": "2026-11-30T13:02:48.813102-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-11-30T12:54:00.282431-03:00",
+   "ultima_tentativa": "2026-11-30T13:02:51.342658-03:00",
    "ok": true,
-   "ultimo_ok": "2026-11-30T12:54:00.282437-03:00",
+   "ultimo_ok": "2026-11-30T13:02:51.342664-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-11-30T12:54:01.659169-03:00",
+   "ultima_tentativa": "2026-11-30T13:02:53.156929-03:00",
    "ok": true,
-   "ultimo_ok": "2026-11-30T12:54:01.659177-03:00",
+   "ultimo_ok": "2026-11-30T13:02:53.156949-03:00",
    "itens": 85,
    "erro": null
   },
   "CEFET-MG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-11-30T12:54:02.454297-03:00",
+   "ultima_tentativa": "2026-11-30T13:02:54.128961-03:00",
    "ok": true,
-   "ultimo_ok": "2026-11-30T12:54:02.454306-03:00",
+   "ultimo_ok": "2026-11-30T13:02:54.128978-03:00",
    "itens": 5,
    "erro": null
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-11-30T12:54:03.444524-03:00",
+   "ultima_tentativa": "2026-11-30T13:02:55.380690-03:00",
    "ok": true,
-   "ultimo_ok": "2026-11-30T12:54:03.444533-03:00",
+   "ultimo_ok": "2026-11-30T13:02:55.380709-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-11-30T12:54:03.661468-03:00",
+   "ultima_tentativa": "2026-11-30T13:02:56.512202-03:00",
    "ok": true,
-   "ultimo_ok": "2026-11-30T12:54:03.661476-03:00",
+   "ultimo_ok": "2026-11-30T13:02:56.512219-03:00",
    "itens": 15,
    "erro": null
   },
@@ -4618,16 +5053,16 @@
  },
  "ultimo_resumo_semanal": null,
  "semana": {
-  "verificacoes": 2,
+  "verificacoes": 3,
   "novidades": 5
  },
  "ultima_execucao": {
-  "quando": "2026-11-30T12:54:09.022144-03:00",
+  "quando": "2026-11-30T13:02:56.513661-03:00",
   "gatilho": "push",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
-  "notificados": 5,
-  "duracao_s": 25
+  "notificados": 0,
+  "duracao_s": 22
  }
 }
