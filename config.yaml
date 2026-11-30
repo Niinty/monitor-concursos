@@ -734,8 +734,10 @@ fontes:
     url: "https://portal.trt3.jus.br/internet/transparencia/pessoal-1/concursos/servidor-1"
     orgao: "TRT-3 (Justiça do Trabalho MG)"
 
+  # O site do TRF-6 não responde para os servidores do GitHub (que ficam fora do Brasil).
+  # O TRF-6 continua coberto pelo Google Notícias. Se rodar no seu PC, pode ligar.
   - nome: "TRF-6 — concursos de servidores"
     tipo: pagina
-    ativo: sim
+    ativo: nao
     url: "https://portal.trf6.jus.br/concursos-2/concursos-servidores/editaisedocumentos/"
     orgao: "TRF-6 (Justiça Federal MG)"

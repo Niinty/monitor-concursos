@@ -293,6 +293,9 @@ def baixar(url, inseguro=False, **kw):
 def explicar_erro(e):
     """Traduz o erro técnico para algo que dá para entender."""
     txt = str(e)
+    m = re.search(r"too many (\d+) error responses", txt)
+    if m:
+        return f"o site respondeu com erro {m.group(1)} várias vezes (instável ou bloqueando acessos de fora do Brasil)"
     if isinstance(e, requests.exceptions.SSLError) or "CERTIFICATE_VERIFY_FAILED" in txt:
         return "certificado de segurança do site com problema (dá para usar 'ignorar_certificado: sim')"
     if isinstance(e, (requests.exceptions.ConnectTimeout, requests.exceptions.ConnectionError)) or "timed out" in txt:
@@ -481,8 +484,40 @@ def coletar_dou(fonte):
         except Exception as e:
             erros.append(f"{busca[:40]}: {explicar_erro(e) if isinstance(e, requests.RequestException) else e}")
         time.sleep(1)
+    if not itens and erros:
+        # Plano B: lista completa das edições do dia (seção 3), filtrada depois pelo monitor
+        try:
+            itens = _dou_leitura_jornal(dias)
+            log(f"   (busca do DOU falhou; usei a edição do dia: {len(itens)} atos)")
+        except Exception as e2:
+            erros.append(f"edição do dia: {explicar_erro(e2) if isinstance(e2, requests.RequestException) else e2}")
     if erros and not itens:
-        raise RuntimeError("; ".join(erros[:2]))
+        raise RuntimeError("; ".join(erros[:3]))
+    return itens
+
+
+def _dou_leitura_jornal(dias):
+    itens = []
+    for d in range(min(dias, 3)):
+        dia = agora() - timedelta(days=d)
+        if dia.weekday() >= 5:
+            continue
+        r = baixar("https://www.in.gov.br/leiturajornal", params={"data": dia.strftime("%d-%m-%Y"), "secao": "do3"})
+        sopa = BeautifulSoup(r.text, "html.parser")
+        tag = sopa.find("script", id="params") or sopa.find(
+            "script", id="_br_com_seatecnologia_in_buscadou_BuscaDouPortlet_params")
+        if tag is None:
+            raise RuntimeError(f"edição do dia sem dados (HTTP {r.status_code}, {len(r.text)} bytes)")
+        for c in json.loads(tag.string or tag.get_text()).get("jsonArray", []):
+            hierarquia = (c.get("hierarchyStr") or "").replace("/", " / ")
+            partes = [x.strip() for x in hierarquia.split(" / ") if x.strip()]
+            orgao_txt = partes[1] if len(partes) > 1 else (partes[0] if partes else "")
+            titulo = limpar_html(c.get("title", ""))
+            itens.append({"titulo": f"{orgao_txt}: {titulo}" if orgao_txt else titulo,
+                          "resumo": limpar_html(c.get("content", ""))[:700], "extra": hierarquia,
+                          "url": DOU_LINK + c.get("urlTitle", ""), "data": dia.isoformat(),
+                          "veiculo": f"DOU · {orgao_txt[:60]}"})
+        time.sleep(1)
     return itens
 
 
