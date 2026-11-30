@@ -7,7 +7,8 @@ mesmo sem créditos.
 
 - 📱 **Painel no celular:** https://niinty.github.io/monitor-concursos/
 - ▶️ **Verificar agora:** aba **Actions** → *Monitor de Concursos* → **Run workflow**
-- ✏️ **Mudar palavras, órgãos ou sites:** edite o arquivo [`config.yaml`](config.yaml)
+- ⭐ **Favoritos** (avisa tudo deles): TRT-3, TRF-6, CNU, UFMG, CEFET-MG, IFMG — os demais só avisam edital/inscrições
+- ✏️ **Mudar favoritos, palavras, órgãos ou sites:** edite o arquivo [`config.yaml`](config.yaml)
 - 📖 **Manual completo (passo a passo):** [`COMO-USAR.md`](COMO-USAR.md)
 
 ## Últimos concursos encontrados

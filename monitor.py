@@ -236,6 +236,13 @@ def carregar_config():
                        "grupo": sim(o.get("grupo", "nao"))})
     f["orgaos"] = orgaos
 
+    favoritos = []
+    for nome in cfg.get("favoritos") or []:
+        nome = str(nome).strip()
+        if nome:
+            favoritos.append({"nome": nome, "norm": normalizar(nome), "termos": preparar_termos([nome])})
+    f["favoritos"] = favoritos
+
     fontes = []
     nomes = set()
     for i, fo in enumerate(cfg.get("fontes") or []):
@@ -546,6 +553,14 @@ def _fase(texto_norm, f, ordem):
     return None
 
 
+def qual_favorito(f, nomes_orgaos, texto_norm):
+    """Devolve o nome do favorito (do config.yaml) que bate com o item, ou None."""
+    for fav in f["favoritos"]:
+        if any(fav["norm"] in normalizar(n) for n in nomes_orgaos) or achar(texto_norm, fav["termos"]):
+            return fav["nome"]
+    return None
+
+
 def avaliar(item, fonte, cfg):
     """Devolve (avaliação, None) se for relevante, ou (None, motivo) se não for."""
     f = cfg["_f"]
@@ -608,8 +623,10 @@ def avaliar(item, fonte, cfg):
     membro = ""
     if orgaos and orgaos[0].get("grupo"):
         membro = achar(corpo, orgaos[0]["termos"]) or ""
+    favorito = qual_favorito(f, [o["nome"] for o in orgaos], inicio)
     return {"orgao": nome_orgao, "orgaos": [o["nome"] for o in orgaos][:4], "local": local,
-            "fase": fase, "minha_area": bool(area), "termo_area": area, "membro": membro}, None
+            "fase": fase, "minha_area": bool(area), "termo_area": area, "membro": membro,
+            "favorito": favorito}, None
 
 
 # =============================================================================
@@ -687,8 +704,10 @@ def texto_item(reg):
         if trecho:
             linhas.append(f"“{trecho[:220]}{'…' if len(trecho) > 220 else ''}”")
     linhas.append(ROTULO_LOCAL.get(reg["local"], ""))
+    if reg.get("favorito"):
+        linhas.append(f"⭐ Favorito: {reg['favorito']}")
     if reg.get("minha_area"):
-        linhas.append(f"⭐ Fala da sua área ({reg.get('termo_area')})")
+        linhas.append(f"🎯 Fala da sua área ({reg.get('termo_area')})")
     fonte = reg["fonte"] + (f" · {reg['veiculo']}" if reg.get("veiculo") else "")
     data = para_data(reg.get("data"))
     linhas.append(f"Fonte: {fonte}" + (f" · {data:%d/%m}" if data else ""))
@@ -696,13 +715,16 @@ def texto_item(reg):
 
 
 def notificar_item(cfg, reg, modo):
-    estrela = "⭐ " if reg.get("minha_area") else ""
+    estrela = ("⭐ " if reg.get("favorito") else "") + ("🎯 " if reg.get("minha_area") else "")
     fase = ROTULO_FASE.get(reg.get("fase"), "Novidade")
     nome = reg["orgao"]
     if reg.get("membro"):
         nome = f"{nome.split(' (')[0]} · {reg['membro'].upper()}"
     titulo = f"{estrela}{nome} — {fase}"
-    if reg.get("fase") == "aberto":
+    if reg.get("favorito"):
+        prioridade = 5 if reg.get("fase") == "aberto" else 4
+        tags = ["star"]
+    elif reg.get("fase") == "aberto":
         prioridade = 5 if (reg.get("minha_area") and reg["local"] == "bh") else 4
         tags = ["rotating_light"] if prioridade == 5 else ["memo"]
     else:
@@ -765,7 +787,9 @@ def executar(modo, gatilho):
     primeira_global = not estado["primeira_execucao_feita"]
     nao_repetir = timedelta(days=int(cfg["filtros"].get("nao_repetir_por_dias", 10)))
     dias_max = timedelta(days=int(cfg["filtros"].get("dias_maximos", 21)))
-    fases_aviso = set(cfg["filtros"].get("avisar_nas_fases") or ["aberto", "previsto"])
+    fases_outros = set(cfg["filtros"].get("avisar_nas_fases") or ["aberto"])
+    fases_fav = set(cfg["filtros"].get("favoritos_avisar_nas_fases") or ["aberto", "previsto", "andamento"])
+    nao_repetir_fav = timedelta(days=float(cfg["filtros"].get("favoritos_nao_repetir_por_dias", 3)))
     # Notícia só vira aviso se for recente (o Google devolve notícias antigas misturadas)
     frescor = timedelta(days=float(cfg["filtros"].get("avisar_noticias_de_ate_dias", 2)))
     chaves_na_rodada = set()
@@ -834,7 +858,7 @@ def executar(modo, gatilho):
             if silenciar:
                 reg["obs"] = "encontrado na 1ª verificação desta fonte"
                 silenciosos.append(reg)
-            elif reg["fase"] not in fases_aviso:
+            elif reg["fase"] not in (fases_fav if reg.get("favorito") else fases_outros):
                 reg["obs"] = "fase não avisada"
             elif fonte["tipo"] in ("rss", "google_news") and data and agora() - data > frescor:
                 reg["obs"] = "notícia não é de agora"
@@ -842,7 +866,8 @@ def executar(modo, gatilho):
                 chave_aviso = chave_de_aviso(reg)
                 ultimo = para_data(estado["avisos_recentes"].get(chave_aviso))
                 usa_janela = fonte["tipo"] in ("rss", "google_news")
-                if usa_janela and ((ultimo and agora() - ultimo < nao_repetir) or chave_aviso in chaves_na_rodada):
+                janela = nao_repetir_fav if reg.get("favorito") else nao_repetir
+                if usa_janela and ((ultimo and agora() - ultimo < janela) or chave_aviso in chaves_na_rodada):
                     reg["obs"] = "mesmo órgão já avisado há pouco"
                 else:
                     candidatos.append(reg)
@@ -860,7 +885,7 @@ def executar(modo, gatilho):
     # ---------------- Notificações ----------------
     painel = cfg["notificacao"].get("painel_url")
     peso = {"aberto": 0, "previsto": 1}
-    candidatos.sort(key=lambda r: (not r["minha_area"], peso.get(r["fase"], 2),
+    candidatos.sort(key=lambda r: (not r.get("favorito"), not r["minha_area"], peso.get(r["fase"], 2),
                                    {"bh": 0, "perto": 1, "mg": 2, "nacional": 3}[r["local"]]))
     maximo = int(cfg["notificacao"].get("max_por_verificacao", 6))
     enviados = 0
@@ -882,8 +907,9 @@ def executar(modo, gatilho):
 
     if primeira_global and modo != "teste":
         destaques = [r for r in silenciosos if r["fase"] in ("aberto", "previsto")]
-        destaques.sort(key=lambda r: (not r["minha_area"], peso.get(r["fase"], 2)))
-        linhas = [f"{'⭐' if r['minha_area'] else '•'} {r['orgao']}: {r['titulo'][:80]}" for r in destaques[:8]]
+        destaques.sort(key=lambda r: (not r.get("favorito"), not r["minha_area"], peso.get(r["fase"], 2)))
+        linhas = [f"{'⭐' if r.get('favorito') else ('🎯' if r['minha_area'] else '•')} {r['orgao']}: {r['titulo'][:80]}"
+                  for r in destaques[:8]]
         msg = (f"Fontes funcionando: {fontes_ok} de {fontes_ativas}.\n"
                f"Já encontrei {len(destaques)} itens de concursos federais para BH/MG "
                f"(abertos ou previstos). Principais:\n" + ("\n".join(linhas) if linhas else "(nenhum agora)")
@@ -942,14 +968,17 @@ def executar(modo, gatilho):
 
     if modo == "teste":
         salvar_json(ARQ_TESTE, {"quando": agora().isoformat(), "relatorio": relatorio,
-                                "seriam_avisados": [{k: r.get(k) for k in ("orgao", "membro", "fase", "local", "titulo",
-                                                                             "data", "fonte")} for r in candidatos],
+                                "seriam_avisados": [{k: r.get(k) for k in ("orgao", "membro", "favorito", "fase", "local",
+                                                                             "titulo", "data", "fonte")} for r in candidatos],
                                 "encontrados": titulos_rodada[:200]})
         log(f"\nMODO TESTE: nada foi notificado nem salvo. {len(titulos_rodada)} itens relevantes novos.")
         for r in titulos_rodada[:60]:
-            log(f"  [{r['fase'] or '-'}|{r['local']}{'|⭐' if r['minha_area'] else ''}] {r['orgao']}: {r['titulo'][:100]}")
+            log(f"  [{r['fase'] or '-'}|{r['local']}{'|⭐' if r.get('favorito') else ''}{'|🎯' if r['minha_area'] else ''}] "
+                f"{r['orgao']}: {r['titulo'][:100]}")
         return 0
 
+    for h in estado["historico"]:
+        h["favorito"] = qual_favorito(f, [h.get("orgao", "")], normalizar(h.get("titulo", "")))
     salvar_json(ARQ_ESTADO, estado)
     gerar_painel(cfg, estado)
     atualizar_readme(cfg, estado)
@@ -972,7 +1001,7 @@ def gerar_painel(cfg, estado):
                        "ultimo_ok": s.get("ultimo_ok"), "erro": s.get("erro"), "itens": s.get("itens"),
                        "falhas_seguidas": s.get("falhas_seguidas", 0)})
     campos = ("id", "titulo", "resumo", "url", "data", "encontrado_em", "fonte", "veiculo", "orgao",
-              "local", "fase", "minha_area", "notificado", "obs")
+              "local", "fase", "minha_area", "favorito", "notificado", "obs")
     salvar_json(ARQ_PAINEL, {
         "versao": VERSAO, "gerado_em": agora().isoformat(), "execucoes": estado["execucoes"],
         "ultima_execucao": estado.get("ultima_execucao"), "fontes": fontes,
@@ -996,13 +1025,13 @@ def atualizar_readme(cfg, estado):
     quando = para_data(ue.get("quando"))
     linhas = [f"**Última verificação:** {quando:%d/%m/%Y às %H:%M} · "
               f"fontes OK: {ue.get('fontes_ok')}/{ue.get('fontes_ativas')}" if quando else "", "",
-              "_Abertos primeiro, depois previstos; BH antes do resto; até 2 notícias por órgão. "
+              "_Favoritos primeiro, depois abertos e previstos; BH antes do resto; até 2 notícias por órgão. "
               "Lista completa no painel._", "",
               "| | Órgão | Notícia | Local | Achado em |", "|---|---|---|---|---|"]
     ordem_local = {"bh": 0, "perto": 1, "mg": 2, "nacional": 3}
     candidatos = [h for h in estado["historico"] if h.get("fase") in ("aberto", "previsto")]
-    candidatos.sort(key=lambda h: (h["fase"] != "aberto", ordem_local.get(h.get("local"), 4),
-                                   not h.get("minha_area")))
+    candidatos.sort(key=lambda h: (not h.get("favorito"), h["fase"] != "aberto",
+                                   ordem_local.get(h.get("local"), 4), not h.get("minha_area")))
     itens, por_orgao = [], {}
     for h in candidatos:  # no máximo 2 notícias por órgão, para a lista não ficar repetitiva
         chave = h.get("orgao", "") + "|" + (h.get("membro") or "")
@@ -1014,14 +1043,14 @@ def atualizar_readme(cfg, estado):
             break
     for h in itens:
         icone = "🟢" if h["fase"] == "aberto" else "🟡"
-        estrela = "⭐ " if h.get("minha_area") else ""
+        estrela = ("⭐ " if h.get("favorito") else "") + ("🎯 " if h.get("minha_area") else "")
         url = h["url"] if str(h["url"]).startswith(("http://", "https://")) else ""
         d = para_data(h.get("encontrado_em"))
         linhas.append(f"| {icone} | {estrela}{_md(h['orgao'])} | [{_md(h['titulo'][:110])}]({url}) | "
                       f"{_md(ROTULO_LOCAL.get(h['local'], ''))} | {d:%d/%m} |" if d else "")
     if not itens:
         linhas.append("| | — | Nada encontrado ainda | | |")
-    linhas += ["", "🟢 edital/inscrições · 🟡 previsto/autorizado · ⭐ sua área"]
+    linhas += ["", "🟢 edital/inscrições · 🟡 previsto/autorizado · ⭐ favorito · 🎯 sua área"]
     novo = conteudo.split(ini)[0] + ini + "\n" + "\n".join(linhas) + "\n" + fim + conteudo.split(fim, 1)[1]
     ARQ_README.write_text(novo, encoding="utf-8")
 

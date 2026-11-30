@@ -43,6 +43,7 @@
   .tag{font-size:.75rem;padding:2px 8px;border-radius:6px;background:var(--gray-bg);color:var(--muted);font-weight:600}
   .tag.aberto{background:var(--green-bg);color:var(--green)}
   .tag.previsto{background:var(--amber-bg);color:var(--amber)}
+  .tag.fav{background:var(--amber-bg);color:var(--star)}
   .card a.t{color:var(--ink);text-decoration:none;font-weight:600;font-size:1.02rem;display:block}
   .card a.t:active{opacity:.6}
   .meta{color:var(--muted);font-size:.84rem;margin-top:5px}
@@ -70,8 +71,9 @@
 
   <div class="chips" role="toolbar" aria-label="Filtros">
     <button class="chip" data-f="aberto" aria-pressed="true">🟢 Abertos<span class="n"></span></button>
+    <button class="chip" data-f="fav" aria-pressed="false">⭐ Favoritos<span class="n"></span></button>
     <button class="chip" data-f="previsto" aria-pressed="false">🟡 Previstos<span class="n"></span></button>
-    <button class="chip" data-f="area" aria-pressed="false">⭐ Minha área<span class="n"></span></button>
+    <button class="chip" data-f="area" aria-pressed="false">🎯 Minha área<span class="n"></span></button>
     <button class="chip" data-f="tudo" aria-pressed="false">Tudo<span class="n"></span></button>
   </div>
   <input type="search" id="busca" placeholder="Buscar (ex.: TRT, UFMG, TI…)" autocomplete="off">
@@ -123,6 +125,7 @@
   function passa(it, f){
     if (f === 'aberto') return it.fase === 'aberto';
     if (f === 'previsto') return it.fase === 'previsto';
+    if (f === 'fav') return !!it.favorito && !!it.fase;
     if (f === 'area') return !!it.minha_area && (it.fase === 'aberto' || it.fase === 'previsto');
     return true;
   }
@@ -144,10 +147,11 @@
         (filtro === 'aberto' ? 'Nenhum concurso federal aberto para BH no momento. O monitor continua vigiando. 👀' : 'Nada por aqui ainda.')));
     }
     itens.slice(0, limite).forEach(function(it){
-      var c = el('article', 'card' + (it.minha_area ? ' star' : ''));
+      var c = el('article', 'card' + (it.favorito ? ' star' : ''));
       var tags = el('div', 'tags');
       if (it.fase) tags.appendChild(el('span', 'tag ' + it.fase, FASE[it.fase] || it.fase));
-      if (it.minha_area) tags.appendChild(el('span', 'tag', '⭐ sua área'));
+      if (it.favorito) tags.appendChild(el('span', 'tag fav', '⭐ ' + it.favorito));
+      if (it.minha_area) tags.appendChild(el('span', 'tag', '🎯 sua área'));
       tags.appendChild(el('span', 'tag', LOCAL[it.local] || ''));
       c.appendChild(tags);
       var a = el('a', 't', it.titulo); var u = seguro(it.url);
@@ -203,8 +207,10 @@
       document.getElementById('status').textContent = ue.quando
         ? 'Última verificação: ' + quando(ue.quando) + ' · ' + s.ok + '/' + s.ativas + ' fontes ok' + (horas > 14 ? ' · ⚠️ atrasado' : '')
         : 'Aguardando a primeira verificação';
-      if (!(d.itens || []).some(function(it){ return it.fase === 'aberto'; }) && (d.itens || []).some(function(it){ return it.fase === 'previsto'; })){
-        document.querySelector('.chip[data-f=previsto]').click(); return;
+      var its = d.itens || [];
+      if (!its.some(function(it){ return it.fase === 'aberto'; })){
+        var alvo = its.some(function(it){ return it.favorito && it.fase; }) ? 'fav' : 'previsto';
+        document.querySelector('.chip[data-f=' + alvo + ']').click(); return;
       }
       desenhar();
     })

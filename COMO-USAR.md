@@ -21,6 +21,10 @@ do Claude e sem saber programar. Vá com calma, um passo de cada vez.
 ```
 
 - Ele **não usa o Claude**. Funciona mesmo sem créditos.
+- **⭐ Favoritos** (TRT-3, TRF-6, CNU, UFMG, CEFET-MG, IFMG): avisa **tudo** — previsão, banca,
+  edital, inscrições, prova, gabarito, resultado.
+- **Outros concursos federais:** avisa **só quando sai edital ou abrem inscrições**.
+  As previsões deles ficam no painel, sem notificar.
 - Ele **lembra** o que já avisou, então não manda a mesma coisa duas vezes.
 - Se uma fonte (site) parar de funcionar, ele **avisa** e continua com as outras.
 - Toda segunda de manhã chega um **"estou funcionando"** com o resumo da semana.
@@ -62,9 +66,11 @@ App **ntfy** → **+** → tópico `concursos-jean-n6d05xedj2` → **Subscribe**
 
 | Notificação | O que significa |
 |---|---|
-| **⭐ TRT-3 — Inscrições/edital** | Edital saiu ou inscrições abertas **e** fala da sua área (TI, Analista Judiciário…). Prioridade máxima. |
-| **UFMG — Inscrições/edital** | Edital/inscrições de concurso federal em BH/região |
-| **INSS — Previsto/autorizado** | Concurso autorizado, banca definida, edital em breve |
+| **⭐ TRT-3 — Inscrições/edital** | Um **favorito** teve edital publicado / inscrições abertas. Prioridade máxima. |
+| **⭐ TRT-3 — Previsto/autorizado** | Novidade de um favorito: autorização, banca definida, edital em breve |
+| **⭐ TRT-3 — Em andamento** | Favorito: local de prova, gabarito, resultado, convocação |
+| **🎯 Banco do Brasil — Inscrições/edital** | Edital de outro órgão que **fala da sua área** (TI, Analista Judiciário…) |
+| **INSS — Inscrições/edital** | Edital/inscrições de outro concurso federal (BH/região ou nacional) |
 | **📋 Mais 5 novidades** | Quando aparecem muitas de uma vez, o resto vem num resumo |
 | **⚠️ Fonte com problema** | Um site parou de responder 3 vezes seguidas (as outras fontes seguem normais) |
 | **📅 Resumo semanal** | Toda segunda: "estou funcionando" + números da semana |
@@ -78,7 +84,7 @@ O local aparece assim:
 - 🇧🇷 **Nacional** — concurso do Brasil todo (INSS, PF, Banco do Brasil, CNU…), que costuma ter vaga em BH
 
 ### Onde ver a lista completa
-- **Painel:** https://niinty.github.io/monitor-concursos/ (filtros: Abertos, Previstos, ⭐ Minha área)
+- **Painel:** https://niinty.github.io/monitor-concursos/ (filtros: Abertos, ⭐ Favoritos, Previstos, 🎯 Minha área)
 - **No GitHub:** a página inicial do repositório mostra os últimos 40 encontrados
 
 > ⚠️ O monitor **encontra e avisa**. Sempre confira o **edital oficial** antes de se inscrever
@@ -118,7 +124,17 @@ Se você digitou algo errado, chega no celular: **"⚠️ Erro no config.yaml"**
 
 ### 4.3 Receitas prontas
 
-**a) Adicionar uma palavra da sua área (ganha ⭐)** — procure `minha_area:` e acrescente:
+**⭐ Adicionar ou tirar um favorito** — procure `favoritos:` (bem no começo do arquivo):
+```yaml
+favoritos:
+  - "TRT-3"
+  - "TRF-6"
+  - "TRE-MG"                   # ← novo favorito
+```
+Escreva a sigla do jeito que aparece na lista `orgaos:` (ex.: "INSS", "Banco do Brasil",
+"TRE-MG"). Para tirar um favorito, apague a linha dele.
+
+**a) Adicionar uma palavra da sua área (ganha 🎯)** — procure `minha_area:` e acrescente:
 ```yaml
 minha_area:
   - "Tecnologia da Informação"
@@ -186,8 +202,12 @@ clique na versão anterior → copie o conteúdo → edite o arquivo atual e col
 ### 4.4 Quantas notificações?
 No `config.yaml`, parte `notificacao:` e `filtros:`:
 - `max_por_verificacao: 6` → máximo de avisos separados por verificação
-- `avisar_nas_fases: [aberto, previsto]` → tire `previsto` para só receber edital publicado
-- `nao_repetir_por_dias: 10` → não repete o mesmo órgão na mesma fase por 10 dias
+- `avisar_nas_fases: [aberto]` → para os **não favoritos**, só edital/inscrições.
+  Troque por `[aberto, previsto]` se quiser saber também das previsões deles.
+- `favoritos_avisar_nas_fases: [aberto, previsto, andamento]` → tire `andamento` se não
+  quiser avisos de gabarito/resultado dos favoritos
+- `nao_repetir_por_dias: 10` / `favoritos_nao_repetir_por_dias: 3` → quantos dias sem repetir
+  aviso do mesmo órgão na mesma fase
 
 ---
 
@@ -225,8 +245,9 @@ os dois trocando `ativo: nao` por `ativo: sim`.)
 Use a receita **b** (ignorar). Se for um órgão inteiro, apague o bloco dele em `orgaos:`.
 
 **Deixei de receber algo que devia**
-Veja no painel em **Tudo** se ele achou. Se achou mas não avisou, a fase pode ter sido
-"Em andamento". Se nem achou, acrescente uma busca no Google Notícias (receita **f**)
+Veja no painel em **Tudo** se ele achou. Se achou mas não avisou, provavelmente não era
+favorito e a fase era "Previsto" ou "Em andamento" — se quiser acompanhar tudo desse órgão,
+coloque-o nos favoritos. Se nem achou, acrescente uma busca no Google Notícias (receita **f**)
 ou vigie a página do órgão (receita **d**).
 
 ---

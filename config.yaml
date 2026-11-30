@@ -42,28 +42,54 @@ notificacao:
 
 
 # ---------------------------------------------------------------------
-#  2) O QUE CONTA COMO "RELEVANTE"
+#  2) ⭐ FAVORITOS — os concursos que você acompanha de perto
+# ---------------------------------------------------------------------
+#  Para os favoritos chega aviso de TUDO: previsão, banca, edital,
+#  inscrições, local de prova, gabarito, resultado...
+#  Para todos os outros concursos federais, só chega aviso quando
+#  sai EDITAL ou abrem INSCRIÇÕES (o resto fica só no painel).
+#
+#  Escreva a sigla ou o nome do órgão (igual aparece na lista "orgaos").
+#  Para adicionar: copie uma linha e troque o nome. Para tirar: apague a linha.
+favoritos:
+  - "TRT-3"
+  - "TRF-6"
+  - "CNU"
+  - "UFMG"
+  - "CEFET-MG"
+  - "IFMG"
+
+
+# ---------------------------------------------------------------------
+#  3) O QUE CONTA COMO "RELEVANTE"
 # ---------------------------------------------------------------------
 filtros:
   # Notícias mais antigas que isso (em dias) são ignoradas.
   dias_maximos: 21
 
-  # Quais fases do concurso geram notificação:
-  #   aberto   = edital publicado / inscrições abertas
-  #   previsto = autorizado, banca definida, comissão formada, edital em breve
-  #   andamento = resultado, gabarito, convocação (normalmente NÃO interessa)
-  avisar_nas_fases: [aberto, previsto]
+  # Fases do concurso:
+  #   aberto    = edital publicado / inscrições abertas
+  #   previsto  = autorizado, banca definida, comissão formada, edital em breve
+  #   andamento = local de prova, gabarito, resultado, convocação
+  #
+  # Concursos que NÃO são favoritos: em quais fases avisar.
+  # (Quer saber também das previsões? Troque por: [aberto, previsto])
+  avisar_nas_fases: [aberto]
+
+  # FAVORITOS: em quais fases avisar.
+  favoritos_avisar_nas_fases: [aberto, previsto, andamento]
 
   # Não repete aviso do MESMO órgão na MESMA fase por tantos dias
   # (evita 10 notificações iguais de sites diferentes sobre o mesmo edital).
   nao_repetir_por_dias: 10
+  favoritos_nao_repetir_por_dias: 3
 
   # Notícias de jornal/blog só viram aviso se forem de até tantos dias atrás
   # (o Google Notícias mistura notícias antigas nos resultados).
   avisar_noticias_de_ate_dias: 2
 
 
-# Palavras da SUA área. Quando aparecerem, a notificação ganha uma ⭐
+# Palavras da SUA área. Quando aparecerem, a notificação ganha um 🎯
 # e fica com prioridade mais alta no celular.
 minha_area:
   - "Tecnologia da Informação"
@@ -123,7 +149,7 @@ ignorar:
 
 
 # ---------------------------------------------------------------------
-#  3) ÓRGÃOS FEDERAIS QUE O MONITOR RECONHECE
+#  4) ÓRGÃOS FEDERAIS QUE O MONITOR RECONHECE
 # ---------------------------------------------------------------------
 #  nome:     como aparece na notificação
 #  termos:   jeitos de escrever o nome (siglas, nome completo...)
@@ -334,7 +360,7 @@ estadual_ou_municipal:
 
 
 # ---------------------------------------------------------------------
-#  4) ONDE FICA BH E REGIÃO
+#  5) ONDE FICA BH E REGIÃO
 # ---------------------------------------------------------------------
 locais:
   # 📍 BH e Região Metropolitana (o que você mais quer)
@@ -514,7 +540,7 @@ locais:
 
 
 # ---------------------------------------------------------------------
-#  5) PALAVRAS QUE DEFINEM A FASE DO CONCURSO
+#  6) PALAVRAS QUE DEFINEM A FASE DO CONCURSO
 #     (normalmente não precisa mexer aqui)
 # ---------------------------------------------------------------------
 fases:
@@ -654,7 +680,7 @@ palavras_concurso:
 
 
 # ---------------------------------------------------------------------
-#  6) FONTES (ONDE O MONITOR PROCURA)
+#  7) FONTES (ONDE O MONITOR PROCURA)
 # ---------------------------------------------------------------------
 #  Tipos de fonte:
 #   dou          = busca no Diário Oficial da União (fonte oficial)
