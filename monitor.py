@@ -307,7 +307,7 @@ def explicar_erro(e):
         if cod == 404:
             return "esse endereço não existe mais (erro 404) — confira o url no config.yaml"
         return f"o site respondeu com erro {cod}"
-    return re.sub(r"https?://\S+", "", txt)[:250]
+    return re.sub(r"https?://\S+", "", txt)[:400]
 
 
 # =============================================================================
@@ -435,6 +435,16 @@ LINKS_INUTEIS = preparar_termos(["apostila", "apostilas", "simulado", "simulados
 
 DOU_BUSCA = "https://www.in.gov.br/consulta/-/buscar/dou"
 DOU_LINK = "https://www.in.gov.br/web/dou/-/"
+DOU_CABECALHOS = {"User-Agent": "Mozilla/5.0 (compatible; monitor-concursos/1.0)",
+                  "Accept": "text/html,application/xhtml+xml;q=0.9,*/*;q=0.8", "Cache-Control": "no-cache"}
+
+
+def baixar_dou(url, params):
+    r = requests.get(url, params=params, headers=DOU_CABECALHOS, timeout=(15, 40))
+    r.raise_for_status()
+    if "Request Rejected" in r.text[:600]:
+        raise RuntimeError("o firewall do DOU recusou o acesso (bloqueia servidores de fora do Brasil)")
+    return r
 
 
 def coletar_dou(fonte):
@@ -447,7 +457,7 @@ def coletar_dou(fonte):
                   "publishTo": hoje.strftime("%d-%m-%Y")}
         try:
             for pagina in range(1, 6):  # até 5 páginas de 20 resultados por busca
-                r = baixar(DOU_BUSCA, params=params)
+                r = baixar_dou(DOU_BUSCA, params)
                 sopa = BeautifulSoup(r.text, "html.parser")
                 tag = sopa.find("script", id="_br_com_seatecnologia_in_buscadou_BuscaDouPortlet_params")
                 if tag is None:
@@ -502,7 +512,7 @@ def _dou_leitura_jornal(dias):
         dia = agora() - timedelta(days=d)
         if dia.weekday() >= 5:
             continue
-        r = baixar("https://www.in.gov.br/leiturajornal", params={"data": dia.strftime("%d-%m-%Y"), "secao": "do3"})
+        r = baixar_dou("https://www.in.gov.br/leiturajornal", {"data": dia.strftime("%d-%m-%Y"), "secao": "do3"})
         sopa = BeautifulSoup(r.text, "html.parser")
         tag = sopa.find("script", id="params") or sopa.find(
             "script", id="_br_com_seatecnologia_in_buscadou_BuscaDouPortlet_params")
