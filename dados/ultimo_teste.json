@@ -1,0 +1,234 @@
+{
+ "quando": "2026-11-30T12:55:49.039359-03:00",
+ "relatorio": [
+  {
+   "fonte": "Google Notícias",
+   "ok": true,
+   "itens": 401,
+   "relevantes": 6,
+   "descartados": {
+    "não é federal": 142,
+    "ignorado (professores visitantes)": 1,
+    "ignorado (professores substitutos)": 2,
+    "ignorado (professor visitante)": 4,
+    "ignorado (juiz)": 6,
+    "não fala de concurso": 24,
+    "ignorado (magistratura)": 1,
+    "interior de MG, longe de BH": 1,
+    "ignorado (procurador)": 7,
+    "ignorado (cursos tecnicos)": 3,
+    "ignorado (vestibular)": 2,
+    "não diz o local": 2,
+    "ignorado (especializacao)": 1,
+    "ignorado (professores temporarios)": 1,
+    "ignorado (residencia medica)": 1,
+    "ignorado (medicos)": 1,
+    "outro estado": 5,
+    "ignorado (defensor)": 2
+   }
+  },
+  {
+   "fonte": "PCI Concursos — Sudeste (MG)",
+   "ok": true,
+   "itens": 348,
+   "relevantes": 0,
+   "descartados": {
+    "não é federal": 198,
+    "não fala de concurso": 111,
+    "outro estado": 5,
+    "ignorado (medico)": 5,
+    "ignorado (professor substituto)": 23,
+    "ignorado (professor adjunto)": 1,
+    "ignorado (professor visitante)": 2,
+    "ignorado (magisterio superior)": 1
+   }
+  },
+  {
+   "fonte": "PCI Concursos — Nacional",
+   "ok": true,
+   "itens": 36,
+   "relevantes": 0,
+   "descartados": {
+    "não é federal": 30,
+    "não fala de concurso": 3,
+    "não diz o local": 1
+   }
+  },
+  {
+   "fonte": "Estratégia Concursos (blog)",
+   "ok": true,
+   "itens": 10,
+   "relevantes": 0,
+   "descartados": {
+    "não é federal": 8,
+    "ignorado (medicos)": 1
+   }
+  },
+  {
+   "fonte": "Gran Concursos (blog)",
+   "ok": true,
+   "itens": 30,
+   "relevantes": 0,
+   "descartados": {
+    "não é federal": 15,
+    "não fala de concurso": 1,
+    "ignorado (medico)": 1,
+    "outro estado": 2,
+    "ignorado (licitacao)": 1,
+    "ignorado (magistratura)": 1,
+    "ignorado (juiz)": 1
+   }
+  },
+  {
+   "fonte": "UFMG — página de concursos",
+   "ok": true,
+   "itens": 85,
+   "relevantes": 0,
+   "descartados": {
+    "link sem cara de edital de abertura": 72,
+    "ignorado (magisterio superior)": 10,
+    "ignorado (estagio)": 3
+   }
+  },
+  {
+   "fonte": "CEFET-MG — concursos",
+   "ok": true,
+   "itens": 5,
+   "relevantes": 0,
+   "descartados": {
+    "link sem cara de edital de abertura": 5
+   }
+  },
+  {
+   "fonte": "IFMG — concursos",
+   "ok": true,
+   "itens": 6,
+   "relevantes": 0,
+   "descartados": {
+    "link sem cara de edital de abertura": 6
+   }
+  },
+  {
+   "fonte": "TRT-3 — concursos de servidores",
+   "ok": true,
+   "itens": 15,
+   "relevantes": 0,
+   "descartados": {
+    "link sem cara de edital de abertura": 15
+   }
+  }
+ ],
+ "seriam_avisados": [],
+ "encontrados": [
+  {
+   "id": "8252d459b6701243",
+   "titulo": "Concurso IBGE 2026: inscrições prorrogadas para 27 mil vagas; 67 localidades não tinham inscritos",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQckpFcm5yMU1YQVduTlJCeENRUmh1Yk1uYlY0OFo0N0lRaVJDZGJZME1OYS00UVdNUWlGQk5kbVFuaXE5N0lHQmNwLUs3OFJLS1Vta1huZXRIV2FlUEREeG9wS3ZCREpxSGwzWUE5N3VDTmtyWF93RERVLVNCSlFCQ2RVbVhvaUVUU2NtN0VPNmszNko0bTdGVWE3dV9WSHlvR1psc0RXSFNvYnIybjMwUWNtQm96ZEdYbF9FbE1DRm5sVTFhRVFxc29n?oc=5",
+   "data": "2026-11-26T16:22:18-03:00",
+   "encontrado_em": "2026-11-30T12:55:39.290010-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Proximos Concursos",
+   "orgao": "IBGE",
+   "orgaos": [
+    "IBGE"
+   ],
+   "local": "nacional",
+   "fase": "aberto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "notificado": false,
+   "obs": "notícia não é de agora"
+  },
+  {
+   "id": "ca5d0854efefd261",
+   "titulo": "Novo concurso da Receita Federal avança com autorização para contratação da FGV",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZHpfY1R1c09zVXV1VW9NdE5KcXY2ZktuOEFrMXJNR0NRTTkyZDQtOHNJa1pKOTBFQWRiSFVSb0NxU1gtTFk5R1RBOXM2UHRYSGZ4WGlxYkxpS1QwYjE5ZEtjZ1h0YlA5T3FtUUlSQ0RIVXVFVWVXV3BBTHUzTEtZS2JEcDQtZDJUeHV3VV9JOXF4R0Rqc2puMkpBQUN1cWFxWUZtUE93?oc=5",
+   "data": "2026-11-25T09:11:00-03:00",
+   "encontrado_em": "2026-11-30T12:55:39.292518-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Âncora 1",
+   "orgao": "Receita Federal",
+   "orgaos": [
+    "Receita Federal"
+   ],
+   "local": "nacional",
+   "fase": "previsto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "notificado": false,
+   "obs": "notícia não é de agora"
+  },
+  {
+   "id": "8ee9b8b9964fd4f9",
+   "titulo": "IBGE lança edital com vagas de recenseador para Petrópolis",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX0J0bUVReTNMWVdtd2lnWGl2LVZ4eDdBdFpRWlc1clhnWnQwWWNnY183bzRqWHRWc3pUdXl4T1E5RWtrUzZmUDNydEVkdURQZFduc0NSa2hQZzY0Vk1hSEVDSEVNdjNzck9kMlNIYjI4NldLdWc1cDhWMVRIME1UeUpmSGNCMEhrZTNicURFcGYzbG05bE9tSFBsbHFJRkxhSEs4WHczSzJKdw?oc=5",
+   "data": "2026-11-25T05:00:00-03:00",
+   "encontrado_em": "2026-11-30T12:55:39.294764-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Diário de Petrópolis",
+   "orgao": "IBGE",
+   "orgaos": [
+    "IBGE"
+   ],
+   "local": "nacional",
+   "fase": "aberto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "notificado": false,
+   "obs": "notícia não é de agora"
+  },
+  {
+   "id": "f18b899d0e09faeb",
+   "titulo": "Concurso Receita Federal com 146 vagas terá organização da FGV",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyRzJzZHF0cHp2N3Z5SDZJMXNLX2d5VWNXNjdxSV9FN2diMHlhQWlOOWhVQ1Fwd0JIWnFqb0lQc3ZNSVJYbU5mWEJLRnRhcWZjYXByb2Y3OWpUbjQ0bzM2dzJkaVhYTlVCUVROUUd4SmFWcU0ya05hdmQtV01jMTA?oc=5",
+   "data": "2026-11-25T13:30:00-03:00",
+   "encontrado_em": "2026-11-30T12:55:39.296699-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Jornal da Orla",
+   "orgao": "Receita Federal",
+   "orgaos": [
+    "Receita Federal"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "10f1945f56d2d3ef",
+   "titulo": "Concurso TCU apenas para mulheres está em estudo",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWU5veENMbFphTEE1d1N2blFZZFF3bk1vbERVZGN4VlRrd3RMVWlmY1ZVU0hOX1RxenFsMF9hXzRSZHdIaDdBNGM2dl9kV2EyeUh5c3dmd3plVmQ1TDRjTDVWV09zMGlkUDh6TUVIUFlISmlzM1BsbjExZ0t0QWp0ZEx3OEFKTERHUm9rVWdPZw?oc=5",
+   "data": "2026-11-23T06:31:00-03:00",
+   "encontrado_em": "2026-11-30T12:55:39.306958-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Degrau Cultural",
+   "orgao": "CGU / TCU",
+   "orgaos": [
+    "CGU / TCU"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "tcu",
+   "notificado": false,
+   "obs": "fase não avisada"
+  }
+ ]
+}
