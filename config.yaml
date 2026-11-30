@@ -58,6 +58,10 @@ filtros:
   # (evita 10 notificações iguais de sites diferentes sobre o mesmo edital).
   nao_repetir_por_dias: 10
 
+  # Notícias de jornal/blog só viram aviso se forem de até tantos dias atrás
+  # (o Google Notícias mistura notícias antigas nos resultados).
+  avisar_noticias_de_ate_dias: 2
+
 
 # Palavras da SUA área. Quando aparecerem, a notificação ganha uma ⭐
 # e fica com prioridade mais alta no celular.
@@ -607,10 +611,15 @@ fases:
     - "projeto básico"
   andamento:
     - "resultado"
+    - "resultados"
     - "gabarito"
+    - "gabaritos"
     - "convocação"
+    - "convocações"
     - "convoca"
+    - "convocados"
     - "nomeação"
+    - "nomeações"
     - "nomeia"
     - "nomeados"
     - "homologação"

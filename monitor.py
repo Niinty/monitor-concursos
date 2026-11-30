@@ -766,6 +766,9 @@ def executar(modo, gatilho):
     nao_repetir = timedelta(days=int(cfg["filtros"].get("nao_repetir_por_dias", 10)))
     dias_max = timedelta(days=int(cfg["filtros"].get("dias_maximos", 21)))
     fases_aviso = set(cfg["filtros"].get("avisar_nas_fases") or ["aberto", "previsto"])
+    # Notícia só vira aviso se for recente (o Google devolve notícias antigas misturadas)
+    frescor = timedelta(days=float(cfg["filtros"].get("avisar_noticias_de_ate_dias", 2)))
+    chaves_na_rodada = set()
     vistos = estado["vistos"]
     historico = estado["historico"]
     candidatos, silenciosos, relatorio = [], [], []
@@ -833,14 +836,17 @@ def executar(modo, gatilho):
                 silenciosos.append(reg)
             elif reg["fase"] not in fases_aviso:
                 reg["obs"] = "fase não avisada"
+            elif fonte["tipo"] in ("rss", "google_news") and data and agora() - data > frescor:
+                reg["obs"] = "notícia não é de agora"
             else:
                 chave_aviso = chave_de_aviso(reg)
                 ultimo = para_data(estado["avisos_recentes"].get(chave_aviso))
                 usa_janela = fonte["tipo"] in ("rss", "google_news")
-                if usa_janela and ultimo and agora() - ultimo < nao_repetir:
+                if usa_janela and ((ultimo and agora() - ultimo < nao_repetir) or chave_aviso in chaves_na_rodada):
                     reg["obs"] = "mesmo órgão já avisado há pouco"
                 else:
                     candidatos.append(reg)
+                    chaves_na_rodada.add(chave_aviso)
             historico.insert(0, reg)
 
         log(f"   {len(itens)} itens lidos, {relevantes} relevantes novos"
@@ -936,6 +942,8 @@ def executar(modo, gatilho):
 
     if modo == "teste":
         salvar_json(ARQ_TESTE, {"quando": agora().isoformat(), "relatorio": relatorio,
+                                "seriam_avisados": [{k: r.get(k) for k in ("orgao", "membro", "fase", "local", "titulo",
+                                                                             "data", "fonte")} for r in candidatos],
                                 "encontrados": titulos_rodada[:200]})
         log(f"\nMODO TESTE: nada foi notificado nem salvo. {len(titulos_rodada)} itens relevantes novos.")
         for r in titulos_rodada[:60]:
