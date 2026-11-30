@@ -1,0 +1,95 @@
+# Agendamento do monitor de concursos.
+# Os horários do "cron" são em UTC (horário de Brasília + 3 horas).
+#   '7 10 * * *' = 07:07 em Brasília
+#   '7 15 * * *' = 12:07 em Brasília
+#   '7 21 * * *' = 18:07 em Brasília
+# Para mudar um horário, troque só o segundo número (a hora em UTC).
+# O GitHub às vezes atrasa alguns minutos — é normal.
+
+name: Monitor de Concursos
+
+on:
+  schedule:
+    - cron: '7 10 * * *'
+    - cron: '7 15 * * *'
+    - cron: '7 21 * * *'
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: 'O que fazer'
+        type: choice
+        default: normal
+        options:
+          - normal
+          - notificacao-teste
+          - teste
+  push:
+    branches: [main]
+    paths:
+      - 'config.yaml'
+      - 'monitor.py'
+      - 'requirements.txt'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: monitor-concursos
+  cancel-in-progress: false
+
+jobs:
+  monitorar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Baixar o app
+        uses: actions/checkout@v7
+
+      - name: Preparar Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Instalar bibliotecas
+        run: pip install -r requirements.txt
+
+      - name: Procurar concursos
+        env:
+          MODO: ${{ github.event.inputs.modo || 'normal' }}
+          GATILHO: ${{ github.event_name }}
+          MENSAGEM_COMMIT: ${{ github.event.head_commit.message }}
+          NTFY_TOPICO: ${{ secrets.NTFY_TOPICO }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python monitor.py --modo "$MODO" --gatilho "$GATILHO"
+
+      - name: Salvar resultados
+        if: always()
+        run: |
+          git config user.name "monitor-concursos[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A dados docs README.md
+          if git diff --cached --quiet; then echo "Nada para salvar."; exit 0; fi
+          git commit -q -m "Verificação automática $(TZ=America/Sao_Paulo date '+%d/%m %H:%M')"
+          for i in 1 2 3 4; do
+            git pull --rebase -q && git push -q && exit 0
+            sleep $((i * 5))
+          done
+          echo "Não consegui salvar os resultados." && exit 1
+
+      - name: Avisar no celular se algo deu errado
+        if: failure()
+        env:
+          NTFY_TOPICO: ${{ secrets.NTFY_TOPICO }}
+          LINK: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          if [ -f "$RUNNER_TEMP/monitor_avisou_erro" ]; then exit 0; fi
+          TOPICO="${NTFY_TOPICO:-$(grep -E '^\s*ntfy_topico:' config.yaml | head -1 | sed -E 's/^[^:]*:\s*"?([^"#]*)"?.*$/\1/' | tr -d ' ')}"
+          [ -z "$TOPICO" ] && exit 0
+          curl -s -m 20 \
+            -H "Title: Monitor de concursos falhou" \
+            -H "Tags: x" \
+            -H "Click: $LINK" \
+            -d "A verificacao automatica deu erro. Toque para ver os detalhes no GitHub. Na proxima verificacao ele tenta de novo." \
+            "https://ntfy.sh/$TOPICO" > /dev/null || true

@@ -1,0 +1,692 @@
+# =====================================================================
+#  CONFIGURAÇÃO DO MONITOR DE CONCURSOS FEDERAIS (BH E REGIÃO)
+# =====================================================================
+#
+#  Este é o ÚNICO arquivo que você precisa mexer no dia a dia.
+#  Dá para editar pelo próprio site do GitHub (ícone de lápis ✏️).
+#
+#  REGRAS DE OURO para não quebrar nada:
+#   1. Linhas que começam com # são só comentários (explicações).
+#   2. Respeite os espaços no começo das linhas (use ESPAÇOS, nunca TAB).
+#   3. Para adicionar um item numa lista, copie uma linha parecida
+#      e troque só o texto. Ex.:   - "Nova palavra"
+#   4. Pode escrever com ou sem acento, maiúscula ou minúscula:
+#      o monitor entende "Informática" = "informatica" = "INFORMATICA".
+#   5. Se errar algo, o monitor avisa no celular qual linha está errada.
+#      Para desfazer: no GitHub, abra o arquivo → "History" → versão anterior.
+#
+# =====================================================================
+
+
+# ---------------------------------------------------------------------
+#  1) NOTIFICAÇÕES NO CELULAR
+# ---------------------------------------------------------------------
+notificacao:
+  # Nome do "canal" no app ntfy. Tem que ser IGUAL ao que você assinou no app.
+  ntfy_topico: "concursos-jean-n6d05xedj2"
+  ntfy_servidor: "https://ntfy.sh"
+
+  # Telegram (opcional). Deixe "nao" se não for usar.
+  # Para ligar, veja o COMO-USAR.md (parte "Telegram").
+  telegram: nao
+
+  # No máximo quantas notificações separadas por verificação.
+  # Se tiver mais novidades que isso, chega 1 resumo com o resto.
+  max_por_verificacao: 6
+
+  # Toda segunda-feira de manhã chega um "estou funcionando" com o resumo da semana.
+  resumo_semanal: sim
+
+  # Endereço do painel (página com a lista completa).
+  painel_url: "https://niinty.github.io/monitor-concursos/"
+
+
+# ---------------------------------------------------------------------
+#  2) O QUE CONTA COMO "RELEVANTE"
+# ---------------------------------------------------------------------
+filtros:
+  # Notícias mais antigas que isso (em dias) são ignoradas.
+  dias_maximos: 21
+
+  # Quais fases do concurso geram notificação:
+  #   aberto   = edital publicado / inscrições abertas
+  #   previsto = autorizado, banca definida, comissão formada, edital em breve
+  #   andamento = resultado, gabarito, convocação (normalmente NÃO interessa)
+  avisar_nas_fases: [aberto, previsto]
+
+  # Não repete aviso do MESMO órgão na MESMA fase por tantos dias
+  # (evita 10 notificações iguais de sites diferentes sobre o mesmo edital).
+  nao_repetir_por_dias: 10
+
+
+# Palavras da SUA área. Quando aparecerem, a notificação ganha uma ⭐
+# e fica com prioridade mais alta no celular.
+minha_area:
+  - "Tecnologia da Informação"
+  - "Informática"
+  - "TI"
+  - "Segurança da Informação"
+  - "LGPD"
+  - "Proteção de Dados"
+  - "Ciência da Computação"
+  - "Analista de Sistemas"
+  - "Suporte Técnico"
+  - "Analista Judiciário"
+  - "Técnico Judiciário"
+  - "Área Administrativa"
+  - "Assistente em Administração"
+  - "Técnico Administrativo"
+  - "Técnico-Administrativo"
+
+
+# Se aparecer alguma destas palavras, o item é IGNORADO.
+# (Apague uma linha se quiser passar a ver aquele tipo de vaga.)
+ignorar:
+  - "Magistério Superior"        # concurso de professor universitário (pede doutorado)
+  - "Professor Substituto"
+  - "Professor Visitante"
+  - "Professor Adjunto"
+  - "Residência Médica"
+  - "Residência Multiprofissional"
+  - "Vestibular"
+  - "SISU"
+  - "Cursos Técnicos"
+  - "Curso Técnico Integrado"
+  - "Pós-Graduação"
+  - "Mestrado"
+  - "Doutorado"
+  - "Estágio"
+  - "Estagiários"
+  - "Jovem Aprendiz"
+  - "Licitação"
+  - "Pregão"
+  - "Leilão"
+
+
+# ---------------------------------------------------------------------
+#  3) ÓRGÃOS FEDERAIS QUE O MONITOR RECONHECE
+# ---------------------------------------------------------------------
+#  nome:     como aparece na notificação
+#  termos:   jeitos de escrever o nome (siglas, nome completo...)
+#  bh:       sim = fica em BH/região (não precisa a notícia citar a cidade)
+#  nacional: sim = concurso costuma ter vagas no Brasil todo (inclusive BH)
+#
+#  Para adicionar um órgão: copie um bloco inteiro (do "- nome" até "termos")
+#  e cole no final da lista, trocando os textos.
+# ---------------------------------------------------------------------
+orgaos:
+  # ---------- Justiça e Ministério Público (sede em BH) ----------
+  - nome: "TRT-3 (Justiça do Trabalho MG)"
+    bh: sim
+    termos: ["TRT-3", "TRT3", "TRT 3", "TRT 3ª", "TRT-3ª", "TRT da 3ª Região", "TRT-MG", "TRT MG", "TRT Minas", "Tribunal Regional do Trabalho da 3ª Região"]
+  - nome: "TRF-6 (Justiça Federal MG)"
+    bh: sim
+    termos: ["TRF-6", "TRF6", "TRF 6", "TRF 6ª", "TRF-6ª", "TRF da 6ª Região", "TRF-MG", "Tribunal Regional Federal da 6ª Região", "Justiça Federal de Minas Gerais", "JFMG", "SJMG", "Seção Judiciária de Minas Gerais"]
+  - nome: "TRE-MG (Justiça Eleitoral)"
+    bh: sim
+    termos: ["TRE-MG", "TRE MG", "Tribunal Regional Eleitoral de Minas Gerais"]
+  - nome: "MPU / MPF / MPT"
+    nacional: sim
+    termos: ["MPU", "Ministério Público da União", "MPF", "Ministério Público Federal", "MPT", "Ministério Público do Trabalho", "MPM", "Procuradoria da República"]
+  - nome: "DPU (Defensoria da União)"
+    nacional: sim
+    termos: ["DPU", "Defensoria Pública da União"]
+  - nome: "Tribunais Superiores / CNJ"
+    nacional: sim
+    termos: ["TST", "STJ", "STM", "TSE", "CNJ", "CJF", "CSJT", "Justiça Militar da União"]
+
+  # ---------- Educação federal em BH e região ----------
+  - nome: "UFMG"
+    bh: sim
+    termos: ["UFMG", "Universidade Federal de Minas Gerais", "Hospital das Clínicas da UFMG", "HC-UFMG"]
+  - nome: "CEFET-MG"
+    bh: sim
+    termos: ["CEFET-MG", "CEFET MG", "Cefet/MG", "Centro Federal de Educação Tecnológica de Minas Gerais"]
+  - nome: "IFMG"
+    bh: sim
+    termos: ["IFMG", "Instituto Federal de Minas Gerais", "Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais"]
+  - nome: "EBSERH (hospitais universitários)"
+    nacional: sim
+    termos: ["EBSERH", "Empresa Brasileira de Serviços Hospitalares"]
+
+  # ---------- Forças Armadas (CIAAR fica em Lagoa Santa!) ----------
+  - nome: "Aeronáutica / CIAAR (Lagoa Santa)"
+    nacional: sim
+    termos: ["CIAAR", "PAMALS", "Aeronáutica", "FAB", "Força Aérea", "EAOAP", "EAOEAR", "QOCon", "CAMAR", "CADAR", "CAFAR"]
+  - nome: "Exército"
+    nacional: sim
+    termos: ["Exército", "EsFCEx", "ESFCEX", "4ª Região Militar", "Oficial Técnico Temporário"]
+  - nome: "Marinha"
+    nacional: sim
+    termos: ["Marinha do Brasil", "Marinha", "CP-CEM", "QC-CA", "Quadro Técnico da Marinha"]
+
+  # ---------- Polícias e fiscalização ----------
+  - nome: "Polícia Federal"
+    nacional: sim
+    termos: ["Polícia Federal", "PF", "DPF"]
+  - nome: "PRF"
+    nacional: sim
+    termos: ["PRF", "Polícia Rodoviária Federal"]
+  - nome: "Receita Federal"
+    nacional: sim
+    termos: ["Receita Federal", "Auditor Fiscal da Receita", "Analista Tributário", "RFB"]
+  - nome: "ABIN"
+    nacional: sim
+    termos: ["ABIN", "Agência Brasileira de Inteligência"]
+
+  # ---------- Previdência, gestão e controle ----------
+  - nome: "INSS"
+    nacional: sim
+    termos: ["INSS", "Instituto Nacional do Seguro Social"]
+  - nome: "CNU (Concurso Nacional Unificado)"
+    nacional: sim
+    termos: ["CNU", "CPNU", "Concurso Nacional Unificado", "Concurso Público Nacional Unificado", "Enem dos Concursos"]
+  - nome: "AGU / PGFN"
+    nacional: sim
+    termos: ["AGU", "Advocacia-Geral da União", "PGFN", "Procuradoria-Geral da Fazenda Nacional"]
+  - nome: "CGU / TCU"
+    nacional: sim
+    termos: ["CGU", "Controladoria-Geral da União", "TCU", "Tribunal de Contas da União"]
+  - nome: "IBGE"
+    nacional: sim
+    termos: ["IBGE", "Instituto Brasileiro de Geografia e Estatística", "Recenseador", "Agente de Pesquisas e Mapeamento"]
+  - nome: "Ministérios (federal)"
+    nacional: sim
+    termos: ["Ministério da Gestão", "MGI", "Ministério da Saúde", "Ministério da Fazenda", "Ministério do Trabalho", "Ministério da Agricultura", "Ministério da Educação", "Ministério da Justiça", "Ministério do Meio Ambiente", "Ministério da Previdência"]
+
+  # ---------- Bancos e empresas públicas federais ----------
+  - nome: "Banco do Brasil"
+    nacional: sim
+    termos: ["Banco do Brasil", "BB"]
+  - nome: "Caixa Econômica Federal"
+    nacional: sim
+    termos: ["Caixa Econômica Federal", "Caixa", "CEF"]
+  - nome: "Banco Central"
+    nacional: sim
+    termos: ["Banco Central", "Bacen", "BCB"]
+  - nome: "BNDES"
+    nacional: sim
+    termos: ["BNDES"]
+  - nome: "Correios"
+    nacional: sim
+    termos: ["Correios", "ECT"]
+  - nome: "Petrobras (REGAP Betim)"
+    nacional: sim
+    termos: ["Petrobras", "Petrobrás", "Transpetro", "REGAP"]
+  - nome: "Serpro / Dataprev"
+    nacional: sim
+    termos: ["Serpro", "Dataprev"]
+  - nome: "Conab"
+    nacional: sim
+    termos: ["Conab", "Companhia Nacional de Abastecimento"]
+
+  # ---------- Agências, autarquias e pesquisa ----------
+  - nome: "Agências reguladoras"
+    nacional: sim
+    termos: ["Anatel", "ANAC", "ANP", "Aneel", "ANS", "Anvisa", "ANTT", "Antaq", "Agência Nacional de Águas", "ANM", "Agência Nacional de Mineração", "Ancine", "CVM", "Susep", "Conselho Administrativo de Defesa Econômica", "INPI", "Inmetro"]
+  - nome: "Meio ambiente e terras"
+    nacional: sim
+    termos: ["Ibama", "ICMBio", "Incra", "Funai", "Funasa", "Iphan", "DNIT", "Dnocs"]
+  - nome: "Pesquisa federal (Embrapa, Fiocruz, CDTN...)"
+    nacional: sim
+    termos: ["Embrapa", "Fiocruz", "Instituto René Rachou", "CNEN", "CDTN", "Centro de Desenvolvimento da Tecnologia Nuclear", "IPEA", "INPE", "CNPq", "Capes", "Fundacentro", "INMET", "Lanagro", "LFDA"]
+
+  # ---------- Conselhos profissionais ----------
+  # São autarquias federais, mas contratam pela CLT (emprego público).
+  # Apague este bloco inteiro se não quiser ver esses concursos.
+  - nome: "Conselho profissional (autarquia federal)"
+    termos: ["Conselho Regional", "CREA-MG", "CRM-MG", "CRC-MG", "CRA-MG", "COREN-MG", "CRO-MG", "CRF-MG", "CRP-MG", "CRECI-MG", "CAU/MG", "CAU-MG", "CRMV-MG", "CREFITO-4", "CRN-9", "CRBio-04", "Conselho Federal"]
+
+
+# Expressões que indicam órgão federal mesmo sem estar na lista acima.
+federal_generico:
+  - "Universidade Federal"
+  - "Instituto Federal"
+  - "Hospital Universitário"
+  - "Tribunal Regional"
+  - "Justiça Federal"
+  - "Justiça do Trabalho"
+  - "Justiça Eleitoral"
+  - "Superintendência Regional"
+  - "Agência Nacional"
+  - "Governo Federal"
+  - "Concurso Federal"
+  - "Concursos Federais"
+  - "Servidor Federal"
+  - "Órgão Federal"
+  - "Órgãos Federais"
+  - "Autarquia Federal"
+  - "Empresa Pública Federal"
+  - "Lei 8.112"
+
+
+# Se o TÍTULO tiver uma destas e NÃO tiver órgão federal, é descartado
+# (são concursos estaduais/municipais).
+estadual_ou_municipal:
+  - "Prefeitura"
+  - "Câmara Municipal"
+  - "Câmara de"
+  - "Município"
+  - "Municipal"
+  - "Estadual"
+  - "Governo de Minas"
+  - "Governo do Estado"
+  - "Assembleia Legislativa"
+  - "ALMG"
+  - "TJMG"
+  - "TJ-MG"
+  - "MPMG"
+  - "MP-MG"
+  - "DPMG"
+  - "TCE-MG"
+  - "PMMG"
+  - "Polícia Militar"
+  - "Polícia Civil"
+  - "PCMG"
+  - "PC-MG"
+  - "Corpo de Bombeiros"
+  - "CBMMG"
+  - "Polícia Penal"
+  - "SEE-MG"
+  - "SEPLAG"
+  - "SEF-MG"
+  - "Cemig"
+  - "Copasa"
+  - "Codemig"
+  - "Fhemig"
+  - "Hemominas"
+  - "UEMG"
+  - "Unimontes"
+  - "Detran"
+  - "Consórcio"
+  - "SAAE"
+
+
+# ---------------------------------------------------------------------
+#  4) ONDE FICA BH E REGIÃO
+# ---------------------------------------------------------------------
+locais:
+  # 📍 BH e Região Metropolitana (o que você mais quer)
+  bh_e_regiao:
+    - "Belo Horizonte"
+    - "BH"
+    - "Grande BH"
+    - "RMBH"
+    - "Região Metropolitana de Belo Horizonte"
+    - "Lagoa Santa"
+    - "Confins"
+    - "Vespasiano"
+    - "Pedro Leopoldo"
+    - "Santa Luzia"
+    - "São José da Lapa"
+    - "Matozinhos"
+    - "Jaboticatubas"
+    - "re:contagem (?!regressiva)"   # cidade de Contagem (e não "contagem regressiva")
+    - "Betim"
+    - "Nova Lima"
+    - "Sabará"
+    - "Ribeirão das Neves"
+    - "Ibirité"
+    - "Sarzedo"
+    - "Brumadinho"
+    - "Caeté"
+    - "Esmeraldas"
+    - "Igarapé"
+    - "Mateus Leme"
+    - "Raposos"
+    - "Rio Acima"
+    - "Sete Lagoas"
+
+  # 📍 Perto de BH (até ~120 km) — avisa, mas com etiqueta diferente
+  perto_de_bh:
+    - "Ouro Preto"
+    - "Itabirito"
+    - "Ouro Branco"
+    - "Conselheiro Lafaiete"
+    - "Congonhas"
+    - "Itabira"
+    - "João Monlevade"
+    - "Divinópolis"
+    - "Itaúna"
+    - "Pará de Minas"
+    - "Curvelo"
+    - "UFOP"
+
+  # 📍 Minas Gerais em geral (o aviso diz "confira a lotação")
+  minas_gerais:
+    - "Minas Gerais"
+    - "MG"
+    - "Minas"
+    - "mineiro"
+    - "mineira"
+
+  # Cidades/instituições LONGE de BH: descarta (a não ser que o concurso seja nacional)
+  longe_de_bh:
+    - "Uberlândia"
+    - "Uberaba"
+    - "Juiz de Fora"
+    - "Montes Claros"
+    - "Governador Valadares"
+    - "Ipatinga"
+    - "Varginha"
+    - "Poços de Caldas"
+    - "Pouso Alegre"
+    - "Lavras"
+    - "Viçosa"
+    - "São João del-Rei"
+    - "Diamantina"
+    - "Teófilo Otoni"
+    - "Patos de Minas"
+    - "Araxá"
+    - "Alfenas"
+    - "Itajubá"
+    - "Barbacena"
+    - "Muriaé"
+    - "Norte de Minas"
+    - "Sul de Minas"
+    - "Triângulo Mineiro"
+    - "Zona da Mata"
+    - "Vale do Jequitinhonha"
+    - "UFU"
+    - "UFJF"
+    - "UFV"
+    - "UFLA"
+    - "Unifal"
+    - "UFTM"
+    - "UFVJM"
+    - "UFSJ"
+    - "Unifei"
+    - "IFNMG"
+    - "IFSULDEMINAS"
+    - "IF Sudeste MG"
+    - "IFTM"
+
+  # Outros estados: se a notícia só fala deles (e não de MG/BH), é descartada
+  outros_estados:
+    - "São Paulo"
+    - "SP"
+    - "Rio de Janeiro"
+    - "RJ"
+    - "Espírito Santo"
+    - "Bahia"
+    - "BA"
+    - "Salvador"
+    - "Goiás"
+    - "Goiânia"
+    - "Distrito Federal"
+    - "DF"
+    - "Brasília"
+    - "Paraná"
+    - "PR"
+    - "Curitiba"
+    - "Santa Catarina"
+    - "SC"
+    - "Florianópolis"
+    - "Rio Grande do Sul"
+    - "RS"
+    - "Porto Alegre"
+    - "Mato Grosso"
+    - "MT"
+    - "MS"
+    - "Cuiabá"
+    - "Campo Grande"
+    - "Pernambuco"
+    - "PE"
+    - "Recife"
+    - "Ceará"
+    - "CE"
+    - "Fortaleza"
+    - "Paraíba"
+    - "João Pessoa"
+    - "Rio Grande do Norte"
+    - "Alagoas"
+    - "Maceió"
+    - "Sergipe"
+    - "Aracaju"
+    - "Piauí"
+    - "Teresina"
+    - "Maranhão"
+    - "São Luís"
+    - "Estado do Pará"
+    - "PA"
+    - "Belém"
+    - "Amazonas"
+    - "Manaus"
+    - "Amapá"
+    - "Macapá"
+    - "Roraima"
+    - "Rondônia"
+    - "Porto Velho"
+    - "Acre"
+    - "Tocantins"
+
+  # 🇧🇷 Expressões de concurso com vagas no Brasil todo
+  nacional:
+    - "todo o Brasil"
+    - "todo o país"
+    - "todos os estados"
+    - "todas as regiões"
+    - "todas as capitais"
+    - "território nacional"
+    - "âmbito nacional"
+    - "abrangência nacional"
+    - "concurso nacional"
+    - "vagas em todo"
+    - "lotação em todo"
+
+
+# ---------------------------------------------------------------------
+#  5) PALAVRAS QUE DEFINEM A FASE DO CONCURSO
+#     (normalmente não precisa mexer aqui)
+# ---------------------------------------------------------------------
+fases:
+  aberto:
+    - "inscrições abertas"
+    - "inscrições estão abertas"
+    - "abre inscrições"
+    - "abrem inscrições"
+    - "abertas as inscrições"
+    - "inscrições começam"
+    - "inscrições iniciam"
+    - "inscrições a partir"
+    - "inscrições até"
+    - "inscrição até"
+    - "inscrições terminam"
+    - "inscrições prorrogadas"
+    - "prorroga inscrições"
+    - "último dia"
+    - "últimos dias"
+    - "abre concurso"
+    - "abre novo concurso"
+    - "abre edital"
+    - "abre processo seletivo"
+    - "edital publicado"
+    - "edital é publicado"
+    - "edital foi publicado"
+    - "publica edital"
+    - "publicado edital"
+    - "publicado o edital"
+    - "saiu edital"
+    - "saiu o edital"
+    - "sai edital"
+    - "sai o edital"
+    - "edital divulgado"
+    - "divulga edital"
+    - "lança edital"
+    - "edital lançado"
+    - "edital aberto"
+    - "novo edital"
+    - "edital de abertura"
+    - "abertura de inscrições"
+    - "abertura das inscrições"
+    - "torna pública a abertura"
+    - "torna público a abertura"
+    - "re:abre \\d+ vagas"
+    - "re:edital\\b.{0,25}\\babertura"
+    - "re:\\babertura\\b.{0,20}\\b(concurso|inscricoes|edital)"
+    - "re:oferta \\d+ vagas"
+  previsto:
+    - "autorizado"
+    - "autoriza"
+    - "autorização"
+    - "banca definida"
+    - "banca escolhida"
+    - "banca contratada"
+    - "contrata banca"
+    - "contratação da banca"
+    - "comissão formada"
+    - "comissão organizadora"
+    - "comissão do concurso"
+    - "edital em breve"
+    - "edital iminente"
+    - "edital previsto"
+    - "edital deve sair"
+    - "deve sair"
+    - "deve ser publicado"
+    - "será publicado"
+    - "sairá"
+    - "em breve"
+    - "aguarda edital"
+    - "edital pode sair"
+    - "previsto"
+    - "previsão"
+    - "solicita concurso"
+    - "pedido de concurso"
+    - "novo concurso"
+    - "próximo concurso"
+    - "terá concurso"
+    - "vai abrir"
+    - "projeto básico"
+  andamento:
+    - "resultado"
+    - "gabarito"
+    - "convocação"
+    - "convoca"
+    - "nomeação"
+    - "nomeia"
+    - "nomeados"
+    - "homologação"
+    - "homologa"
+    - "homologado"
+    - "posse"
+    - "local de prova"
+    - "locais de prova"
+    - "cartão de confirmação"
+    - "recurso"
+    - "classificação"
+    - "aprovados"
+    - "heteroidentificação"
+    - "perícia"
+    - "curso de formação"
+    - "retificação"
+    - "retifica"
+    - "prorrogação da validade"
+    - "prorroga validade"
+
+
+# Palavras que mostram que o assunto é concurso/seleção pública.
+palavras_concurso:
+  - "concurso"
+  - "concursos"
+  - "edital"
+  - "processo seletivo"
+  - "seleção pública"
+  - "certame"
+  - "inscrições"
+  - "vagas"
+
+
+# ---------------------------------------------------------------------
+#  6) FONTES (ONDE O MONITOR PROCURA)
+# ---------------------------------------------------------------------
+#  Tipos de fonte:
+#   dou          = busca no Diário Oficial da União (fonte oficial)
+#   google_news  = busca no Google Notícias (pega jornais e blogs de concurso)
+#   rss          = "feed" de um site (endereço que costuma terminar em /feed/)
+#   pagina       = qualquer página de site: o monitor avisa quando
+#                  aparecer um LINK NOVO que fale de edital/concurso
+#
+#  Para PAUSAR uma fonte: troque  ativo: sim  por  ativo: nao
+#  Para ADICIONAR uma página de um órgão: copie o bloco do "UFMG"
+#  e troque nome, url e orgao.
+# ---------------------------------------------------------------------
+fontes:
+  - nome: "Diário Oficial da União"
+    tipo: dou
+    ativo: sim
+    federal: sim
+    dias: 3
+    buscas:
+      - '"abertura das inscrições"'
+      - '"abertura de inscrições"'
+      - '"concurso público" "Minas Gerais"'
+      - '"processo seletivo simplificado" "Belo Horizonte"'
+
+  - nome: "Google Notícias"
+    tipo: google_news
+    ativo: sim
+    dias: 14
+    buscas:
+      - 'concurso federal "Minas Gerais"'
+      - 'concurso "Belo Horizonte" edital'
+      - 'concurso (TRT-3 OR "TRT-MG" OR TRF6 OR "TRF-6" OR "TRE-MG") edital'
+      - 'concurso (UFMG OR "CEFET-MG" OR IFMG OR EBSERH) edital'
+      - 'concurso ("Concurso Nacional Unificado" OR CNU OR CPNU) edital'
+      - 'concurso (INSS OR "Polícia Federal" OR PRF OR "Receita Federal" OR IBGE) edital'
+      - 'concurso ("Banco do Brasil" OR Caixa OR Correios OR Petrobras OR "Banco Central") edital'
+      - 'concurso (Aeronáutica OR CIAAR OR Exército OR Marinha) edital'
+      - 'concurso (MPU OR AGU OR CGU OR TCU OR DPU) edital'
+
+  - nome: "PCI Concursos — Sudeste (MG)"
+    tipo: pagina
+    ativo: sim
+    url: "https://www.pciconcursos.com.br/concursos/sudeste/"
+    fase_padrao: aberto
+    avisar_na_primeira_vez: sim
+
+  - nome: "PCI Concursos — Nacional"
+    tipo: pagina
+    ativo: sim
+    url: "https://www.pciconcursos.com.br/concursos/nacional/"
+    fase_padrao: aberto
+    avisar_na_primeira_vez: sim
+
+  - nome: "Estratégia Concursos (blog)"
+    tipo: rss
+    ativo: sim
+    url: "https://www.estrategiaconcursos.com.br/blog/feed/"
+
+  - nome: "Gran Concursos (blog)"
+    tipo: rss
+    ativo: sim
+    url: "https://blog.grancursosonline.com.br/feed/"
+
+  - nome: "UFMG — página de concursos"
+    tipo: pagina
+    ativo: sim
+    url: "https://www2.ufmg.br/concursos"
+    orgao: "UFMG"
+
+  - nome: "CEFET-MG — concursos"
+    tipo: pagina
+    ativo: sim
+    url: "https://www.concursopublico.cefetmg.br/"
+    orgao: "CEFET-MG"
+
+  - nome: "IFMG — concursos"
+    tipo: pagina
+    ativo: sim
+    url: "https://portal.concursos.ifmg.edu.br/"
+    orgao: "IFMG"
+
+  - nome: "TRT-3 — concursos de servidores"
+    tipo: pagina
+    ativo: sim
+    url: "https://portal.trt3.jus.br/internet/transparencia/pessoal-1/concursos/servidor-1"
+    orgao: "TRT-3 (Justiça do Trabalho MG)"
+
+  - nome: "TRF-6 — concursos de servidores"
+    tipo: pagina
+    ativo: sim
+    url: "https://portal.trf6.jus.br/concursos-2/concursos-servidores/editaisedocumentos/"
+    orgao: "TRF-6 (Justiça Federal MG)"

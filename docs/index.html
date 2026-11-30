@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Concursos federais · BH</title>
+<meta name="theme-color" content="#0f5132">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔎</text></svg>">
+<style>
+  :root{
+    --bg:#f6f5f1; --card:#ffffff; --ink:#1d1d1b; --muted:#6b6a64; --line:#e4e2da;
+    --green:#0f6b45; --green-bg:#e3f3ea; --amber:#8a5a00; --amber-bg:#fdf1d8;
+    --gray-bg:#eeede8; --red:#b42318; --red-bg:#fde8e6; --accent:#0f5132; --star:#c58a00;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#141513; --card:#1e201d; --ink:#ecebe6; --muted:#a3a29b; --line:#2e312c;
+      --green:#6fd3a0; --green-bg:#173526; --amber:#f2c062; --amber-bg:#3a2d12;
+      --gray-bg:#2a2c28; --red:#ff8b80; --red-bg:#3b1d1a; --accent:#6fd3a0; --star:#f2c062; }
+  }
+  *{box-sizing:border-box}
+  [hidden]{display:none !important}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    padding:env(safe-area-inset-top) 0 calc(24px + env(safe-area-inset-bottom))}
+  .wrap{max-width:760px;margin:0 auto;padding:0 16px}
+  header{padding:22px 0 10px}
+  h1{font-size:1.45rem;margin:0 0 4px;letter-spacing:-.01em}
+  .status{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:.92rem}
+  .dot{width:9px;height:9px;border-radius:50%;background:var(--muted);flex:none}
+  .dot.ok{background:var(--green)} .dot.warn{background:var(--amber)} .dot.bad{background:var(--red)}
+  .chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0 4px;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;
+    padding:7px 13px;font-size:.92rem;white-space:nowrap;cursor:pointer}
+  .chip[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--bg);font-weight:600}
+  .chip .n{opacity:.7;margin-left:4px;font-variant-numeric:tabular-nums}
+  input[type=search]{width:100%;margin:8px 0 6px;padding:10px 12px;border-radius:10px;
+    border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:1rem}
+  .list{display:flex;flex-direction:column;gap:10px;margin-top:8px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 14px}
+  .card.star{border-left:4px solid var(--star)}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+  .tag{font-size:.75rem;padding:2px 8px;border-radius:6px;background:var(--gray-bg);color:var(--muted);font-weight:600}
+  .tag.aberto{background:var(--green-bg);color:var(--green)}
+  .tag.previsto{background:var(--amber-bg);color:var(--amber)}
+  .card a.t{color:var(--ink);text-decoration:none;font-weight:600;font-size:1.02rem;display:block}
+  .card a.t:active{opacity:.6}
+  .meta{color:var(--muted);font-size:.84rem;margin-top:5px}
+  .empty{color:var(--muted);text-align:center;padding:34px 10px;background:var(--card);
+    border:1px dashed var(--line);border-radius:14px}
+  details{margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 14px}
+  summary{cursor:pointer;padding:10px 0;font-weight:600}
+  .src{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--line);font-size:.9rem}
+  .src .dot{margin-top:7px}
+  .src small{display:block;color:var(--muted)}
+  .actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+  .btn{display:block;text-align:center;padding:12px;border-radius:12px;background:var(--card);
+    border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600;font-size:.94rem}
+  .btn.primary{grid-column:1/-1;background:var(--accent);border-color:var(--accent);color:var(--bg)}
+  .foot{color:var(--muted);font-size:.8rem;text-align:center;margin-top:18px}
+  .more{margin:12px auto 0;display:block}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>🔎 Concursos federais · BH</h1>
+    <div class="status"><span class="dot" id="dot"></span><span id="status">Carregando…</span></div>
+  </header>
+
+  <div class="chips" role="toolbar" aria-label="Filtros">
+    <button class="chip" data-f="aberto" aria-pressed="true">🟢 Abertos<span class="n"></span></button>
+    <button class="chip" data-f="previsto" aria-pressed="false">🟡 Previstos<span class="n"></span></button>
+    <button class="chip" data-f="area" aria-pressed="false">⭐ Minha área<span class="n"></span></button>
+    <button class="chip" data-f="tudo" aria-pressed="false">Tudo<span class="n"></span></button>
+  </div>
+  <input type="search" id="busca" placeholder="Buscar (ex.: TRT, UFMG, TI…)" autocomplete="off">
+
+  <div class="list" id="lista"></div>
+  <button class="chip more" id="mais" hidden>Mostrar mais</button>
+
+  <details id="fontesBox">
+    <summary>Saúde das fontes <span id="fontesResumo" style="color:var(--muted);font-weight:400"></span></summary>
+    <div id="fontes"></div>
+  </details>
+
+  <div class="actions">
+    <a class="btn primary" id="lnkRodar" href="#">▶ Verificar agora</a>
+    <a class="btn" id="lnkConfig" href="#">✏️ Editar palavras e sites</a>
+    <a class="btn" id="lnkManual" href="#">📖 Manual</a>
+  </div>
+  <p class="foot">Atualiza sozinho às ~7h, 12h e 18h. Funciona sem o Claude.</p>
+</div>
+
+<script>
+(function(){
+  // Descobre o repositório pelo endereço (niinty.github.io/monitor-concursos)
+  var dono = (location.hostname.split('.')[0] || 'Niinty');
+  var repo = (location.pathname.split('/').filter(Boolean)[0] || 'monitor-concursos');
+  if (location.hostname.indexOf('github.io') < 0) { dono = 'Niinty'; repo = 'monitor-concursos'; }
+  var gh = 'https://github.com/' + dono + '/' + repo;
+  document.getElementById('lnkRodar').href = gh + '/actions/workflows/monitor.yml';
+  document.getElementById('lnkConfig').href = gh + '/edit/main/config.yaml';
+  document.getElementById('lnkManual').href = gh + '/blob/main/COMO-USAR.md';
+
+  var LOCAL = {bh:'📍 BH e região', perto:'📍 Perto de BH', mg:'📍 MG · confira lotação', nacional:'🇧🇷 Nacional'};
+  var FASE = {aberto:'Inscrições / edital', previsto:'Previsto / autorizado', andamento:'Em andamento'};
+  var dados = null, filtro = 'aberto', limite = 40;
+
+  function el(tag, cls, txt){ var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
+  function seguro(u){ return /^https?:\/\//i.test(u || '') ? u : null; }
+  function quando(iso){
+    if (!iso) return '';
+    var d = new Date(iso); if (isNaN(d)) return '';
+    var hoje = new Date(), ontem = new Date(Date.now() - 864e5);
+    var h = d.toLocaleTimeString('pt-BR', {hour:'2-digit', minute:'2-digit'});
+    if (d.toDateString() === hoje.toDateString()) return 'hoje ' + h;
+    if (d.toDateString() === ontem.toDateString()) return 'ontem ' + h;
+    return d.toLocaleDateString('pt-BR', {day:'2-digit', month:'2-digit'}) + ' ' + h;
+  }
+  function sem(s){ return (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
+
+  function passa(it, f){
+    if (f === 'aberto') return it.fase === 'aberto';
+    if (f === 'previsto') return it.fase === 'previsto';
+    if (f === 'area') return !!it.minha_area && (it.fase === 'aberto' || it.fase === 'previsto');
+    return true;
+  }
+
+  function desenhar(){
+    var lista = document.getElementById('lista'); lista.textContent = '';
+    var q = sem(document.getElementById('busca').value.trim());
+    var itens = (dados.itens || []).filter(function(it){
+      if (!passa(it, filtro)) return false;
+      if (!q) return true;
+      return sem([it.titulo, it.orgao, it.fonte, it.veiculo, it.resumo].join(' ')).indexOf(q) >= 0;
+    });
+    document.querySelectorAll('.chip[data-f]').forEach(function(c){
+      var n = (dados.itens || []).filter(function(it){ return passa(it, c.dataset.f); }).length;
+      c.querySelector('.n').textContent = n;
+    });
+    if (!itens.length){
+      lista.appendChild(el('div', 'empty', q ? 'Nada encontrado com essa busca.' :
+        (filtro === 'aberto' ? 'Nenhum concurso federal aberto para BH no momento. O monitor continua vigiando. 👀' : 'Nada por aqui ainda.')));
+    }
+    itens.slice(0, limite).forEach(function(it){
+      var c = el('article', 'card' + (it.minha_area ? ' star' : ''));
+      var tags = el('div', 'tags');
+      if (it.fase) tags.appendChild(el('span', 'tag ' + it.fase, FASE[it.fase] || it.fase));
+      if (it.minha_area) tags.appendChild(el('span', 'tag', '⭐ sua área'));
+      tags.appendChild(el('span', 'tag', LOCAL[it.local] || ''));
+      c.appendChild(tags);
+      var a = el('a', 't', it.titulo); var u = seguro(it.url);
+      if (u){ a.href = u; a.target = '_blank'; a.rel = 'noopener'; }
+      c.appendChild(a);
+      var meta = [it.orgao, it.fonte + (it.veiculo ? ' · ' + it.veiculo : ''), 'achado ' + quando(it.encontrado_em)];
+      if (it.notificado) meta.push('🔔 avisado');
+      c.appendChild(el('div', 'meta', meta.filter(Boolean).join(' · ')));
+      lista.appendChild(c);
+    });
+    var mais = document.getElementById('mais');
+    mais.hidden = itens.length <= limite;
+  }
+
+  function desenharFontes(){
+    var box = document.getElementById('fontes'); box.textContent = '';
+    var fs = dados.fontes || [], ok = 0, ativas = 0;
+    fs.forEach(function(f){
+      if (f.status !== 'pausada') ativas++;
+      if (f.status === 'ok') ok++;
+      var row = el('div', 'src');
+      row.appendChild(el('span', 'dot ' + (f.status === 'ok' ? 'ok' : f.status === 'erro' ? 'bad' : 'warn')));
+      var t = el('div', null, f.nome);
+      var info = f.status === 'pausada' ? 'pausada' :
+        f.status === 'erro' ? ('com problema (' + (f.falhas_seguidas || 1) + 'x seguidas): ' + (f.erro || '')) :
+        f.status === 'ok' ? ('ok · ' + (f.itens != null ? f.itens + ' itens lidos · ' : '') + quando(f.ultimo_ok)) : 'ainda não verificada';
+      t.appendChild(el('small', null, info));
+      row.appendChild(t); box.appendChild(row);
+    });
+    document.getElementById('fontesResumo').textContent = '(' + ok + ' de ' + ativas + ' ok)';
+    return {ok: ok, ativas: ativas};
+  }
+
+  document.querySelectorAll('.chip[data-f]').forEach(function(c){
+    c.addEventListener('click', function(){
+      filtro = c.dataset.f; limite = 40;
+      document.querySelectorAll('.chip[data-f]').forEach(function(x){ x.setAttribute('aria-pressed', x === c); });
+      desenhar();
+    });
+  });
+  document.getElementById('busca').addEventListener('input', function(){ limite = 40; desenhar(); });
+  document.getElementById('mais').addEventListener('click', function(){ limite += 40; desenhar(); });
+
+  fetch('dados.json?t=' + Date.now(), {cache: 'no-store'})
+    .then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function(d){
+      dados = d;
+      var s = desenharFontes();
+      var ue = d.ultima_execucao || {};
+      var horas = ue.quando ? (Date.now() - new Date(ue.quando)) / 36e5 : 999;
+      var dot = document.getElementById('dot');
+      dot.className = 'dot ' + (horas > 14 ? 'bad' : s.ok < s.ativas ? 'warn' : 'ok');
+      document.getElementById('status').textContent = ue.quando
+        ? 'Última verificação: ' + quando(ue.quando) + ' · ' + s.ok + '/' + s.ativas + ' fontes ok' + (horas > 14 ? ' · ⚠️ atrasado' : '')
+        : 'Aguardando a primeira verificação';
+      if (!(d.itens || []).some(function(it){ return it.fase === 'aberto'; }) && (d.itens || []).some(function(it){ return it.fase === 'previsto'; })){
+        document.querySelector('.chip[data-f=previsto]').click(); return;
+      }
+      desenhar();
+    })
+    .catch(function(){
+      document.getElementById('status').textContent = 'Ainda sem dados — a primeira verificação não rodou.';
+      document.getElementById('lista').appendChild(el('div', 'empty', 'Assim que o monitor rodar pela primeira vez, a lista aparece aqui.'));
+    });
+})();
+</script>
+</body>
+</html>
