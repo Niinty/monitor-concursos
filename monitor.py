@@ -232,7 +232,8 @@ def carregar_config():
         if not isinstance(o, dict) or not o.get("nome") or not o.get("termos"):
             raise ErroConfig(f"O órgão número {i + 1} da lista 'orgaos' está sem 'nome' ou sem 'termos'.")
         orgaos.append({"nome": str(o["nome"]), "termos": preparar_termos(o["termos"]),
-                       "bh": sim(o.get("bh", "nao")), "nacional": sim(o.get("nacional", "nao"))})
+                       "bh": sim(o.get("bh", "nao")), "nacional": sim(o.get("nacional", "nao")),
+                       "grupo": sim(o.get("grupo", "nao"))})
     f["orgaos"] = orgaos
 
     fontes = []
@@ -279,10 +280,31 @@ def criar_sessao():
 SESSAO = criar_sessao()
 
 
-def baixar(url, **kw):
+def baixar(url, inseguro=False, **kw):
+    if inseguro:
+        import urllib3
+        urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
+        kw["verify"] = False
     r = SESSAO.get(url, timeout=(15, 40), **kw)
     r.raise_for_status()
     return r
+
+
+def explicar_erro(e):
+    """Traduz o erro técnico para algo que dá para entender."""
+    txt = str(e)
+    if isinstance(e, requests.exceptions.SSLError) or "CERTIFICATE_VERIFY_FAILED" in txt:
+        return "certificado de segurança do site com problema (dá para usar 'ignorar_certificado: sim')"
+    if isinstance(e, (requests.exceptions.ConnectTimeout, requests.exceptions.ConnectionError)) or "timed out" in txt:
+        return "o site não respondeu (fora do ar, ou bloqueia acessos de fora do Brasil)"
+    if isinstance(e, requests.exceptions.HTTPError) and e.response is not None:
+        cod = e.response.status_code
+        if cod in (401, 403):
+            return f"o site bloqueou o acesso do monitor (erro {cod})"
+        if cod == 404:
+            return "esse endereço não existe mais (erro 404) — confira o url no config.yaml"
+        return f"o site respondeu com erro {cod}"
+    return re.sub(r"https?://\S+", "", txt)[:250]
 
 
 # =============================================================================
@@ -316,7 +338,7 @@ def _ler_feed(conteudo, origem):
 
 
 def coletar_rss(fonte):
-    r = baixar(fonte["url"])
+    r = baixar(fonte["url"], inseguro=sim(fonte.get("ignorar_certificado", "nao")))
     return _ler_feed(r.content, fonte["url"])
 
 
@@ -340,7 +362,7 @@ def coletar_google_news(fonte):
                 it["resumo"] = ""  # o resumo do Google é só o título repetido
                 itens.append(it)
         except Exception as e:
-            erros.append(f"{busca[:40]}…: {e}")
+            erros.append(f"{busca[:40]}…: {explicar_erro(e)}")
         time.sleep(1)
     if erros and not itens:
         raise RuntimeError("; ".join(erros[:3]))
@@ -363,7 +385,7 @@ def _links_uteis(elemento):
 
 
 def coletar_pagina(fonte):
-    r = baixar(fonte["url"])
+    r = baixar(fonte["url"], inseguro=sim(fonte.get("ignorar_certificado", "nao")))
     if not r.encoding or r.encoding.lower() == "iso-8859-1":
         r.encoding = r.apparent_encoding
     sopa = BeautifulSoup(r.text, "html.parser")
@@ -426,7 +448,9 @@ def coletar_dou(fonte):
                 sopa = BeautifulSoup(r.text, "html.parser")
                 tag = sopa.find("script", id="_br_com_seatecnologia_in_buscadou_BuscaDouPortlet_params")
                 if tag is None:
-                    raise RuntimeError("o site do DOU mudou o formato da busca")
+                    titulo_pag = (sopa.title.get_text(" ", strip=True) if sopa.title else "")[:60]
+                    raise RuntimeError(f"resposta inesperada do DOU (HTTP {r.status_code}, {len(r.text)} bytes, "
+                                       f"página '{titulo_pag}', endereço final {urlparse(r.url).netloc})")
                 resultados = json.loads(tag.string or tag.get_text())["jsonArray"]
                 for c in resultados:
                     url = DOU_LINK + c.get("urlTitle", "")
@@ -455,7 +479,7 @@ def coletar_dou(fonte):
                                "newPage": pagina + 1, "currentPage": pagina})
                 time.sleep(1)
         except Exception as e:
-            erros.append(f"{busca[:40]}: {e}")
+            erros.append(f"{busca[:40]}: {explicar_erro(e) if isinstance(e, requests.RequestException) else e}")
         time.sleep(1)
     if erros and not itens:
         raise RuntimeError("; ".join(erros[:2]))
@@ -509,7 +533,7 @@ def avaliar(item, fonte, cfg):
     elif achar(corpo, f["perto"]):
         local = "perto"
     elif achar(corpo, f["longe"]):
-        if org_bh or nacional_txt or org_nac:
+        if nacional_txt or org_nac:
             local = "mg"
         else:
             return None, "interior de MG, longe de BH"
@@ -527,7 +551,7 @@ def avaliar(item, fonte, cfg):
         return None, "não diz o local"
 
     # Fase do concurso: o título manda; no resto do texto, "andamento" pesa mais
-    fase = (_fase(titulo, f, ("aberto", "previsto", "andamento"))
+    fase = (_fase(titulo, f, ("aberto", "andamento", "previsto"))
             or _fase(corpo, f, ("andamento", "aberto", "previsto"))
             or fonte.get("fase_padrao"))
 
@@ -536,8 +560,11 @@ def avaliar(item, fonte, cfg):
 
     area = achar(corpo, f["minha_area"])
     nome_orgao = orgaos[0]["nome"] if orgaos else "Órgão federal"
+    membro = ""
+    if orgaos and orgaos[0].get("grupo"):
+        membro = achar(corpo, orgaos[0]["termos"]) or ""
     return {"orgao": nome_orgao, "orgaos": [o["nome"] for o in orgaos][:4], "local": local,
-            "fase": fase, "minha_area": bool(area), "termo_area": area}, None
+            "fase": fase, "minha_area": bool(area), "termo_area": area, "membro": membro}, None
 
 
 # =============================================================================
@@ -626,7 +653,10 @@ def texto_item(reg):
 def notificar_item(cfg, reg, modo):
     estrela = "⭐ " if reg.get("minha_area") else ""
     fase = ROTULO_FASE.get(reg.get("fase"), "Novidade")
-    titulo = f"{estrela}{reg['orgao']} — {fase}"
+    nome = reg["orgao"]
+    if reg.get("membro"):
+        nome = f"{nome.split(' (')[0]} · {reg['membro'].upper()}"
+    titulo = f"{estrela}{nome} — {fase}"
     if reg.get("fase") == "aberto":
         prioridade = 5 if (reg.get("minha_area") and reg["local"] == "bh") else 4
         tags = ["rotating_light"] if prioridade == 5 else ["memo"]
@@ -644,6 +674,8 @@ def notificar_item(cfg, reg, modo):
 def chave_de_aviso(reg):
     if reg["orgao"] == "Órgão federal":
         return f"{gerar_id(normalizar(reg['titulo']))}|{reg['fase']}"
+    if reg.get("membro"):
+        return f"{reg['orgao']}|{reg['membro']}|{reg['fase']}"
     return f"{reg['orgao']}|{reg['fase']}"
 
 
@@ -705,7 +737,7 @@ def executar(modo, gatilho):
         try:
             itens = COLETORES[fonte["tipo"]](fonte)
         except Exception as e:
-            msg = re.sub(r"https?://\S+", "", str(e))[:250]
+            msg = explicar_erro(e)
             log(f"   ERRO: {msg}")
             if modo != "teste":
                 r = registrar_saude(estado, nome, False, erro=msg)
