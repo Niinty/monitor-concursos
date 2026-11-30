@@ -659,9 +659,12 @@ palavras_concurso:
 #  e troque nome, url e orgao.
 # ---------------------------------------------------------------------
 fontes:
+  # O Diário Oficial BLOQUEIA os servidores do GitHub (que ficam fora do Brasil),
+  # por isso está pausado. Os editais do DOU continuam chegando pelo Google Notícias,
+  # PCI e páginas dos órgãos. Se um dia rodar o monitor no seu PC, pode ligar (ativo: sim).
   - nome: "Diário Oficial da União"
     tipo: dou
-    ativo: sim
+    ativo: nao
     federal: sim
     dias: 3
     buscas:

@@ -214,6 +214,13 @@ Veja a aba **Actions**. Se aparecer uma faixa dizendo que o agendamento foi desa
 clique em **Enable workflow**. (O GitHub desativa agendamentos de repositórios parados
 há 60 dias — como o monitor salva resultados a cada verificação, isso não deve acontecer.)
 
+**Por que o Diário Oficial e o TRF-6 estão pausados?**
+Os dois sites recusam acessos vindos dos servidores do GitHub (que ficam nos EUA).
+Testei e não tem jeito por lá. Não faz falta grave: quando sai um edital no Diário Oficial,
+ele aparece em poucas horas no Google Notícias, no PCI e nas páginas da UFMG/CEFET/IFMG/TRT-3,
+que o monitor vigia. (Se um dia você rodar o monitor no seu PC, aqui no Brasil, dá para ligar
+os dois trocando `ativo: nao` por `ativo: sim`.)
+
 **Recebo coisas que não interessam**
 Use a receita **b** (ignorar). Se for um órgão inteiro, apague o bloco dele em `orgaos:`.
 

@@ -18,6 +18,6 @@ _A lista aparece aqui depois da primeira verificação._
 
 ---
 
-<sub>Fontes: Diário Oficial da União, Google Notícias, PCI Concursos, blogs Estratégia e Gran,
-e as páginas de concursos da UFMG, CEFET-MG, IFMG, TRT-3 e TRF-6. Esta lista é atualizada
-automaticamente a cada verificação.</sub>
+<sub>Fontes: Google Notícias (9 buscas), PCI Concursos, blogs Estratégia e Gran, e as páginas
+de concursos da UFMG, CEFET-MG, IFMG e TRT-3. (Diário Oficial e TRF-6 ficam pausados porque
+bloqueiam o GitHub.) Esta lista é atualizada automaticamente a cada verificação.</sub>
