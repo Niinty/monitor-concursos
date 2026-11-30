@@ -988,8 +988,22 @@ def atualizar_readme(cfg, estado):
     quando = para_data(ue.get("quando"))
     linhas = [f"**Última verificação:** {quando:%d/%m/%Y às %H:%M} · "
               f"fontes OK: {ue.get('fontes_ok')}/{ue.get('fontes_ativas')}" if quando else "", "",
+              "_Abertos primeiro, depois previstos; BH antes do resto; até 2 notícias por órgão. "
+              "Lista completa no painel._", "",
               "| | Órgão | Notícia | Local | Achado em |", "|---|---|---|---|---|"]
-    itens = [h for h in estado["historico"] if h.get("fase") in ("aberto", "previsto")][:40]
+    ordem_local = {"bh": 0, "perto": 1, "mg": 2, "nacional": 3}
+    candidatos = [h for h in estado["historico"] if h.get("fase") in ("aberto", "previsto")]
+    candidatos.sort(key=lambda h: (h["fase"] != "aberto", ordem_local.get(h.get("local"), 4),
+                                   not h.get("minha_area")))
+    itens, por_orgao = [], {}
+    for h in candidatos:  # no máximo 2 notícias por órgão, para a lista não ficar repetitiva
+        chave = h.get("orgao", "") + "|" + (h.get("membro") or "")
+        if por_orgao.get(chave, 0) >= 2:
+            continue
+        por_orgao[chave] = por_orgao.get(chave, 0) + 1
+        itens.append(h)
+        if len(itens) >= 30:
+            break
     for h in itens:
         icone = "🟢" if h["fase"] == "aberto" else "🟡"
         estrela = "⭐ " if h.get("minha_area") else ""
