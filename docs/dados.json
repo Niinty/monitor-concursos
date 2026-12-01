@@ -1,15 +1,15 @@
 {
  "versao": "1.0",
- "gerado_em": "2026-11-30T22:49:59.338973-03:00",
- "execucoes": 4,
+ "gerado_em": "2026-12-01T06:53:25.248090-03:00",
+ "execucoes": 5,
  "ultima_execucao": {
-  "quando": "2026-11-30T22:49:59.330657-03:00",
-  "gatilho": "workflow_dispatch",
+  "quando": "2026-12-01T06:53:25.240917-03:00",
+  "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
   "notificados": 0,
-  "duracao_s": 23
+  "duracao_s": 20
  },
  "fontes": [
   {
@@ -25,34 +25,34 @@
    "nome": "Google Notícias",
    "tipo": "google_news",
    "status": "ok",
-   "ultimo_ok": "2026-11-30T22:49:48.366484-03:00",
+   "ultimo_ok": "2026-12-01T06:53:17.142271-03:00",
    "erro": null,
-   "itens": 363,
+   "itens": 396,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Sudeste (MG)",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-11-30T22:49:49.294831-03:00",
+   "ultimo_ok": "2026-12-01T06:53:18.117930-03:00",
    "erro": null,
-   "itens": 357,
+   "itens": 327,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Nacional",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-11-30T22:49:49.404101-03:00",
+   "ultimo_ok": "2026-12-01T06:53:18.241493-03:00",
    "erro": null,
-   "itens": 36,
+   "itens": 35,
    "falhas_seguidas": 0
   },
   {
    "nome": "Estratégia Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-11-30T22:49:49.824110-03:00",
+   "ultimo_ok": "2026-12-01T06:53:18.449543-03:00",
    "erro": null,
    "itens": 10,
    "falhas_seguidas": 0
@@ -61,7 +61,7 @@
    "nome": "Gran Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-11-30T22:49:51.399463-03:00",
+   "ultimo_ok": "2026-12-01T06:53:20.288873-03:00",
    "erro": null,
    "itens": 30,
    "falhas_seguidas": 0
@@ -70,7 +70,7 @@
    "nome": "UFMG — página de concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-11-30T22:49:53.229633-03:00",
+   "ultimo_ok": "2026-12-01T06:53:22.187762-03:00",
    "erro": null,
    "itens": 85,
    "falhas_seguidas": 0
@@ -79,7 +79,7 @@
    "nome": "CEFET-MG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-11-30T22:49:54.465089-03:00",
+   "ultimo_ok": "2026-12-01T06:53:23.043335-03:00",
    "erro": null,
    "itens": 5,
    "falhas_seguidas": 0
@@ -88,7 +88,7 @@
    "nome": "IFMG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-11-30T22:49:58.208620-03:00",
+   "ultimo_ok": "2026-12-01T06:53:24.301387-03:00",
    "erro": null,
    "itens": 6,
    "falhas_seguidas": 0
@@ -97,7 +97,7 @@
    "nome": "TRT-3 — concursos de servidores",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-11-30T22:49:59.329096-03:00",
+   "ultimo_ok": "2026-12-01T06:53:25.239491-03:00",
    "erro": null,
    "itens": 15,
    "falhas_seguidas": 0
@@ -113,6 +113,40 @@
   }
  ],
  "itens": [
+  {
+   "id": "6f41aa24ce9c74a9",
+   "titulo": "Concurso TCU: nova seleção em estudos somente para mulheres",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRUd3M19XTThUYWpSMU9yeEl3NFFidEZCYzVHSHJMRF9NejJ3YkdOc3ZJYmpZUE1tRVVCM0tocjdTNlRUTlZjX290M3BXbEdPcDIxRXdndVdKSnFweWNJWTdnck00Q1h5SEd3VUNzUEtOQ3k5dVNicXBESXhBS2NnaUx5RUpYZkhacDBsTmtmSjh0cnlLZzJKczU3cmZsamFLVG41QVZEM2Z5aXhSUXhOVlNlOHhuOXNV0gG-AUFVX3lxTFB4WHBhVndiN3RoQy1hellXQWNSdlVyeDVMVzZURGQzYndnRzA2Q1Budy1rWHpuNWpnSnphWmsxczdfa3UtaVhXUXpBNmUyMnpSTHJKLUM4OXZJb2pkMHc4eF85NnpjLXZrbWxPVFpFVmhaZUZLUGpzQVBlMzdiZjlyb3p5VDlnMVFWdUNRY1ZvWVJIbkd6eXEydGZwWmNKM01QX3JXV1hZa0NTcGFKUXJtVXcxXzFic1dlOTJDeVE?oc=5",
+   "data": "2026-11-23T07:45:37-03:00",
+   "encontrado_em": "2026-12-01T06:53:17.172698-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "JC Concursos",
+   "orgao": "CGU / TCU",
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "c6becf372bd5fc00",
+   "titulo": "Concurso CRF MG: 6 vagas e 204 em CR, até R$ 8,8 mil; inscrição até 21/12",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYlNsNXEtYl8zdVVSQzlXcVRZdGR4SWNObk5COUVxMkRheXdUajhLS29NajVqX0p5a3ZUdnNqVmF1NkJNWkFKOENZMW5SMGVHUGgzclVpOGJ0MWtCRTJXUEJWS2pZS3ZNdGhLWlNSQTk0T3NIemZ3VElRV1NjNmpWWnRDTHBucTFTMmJ2WTRKdlhQc2NDREgxMVdWZ1Fla1MxU3NQWDMyamFIZXBFaEs1RUhBYkpNZXRXVkFYNWEwN2l4NHF6LTBGR2pPTkQ?oc=5",
+   "data": "2026-11-27T18:36:08-03:00",
+   "encontrado_em": "2026-12-01T06:53:17.147653-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Meu Preparatório",
+   "orgao": "Conselho profissional (autarquia federal)",
+   "local": "mg",
+   "fase": "aberto",
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "notícia não é de agora"
+  },
   {
    "id": "53b6de11eb51137b",
    "titulo": "Como se preparar para os principais concursos na área da saúde",
