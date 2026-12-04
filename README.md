@@ -14,7 +14,7 @@ mesmo sem créditos.
 ## Últimos concursos encontrados
 
 <!-- LISTA:INICIO -->
-**Última verificação:** 04/12/2026 às 07:37 · fontes OK: 9/9
+**Última verificação:** 04/12/2026 às 15:53 · fontes OK: 9/9
 
 _Favoritos primeiro, depois abertos e previstos; BH antes do resto; até 2 notícias por órgão. Lista completa no painel._
 
@@ -39,8 +39,10 @@ _Favoritos primeiro, depois abertos e previstos; BH antes do resto; até 2 notí
 | 🟢 | IBGE | [Concurso IBGE inscrições prorrogadas: novo prazo é 30/11](https://news.google.com/rss/articles/CBMinwFBVV95cUxPTFlUeUM0R2R2MU4wdHF6eHNVdmVkeFBwd1RSNWlWbmFGdXJnamZqSnd3eUxJMnNrWS02NUdoVTh2UnJWU1pZUjBfeURCcXdFS2RJYXloYy1ILXNuX1BxQ2lkVTNkMG1BVEU5YUFTSURwdHFjRDVGWXI1X3dOVWVNZlI4UHhkdXJ0XzNhbHliUDllSXZfdDd0VmhUU2k1cDQ?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 30/11 |
 | 🟢 | Ministérios (federal) | [Ministério da Saúde](https://www.pciconcursos.com.br/noticias/saa-ms-abre-processo-seletivo-com-salarios-de-ate-10354) | 🇧🇷 Nacional (pode ter vaga em BH) | 30/11 |
 | 🟢 | Banco Central | [Concurso do Banco Central abre 150 vagas de Auditor e Técnico](https://news.google.com/rss/articles/CBMisAFBVV95cUxPMEdfeHdleGZ2WW14RGlta1BmMTMxUk5DUVBXUFhwOWlRcXVRdUJUeWZLd180Wl80OFZObzBrQkxaYUxVenhIYU81bW5qZlBTZFFjNFd0LTJxX0FvVzJSeXVPZWlJazFuS1F3TU9NNndfQTdQY0c5UUMyVzdsbDQ1bUxTSHNHNGhPLTNQOUlYMzJ4dVlUY0dOZVVwYVFUdUhmbm1XaHRxcGVMWXJIa3RxYw?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 30/11 |
+| 🟡 | Correios | [Concurso Correios: novas contratações urgentes!](https://blog.grancursosonline.com.br/concurso-correios/) | 🇧🇷 Nacional (pode ter vaga em BH) | 04/12 |
+| 🟡 | CGU / TCU | [Concurso CGU: projeto prevê mudanças na carreira!](https://news.google.com/rss/articles/CBMijgFBVV95cUxPdUZEM0w1b0pMMzY0N3JmMHhGNHJxNWRzVU02VU5zR2pVbHFxZngxcV9WU2h5U2xQbi1XRWQ5RERPcXVSRXpsYXFhM2JQRVpPYUZIZXRUT0lDcmdWbDdEM2gzWmluX0J6aFN5UTlRcGJKNi1OZy11VlNIUXZaWHdKdTZjOFBwRjZGZXhOTjFR?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 04/12 |
+| 🟡 | CGU / TCU | [Concurso TCU 2027: edital para mulheres e Auditor previsto!](https://news.google.com/rss/articles/CBMicEFVX3lxTE5neUhWT0pyRDh2Nkl3SFhMTjIyVmE1eXkwbXVlSlFnTC1FSG5INjczZUsyMXhjMVUta1A0ejJUZGpQeUllcmN0M2s0OHZNV3JCWnRlTVRmbjhnY3JrdDRraENBWjV6YW1OYW1CZVN0M2w?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 04/12 |
 | 🟡 | AGU / PGFN | [Concurso AGU Unificado: Termo de Referência detalha editais!](https://blog.grancursosonline.com.br/concurso-agu-unificado-termo-de-referencia-2026/) | 🇧🇷 Nacional (pode ter vaga em BH) | 04/12 |
-| 🟡 | CGU / TCU | [Concurso CGU: estude com as provas anteriores!](https://concursos.estrategia.com/portal/concurso-cgu-2027-estude-com-as-provas-anteriores/) | 🇧🇷 Nacional (pode ter vaga em BH) | 03/12 |
 | 🟡 | AGU / PGFN | [Concurso AGU: Termo de Referência prevê edital em dezembro](https://news.google.com/rss/articles/CBMieEFVX3lxTE81eHdrYjA5MWhUNE5sX1pGbUs0QUNhVDRrb05VdmVkYV9xNHBHNl9vZVFIaGpXN1lTUzczcG9tS1FCWEhaMHJZY1RJYWN2Z1MzS0d0d3BnZVBMQWNKU2FuV2RnR0R4T2tIa3J0RnRoeUFCYlNFOUg3Ng?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 03/12 |
 | 🟡 | Receita Federal | [Concurso Receita Federal: edital deve ser publicado em dezembro, confirma FGV](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWWV0Vy1KMTM4YWFPMmtlcGFGeG9PTmtqdnF1X3hzeEF4bTNYejRPZzlpTndZU1hlNGVLeFZ3aTB0WkRSYnVEOGNlN2Jrb3BXbzNlU0s3cl90QzFrdGJZa0hLeWRmZmtpbEJac1NRNlZuZjI2dHc3MlZERkYxbnM1RWRXbEFaMXVTSF9nXzhWNFlJbmFoTnRIM0N2MkhrZTBwd3ZIT21RR1YyU0JKcVRkcTlicC1MYWdJ?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 03/12 |
 | 🟡 | Receita Federal | [Concurso Receita Federal: FGV prevê edital em dezembro!](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWHdDcURkbGd5aWFuTVR4a0d0dzFGY0xhWEpaUEJBR2U3b2V6bFlfTEdfZTMxSXJXYUxJMEhETlItaTVEcUNCakR3RFJsWm9HYTdIRWJ3dERGam84SlZmMUpuM1ZmU1F3ZE9KblhESDc3VXFTQ1VXbEhVWjBVa1BmTFYyYUYxNjJo?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 03/12 |
@@ -48,8 +50,6 @@ _Favoritos primeiro, depois abertos e previstos; BH antes do resto; até 2 notí
 | 🟡 | PRF | [Concurso PRF: seleção e banca previstas em 2027? 533 vagas solicitadas!](https://news.google.com/rss/articles/CBMicEFVX3lxTE93NmZvNjF3SGJlTG9ITll0S0dlaHF1ZVZyMk5kLTMtZFZtVFZBVmh0enA2c2x4NDFOWG5pckhyVnA1aFZVb0tSTENjLWpEaG51YWNvaDJWd2FqM2JyS01DREZMdVFQY0FhY2szRzBhY2Y?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 03/12 |
 | 🟡 | Banco Central | [E-books Estratégicos para o Concurso Bacen 2027](https://concursos.estrategia.com/portal/e-books-estrategicos-concurso-bacen/) | 🇧🇷 Nacional (pode ter vaga em BH) | 03/12 |
 | 🟡 | INSS | [INSS: presidente reforça novo edital e confirma pedido de 10 mil vagas](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeHg1WkZEUWpkazZRcTE0cGxFWVE1UTRSNXBLT3JFeG9lckNRbFoxVjRRb19ndlVCQ0JYcEVHNnVTV3JNYWh1T0dnTjl1UmNCX1NvaHZCR1NzMjdKU3hWdEFTU20wdVFacTlKT3pkU0hIbTRvX0dnanlOWndINW9ILW5XUU9wWC1MNVY4RTBKWWJjY1BZRVRuNnlfaTlqQm00NHpyUEZ4LWU4cXJoRk12X3c5UTlXdzZl?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 03/12 |
-| 🟡 | Agências reguladoras | [Concurso CVM: 119 vagas solicitadas para Agente Executivo](https://news.google.com/rss/articles/CBMiY0FVX3lxTFAxOVZvUDlQai13N2VfbFM4UExBNzUzb2dpekNtUnRpVFN5V1hNdm16TlBLTFRkUE5wR1VXb3JEZUV5OUhYakRkWWFNR0hGY0x2ZlhsWlpPWXRxQVdDWWk2ci1MUdIBaEFVX3lxTFBqeGtaN1IyblM4dE44OExEYi1QcVVRN0hBMlo0M0VwanN3MU9ReEpPM01BaXF4MW1jSjBiaXhtc0tEUHNnZ0YxQzJad0FiZHVadGEtTHVqcjJybnNJTW1nZkQ4V3VjMlIy?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 02/12 |
-| 🟡 | Agências reguladoras | [Concurso SUSEP: novo edital solicitado para nível médio!](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zOHRzSEdKUXZ5RXp6RnJteHdlVV9qNmdSemhwTDYyMFIwZFppOTlLc3IyWi1fZkJGVGc1ZlRsUm9CbGR2UEdqQ0FSQkpxcWZ0clN6QlJOX3dLSlBXd2lra2x0NEV4d9IBa0FVX3lxTE0zc0hFSmhtUjFxR2V6ZzdsMTktWDdVb3hTQURQb0N3M3RRV1pvYmdEV2IzX2hwRHJVQTFJV092Q0lreDQtZFRxZ3IwaHZKbGkxYkMyN1JUYnJQeGFNZWFwQWlLaFNGd0FXZHM0?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 02/12 |
 
 🟢 edital/inscrições · 🟡 previsto/autorizado · ⭐ favorito · 🎯 sua área
 <!-- LISTA:FIM -->
