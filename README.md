@@ -14,7 +14,7 @@ mesmo sem créditos.
 ## Últimos concursos encontrados
 
 <!-- LISTA:INICIO -->
-**Última verificação:** 04/12/2026 às 19:26 · fontes OK: 9/9
+**Última verificação:** 04/12/2026 às 23:51 · fontes OK: 9/9
 
 _Favoritos primeiro, depois abertos e previstos; BH antes do resto; até 2 notícias por órgão. Lista completa no painel._
 
@@ -32,6 +32,7 @@ _Favoritos primeiro, depois abertos e previstos; BH antes do resto; até 2 notí
 | 🟢 | Conselho profissional (autarquia federal) | [Concurso CRF MG: 6 vagas e 204 em CR, até R$ 8,8 mil; inscrição até 21/12](https://news.google.com/rss/articles/CBMizAFBVV95cUxQYlNsNXEtYl8zdVVSQzlXcVRZdGR4SWNObk5COUVxMkRheXdUajhLS29NajVqX0p5a3ZUdnNqVmF1NkJNWkFKOENZMW5SMGVHUGgzclVpOGJ0MWtCRTJXUEJWS2pZS3ZNdGhLWlNSQTk0T3NIemZ3VElRV1NjNmpWWnRDTHBucTFTMmJ2WTRKdlhQc2NDREgxMVdWZ1Fla1MxU3NQWDMyamFIZXBFaEs1RUhBYkpNZXRXVkFYNWEwN2l4NHF6LTBGR2pPTkQ?oc=5) | 📍 MG (confira a lotação) | 01/12 |
 | 🟢 | Conselho profissional (autarquia federal) | [Edital CRF MG publicado! 6 vagas + 204 CR e inscrições abertas](https://news.google.com/rss/articles/CBMigAFBVV95cUxNaEFoSkdYdDJVT21YUG45dUZsNllndFFtYm96Z1VPbTA3VkNTdUxWYVhwaEpYZ0VXak1waWh5RjZlaUNxX0NGTU01VmxnYkJYWUxoSGNxYl91RHFMSGNvTWlBcU9NOE9kNVFIOGg3U2picU5IOFkxOGtMdF9GVjEydg?oc=5) | 📍 MG (confira a lotação) | 30/11 |
 | 🟢 | Conselho profissional (autarquia federal) | [Conselho Regional de Farmácia do Estado de Minas Gerais abre concurso com 6 vagas](https://news.google.com/rss/articles/CBMisgFBVV95cUxOeThBV2twY0tlSzNjWEJROVhsX2NtSUVWelBJYWN1bmhHdGpMOUowUHFEeVN6eUVCVDE1Y0FTTUpKQzRscDFXV3BGclZWYmZlS1UwczluSFRHY1I2djJpUUMzLTBhbkczbFhzVVNvZjlzRUV0UkdhejV4emRjYmYzNmx3ZVV4N2lob18yV1h3bjJpVTBTLU9KNXhNektsV0t5dE1qZXJPdllzTENIWVJDSGln?oc=5) | 📍 MG (confira a lotação) | 30/11 |
+| 🟢 | Correios | [Correios abre concurso para Atendente Comercial](https://news.google.com/rss/articles/CBMicEFVX3lxTE15SmFCUm14MFVKaFNUOU5tdURRQ0dOLWZ0S0tlV2xNb3o0MnJORDBJak9FMTFhNE1TX1lhWFVYYV9RaFdETGNtWF9uN1ZMU3F3dHNKN3QtU0I5TnZuT0x5OERFeTlUQTBPMlRDYW1Ybzk?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 04/12 |
 | 🟢 | CGU / TCU | [Concurso CGU: edital publicado com 60 vagas](https://news.google.com/rss/articles/CBMic0FVX3lxTE5EYlFlaWR3RVZncVV5RWVlRWg4VG55eVJJZFk1NGpGU19QM2JscUxidUJZRURsZVZBd3djazE0TmlXLUFQdWRqMHhqU2JwaTRzZ1BlbGplT2xod3k4V3drdlltY2hHNUZBbVNfRWxMQ0M0ZkU?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 04/12 |
 | 🟢 | IBGE | [Concurso IBGE 2026 inscrições abertas, veja o passo a passo](https://news.google.com/rss/articles/CBMijwFBVV95cUxNTExUQVRIU0x3dWJ1TkNjVkNwSnFSMXdWbkV1dzhQc3YySXI5QlVQd2N2X29aSmd3UFVnNmhrcVVuVXRBRE53N3hVWjBDeWpuWnl3MUNweGZvQ1FkUng2WGRuQm5zdUtQVnVxWFZCV3ZueTZQMnlfM3NZTER6TWR0VFJlYlJxYlRvWjUzdDJkMA?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 04/12 |
 | 🟢 | Marinha | [Comando do 6º Distrito Naval da Marinha do Brasil abre processo seletivo para 8 vagas na área de Medicina](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMGJ4ZUNSUVU0NmpEbGtKc1EtOEMzWElLY3hudi13dk5XZVQyMFJtMjIySGVfNklVVlBRTlpva2poc0UxRjBWR0d3S0lrRElTcU5OMU0wQlVQb1FXYllnek1TZzZSTGYxdHVEcExiOU5FZHBfb0FQX1pyWTFDdkVYMVVmYnJIUEI3S0wxd1E5c19ZZnFuTi1yd3hGOWdZX1lBRmxELVVERVk4bl9fR0liWWxxdkpxdEhMTXduXzRtZjNlaGJSWlk2NFgxdGRkQzE1?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 04/12 |
@@ -49,7 +50,6 @@ _Favoritos primeiro, depois abertos e previstos; BH antes do resto; até 2 notí
 | 🟡 | AGU / PGFN | [Cebraspe será banca de novo edital para Advocacia-Geral da União](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcTNXc3FuYUZrb0VlZmxCd1hVdmNCT0p6MjN6TUROSlZsQWVoNUNhenQwZlV0WWR4dWxNSldibHVkci15Q0lVZkllN3N1TTRnU1hSdWRkaVp3ME5ibGZTMnA1TzBJbVRKN25HZkI0RjBaUmFrVHVhb0tFdGNGenlUVE1qVFVXZl9rY1RkTFpmVGNySTJqLTJUWVVYYw?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 03/12 |
 | 🟡 | PRF | [Concurso PRF: seleção e banca previstas em 2027? 533 vagas solicitadas!](https://news.google.com/rss/articles/CBMicEFVX3lxTE93NmZvNjF3SGJlTG9ITll0S0dlaHF1ZVZyMk5kLTMtZFZtVFZBVmh0enA2c2x4NDFOWG5pckhyVnA1aFZVb0tSTENjLWpEaG51YWNvaDJWd2FqM2JyS01DREZMdVFQY0FhY2szRzBhY2Y?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 03/12 |
 | 🟡 | Banco Central | [E-books Estratégicos para o Concurso Bacen 2027](https://concursos.estrategia.com/portal/e-books-estrategicos-concurso-bacen/) | 🇧🇷 Nacional (pode ter vaga em BH) | 03/12 |
-| 🟡 | INSS | [INSS: presidente reforça novo edital e confirma pedido de 10 mil vagas](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeHg1WkZEUWpkazZRcTE0cGxFWVE1UTRSNXBLT3JFeG9lckNRbFoxVjRRb19ndlVCQ0JYcEVHNnVTV3JNYWh1T0dnTjl1UmNCX1NvaHZCR1NzMjdKU3hWdEFTU20wdVFacTlKT3pkU0hIbTRvX0dnanlOWndINW9ILW5XUU9wWC1MNVY4RTBKWWJjY1BZRVRuNnlfaTlqQm00NHpyUEZ4LWU4cXJoRk12X3c5UTlXdzZl?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 03/12 |
 
 🟢 edital/inscrições · 🟡 previsto/autorizado · ⭐ favorito · 🎯 sua área
 <!-- LISTA:FIM -->

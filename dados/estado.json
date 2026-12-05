@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 14,
+ "execucoes": 15,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -818,9 +818,86 @@
   "dad64a882308663c": "2026-12-04T19:26:31.958176-03:00",
   "06fa6e249a13d43e": "2026-12-04T19:26:31.958176-03:00",
   "c7b950f21dd9e741": "2026-12-04T19:26:36.620062-03:00",
-  "74d1fb851c9f0c29": "2026-12-04T19:26:36.620062-03:00"
+  "74d1fb851c9f0c29": "2026-12-04T19:26:36.620062-03:00",
+  "ec3d69d723d8b593": "2026-12-04T23:51:44.211276-03:00",
+  "f13e80d155e491ec": "2026-12-04T23:51:44.211276-03:00",
+  "269a6bb7dfb66f92": "2026-12-04T23:51:44.218955-03:00",
+  "e91f8f224b06338c": "2026-12-04T23:51:44.218955-03:00",
+  "dce9d10c86126c88": "2026-12-04T23:51:44.226055-03:00",
+  "b29027527affda68": "2026-12-04T23:51:44.226055-03:00",
+  "266b8c72c50ef76b": "2026-12-04T23:51:44.229295-03:00",
+  "0d5f8cc5a61759cf": "2026-12-04T23:51:44.229295-03:00"
  },
  "historico": [
+  {
+   "id": "dce9d10c86126c88",
+   "titulo": "Concurso CGU: veja as questões comentadas do último edital!",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSU5mNjZxaS01UlZpYm5HMklwWG9YbE1PZFZQQnF5dmVmMjMwWHY1cy1oUFMzT1BTX1Jrc0hMeVFRaFNIRkdBT3BUbDVBMzNKSWE0TmhWQTZPQjBOMUw0TTJ2UWw2OFpsNjlmY1hCQmc4NXFaXzJSZ0tPZDBrX184aWFDZ3o3dWhqLTRRUHN1ejHSAZYBQVVfeXFMT1I1MEZVWkR6Q0ZBSy02TmZIVHZOTkkxZWI2aDRRQWlkZXZ4Z1NHNk5Ua2sxYTM2aXFMLTRMOWNtYlBBUjJtb1R0UThLUDBJTlJ3ZjRyaGJKQ3BfMll0SzFZSmduOGNxMUF1T0Vxbzl4ak9oSEIyaDlKclQ4Sy03SHFQUVhrdkxwaDRzMEQycG1kcXpMMkR3?oc=5",
+   "data": "2026-12-04T21:59:06-03:00",
+   "encontrado_em": "2026-12-04T23:51:44.223469-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Estratégia Concursos",
+   "orgao": "CGU / TCU",
+   "orgaos": [
+    "CGU / TCU"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "cgu",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "269a6bb7dfb66f92",
+   "titulo": "Correios abre concurso para Atendente Comercial",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15SmFCUm14MFVKaFNUOU5tdURRQ0dOLWZ0S0tlV2xNb3o0MnJORDBJak9FMTFhNE1TX1lhWFVYYV9RaFdETGNtWF9uN1ZMU3F3dHNKN3QtU0I5TnZuT0x5OERFeTlUQTBPMlRDYW1Ybzk?oc=5",
+   "data": "2026-12-04T21:45:05-03:00",
+   "encontrado_em": "2026-12-04T23:51:44.216621-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Monster Concursos",
+   "orgao": "Correios",
+   "orgaos": [
+    "Correios"
+   ],
+   "local": "nacional",
+   "fase": "aberto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": true,
+   "obs": ""
+  },
+  {
+   "id": "ec3d69d723d8b593",
+   "titulo": "Concurso PF: 600 novos cargos são criados com MP! Saiba mais",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vNGtjQkVpcmUwUnBMR0ZmSFFtRDAxWlo2Mko5c2NoS0Zwc01VX2RYRndBT0VtNmYwck1ZTVRFNjJIYmFmbFE0OFRqYnRLbnNLTnlGMzNNTEl4cHphSzNDLWEteS14XzZHbHRyS3pMbFUxS3dWU29jV1NWZw?oc=5",
+   "data": "2026-12-04T09:20:40-03:00",
+   "encontrado_em": "2026-12-04T23:51:44.208558-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Blog Gran Cursos Online",
+   "orgao": "Polícia Federal",
+   "orgaos": [
+    "Polícia Federal"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "c7b950f21dd9e741",
    "titulo": "CNU 3: EXCLUSIVO! Custo estimado pode chegar a R$ 45 milhões",
@@ -8756,7 +8833,8 @@
   "CGU / TCU|cgu|aberto": "2026-12-02T13:45:12.509905-03:00",
   "CNU (Concurso Nacional Unificado)|andamento": "2026-12-03T09:25:51.031774-03:00",
   "Marinha|aberto": "2026-12-03T09:25:52.160101-03:00",
-  "UFMG|aberto": "2026-12-03T14:12:35.289916-03:00"
+  "UFMG|aberto": "2026-12-03T14:12:35.289916-03:00",
+  "Correios|aberto": "2026-12-04T23:51:54.454097-03:00"
  },
  "saude": {
   "Diário Oficial da União": {
@@ -8765,81 +8843,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-04T19:26:31.868199-03:00",
+   "ultima_tentativa": "2026-12-04T23:51:44.190530-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-04T19:26:31.868220-03:00",
-   "itens": 434,
+   "ultimo_ok": "2026-12-04T23:51:44.190556-03:00",
+   "itens": 435,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-04T19:26:32.968111-03:00",
+   "ultima_tentativa": "2026-12-04T23:51:44.958821-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-04T19:26:32.968136-03:00",
+   "ultimo_ok": "2026-12-04T23:51:44.958839-03:00",
    "itens": 377,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-04T19:26:33.093079-03:00",
+   "ultima_tentativa": "2026-12-04T23:51:45.071637-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-04T19:26:33.093090-03:00",
+   "ultimo_ok": "2026-12-04T23:51:45.071652-03:00",
    "itens": 41,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-04T19:26:33.624973-03:00",
+   "ultima_tentativa": "2026-12-04T23:51:45.493011-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-04T19:26:33.624978-03:00",
+   "ultimo_ok": "2026-12-04T23:51:45.493015-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-04T19:26:36.615111-03:00",
+   "ultima_tentativa": "2026-12-04T23:51:48.566286-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-04T19:26:36.615117-03:00",
+   "ultimo_ok": "2026-12-04T23:51:48.566293-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-04T19:26:38.520044-03:00",
+   "ultima_tentativa": "2026-12-04T23:51:50.224685-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-04T19:26:38.520058-03:00",
+   "ultimo_ok": "2026-12-04T23:51:50.224700-03:00",
    "itens": 85,
    "erro": null
   },
   "CEFET-MG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-04T19:26:39.617975-03:00",
+   "ultima_tentativa": "2026-12-04T23:51:51.787844-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-04T19:26:39.617988-03:00",
+   "ultimo_ok": "2026-12-04T23:51:51.787859-03:00",
    "itens": 5,
    "erro": null
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-04T19:26:41.015368-03:00",
+   "ultima_tentativa": "2026-12-04T23:51:53.119713-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-04T19:26:41.015379-03:00",
+   "ultimo_ok": "2026-12-04T23:51:53.119729-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-04T19:26:41.741480-03:00",
+   "ultima_tentativa": "2026-12-04T23:51:54.187341-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-04T19:26:41.741494-03:00",
+   "ultimo_ok": "2026-12-04T23:51:54.187358-03:00",
    "itens": 15,
    "erro": null
   },
@@ -8849,16 +8927,16 @@
  },
  "ultimo_resumo_semanal": null,
  "semana": {
-  "verificacoes": 14,
-  "novidades": 11
+  "verificacoes": 15,
+  "novidades": 12
  },
  "ultima_execucao": {
-  "quando": "2026-12-04T19:26:41.743773-03:00",
+  "quando": "2026-12-04T23:51:55.454778-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
-  "notificados": 0,
-  "duracao_s": 22
+  "notificados": 1,
+  "duracao_s": 24
  }
 }
