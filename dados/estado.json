@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 16,
+ "execucoes": 17,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -844,9 +844,109 @@
   "0ba22c8f0d77bf8d": "2026-12-05T15:43:09.649413-03:00",
   "a6f32224d02d0925": "2026-12-05T15:43:09.649413-03:00",
   "9e19b4f463410d24": "2026-12-05T15:43:09.651892-03:00",
-  "eb06eaab350b555b": "2026-12-05T15:43:09.651892-03:00"
+  "eb06eaab350b555b": "2026-12-05T15:43:09.651892-03:00",
+  "e3648710d45b6edb": "2026-12-05T19:15:33.083602-03:00",
+  "a64125eb6a95f2b6": "2026-12-05T19:15:33.083602-03:00",
+  "68f5604cba8c91e9": "2026-12-05T19:15:33.098124-03:00",
+  "11a6b6df03ac288c": "2026-12-05T19:15:33.098124-03:00",
+  "7920f1d3f4bec169": "2026-12-05T19:15:33.100606-03:00",
+  "61a2da8e6f9d1970": "2026-12-05T19:15:33.100606-03:00",
+  "e02454a7291674f7": "2026-12-05T19:15:33.106055-03:00",
+  "103d39e24386386c": "2026-12-05T19:15:33.106055-03:00"
  },
  "historico": [
+  {
+   "id": "e02454a7291674f7",
+   "titulo": "Concurso AGU Unificado: editais em breve",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lN2gzS196WWFYa2dJNGtEb1BBTTZJaVpkakRjdGw5dHNIQllKem1lNzJERWVUOXMwemZ4YXIxYktuMVJEckplX21qZElpOW93bE15b2pFMXExTXo1amVBbndXejNMTGVUbzRFUDJqNHJ5eEE?oc=5",
+   "data": "2026-12-03T16:58:49-03:00",
+   "encontrado_em": "2026-12-05T19:15:33.104219-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Monster Concursos",
+   "orgao": "AGU / PGFN",
+   "orgaos": [
+    "AGU / PGFN"
+   ],
+   "local": "nacional",
+   "fase": "previsto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "agu",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "7920f1d3f4bec169",
+   "titulo": "Concurso Receita Federal: contrato com a banca FGV assinado",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcUVEajZIVk9lX0dOSUkyZUY4RVY2RmJwUnFfSTEwTHVVNXl0M2hydlVMQ0t6UklpMjRTam9ncGNxbUJqcXBxaklaVzdHRHg5N1Ytemo2aU5oZHpydmhQcTI4dHRMZ2ZQS2dMT1pvTlNVZXVBMFIxVUVoMW1pN2hGUUJSdXNDakJGc0lmUGNQVW5EYWxoYkI5WkdfbmnSAZwBQVVfeXFMUHFFRGo2SFZPZV9HTklJMmVGOEVWNkZicFJxX0kxMEx1VTV5dDNocnZVTENLelJJaTI0U2pvZ3BjcW1CanFwcWpJWlc3R0R4OTdWLXpqNmlOaGR6cnZoUHEyOHR0TGdmUEtnTE9ab05TVWV1QTBSMVVFaDFtaTdoRlFCUnVzQ2pCRnNJZlBjUFVuRGFsaGJCOVpHX25p?oc=5",
+   "data": "2026-12-05T08:46:09-03:00",
+   "encontrado_em": "2026-12-05T19:15:33.098571-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Estratégia Concursos",
+   "orgao": "Receita Federal",
+   "orgaos": [
+    "Receita Federal"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "68f5604cba8c91e9",
+   "titulo": "Concurso Receita Federal com 146 vagas: edital em breve",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLU5RZThGaTlXOXBrUktrTnRvYUExemozZkhDM2RGeGZEX0ZLbkVkSUpRVE1tUVMyQ054RkVwZm5QTDk1SU1KY1hHZjBqMzB4RXQ2QUpjVnl1NWxnNmFGRG02eUdQZkNnNUNPOTQxSE1Ca2IzTkZkSVlOaEVWY29yOGdRcDBfQ2JUWjRsVUJidVQtS1QySDRXQ3Y3U0lmV0FiLV9XZkpjWlF4QQ?oc=5",
+   "data": "2026-12-04T11:39:19-03:00",
+   "encontrado_em": "2026-12-05T19:15:33.096091-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Concursos no Brasil",
+   "orgao": "Receita Federal",
+   "orgaos": [
+    "Receita Federal"
+   ],
+   "local": "nacional",
+   "fase": "previsto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "e3648710d45b6edb",
+   "titulo": "Concurso IBGE 2026: 27 mil vagas e provas em 21/01!",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tek11S25kbjdjb0NRYXItZVZoQTRRekpwUlhPLVNqS0Q1ZlVwVUtYUFlXYUtXYkUxNV9aZ21SS0tBdTQtajY4QUo2ZFJKQ1ZxMmlyNDlyVnZncVpUdlRZLUtIWUjSAaABQVVfeXFMTmpEZTlVcmlVUktuYlZFYXlVVHRfZ0lDRUVBekNTZUExVFNVUVg3Nmx5YjRMbjBmVlNjUnRGMGFIbWRoR0lEQWl6TUt3dnFCMjFJNmZsT0IxREpUeGdlc3ZtOFR6Tkg1OWt0c0QzRkZFUkU5QmtLN3ppbVFhell1d2dSaDlOczRDVXp4cjJQMi16Q29HMzVONmFVOUhJNjhibg?oc=5",
+   "data": "2026-12-01T02:34:00-03:00",
+   "encontrado_em": "2026-12-05T19:15:33.081547-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Estratégia Concursos",
+   "orgao": "IBGE",
+   "orgaos": [
+    "IBGE"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "9e19b4f463410d24",
    "titulo": "Concurso PRF Administrativo: veja os cargos vagos!",
@@ -9022,81 +9122,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-05T15:43:08.446234-03:00",
+   "ultima_tentativa": "2026-12-05T19:15:33.078663-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-05T15:43:08.446265-03:00",
-   "itens": 434,
+   "ultimo_ok": "2026-12-05T19:15:33.078677-03:00",
+   "itens": 430,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-05T15:43:09.194010-03:00",
+   "ultima_tentativa": "2026-12-05T19:15:33.692525-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-05T15:43:09.194032-03:00",
+   "ultimo_ok": "2026-12-05T19:15:33.692537-03:00",
    "itens": 353,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-05T15:43:09.259799-03:00",
+   "ultima_tentativa": "2026-12-05T19:15:33.759894-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-05T15:43:09.259818-03:00",
+   "ultimo_ok": "2026-12-05T19:15:33.759899-03:00",
    "itens": 39,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-05T15:43:09.645915-03:00",
+   "ultima_tentativa": "2026-12-05T19:15:34.192810-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-05T15:43:09.645921-03:00",
+   "ultimo_ok": "2026-12-05T19:15:34.192813-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-05T15:43:12.295172-03:00",
+   "ultima_tentativa": "2026-12-05T19:15:36.690421-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-05T15:43:12.295177-03:00",
+   "ultimo_ok": "2026-12-05T19:15:36.690425-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-05T15:43:13.988613-03:00",
+   "ultima_tentativa": "2026-12-05T19:15:38.396879-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-05T15:43:13.988632-03:00",
+   "ultimo_ok": "2026-12-05T19:15:38.396889-03:00",
    "itens": 85,
    "erro": null
   },
   "CEFET-MG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-05T15:43:14.976273-03:00",
+   "ultima_tentativa": "2026-12-05T19:15:39.260428-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-05T15:43:14.976290-03:00",
+   "ultimo_ok": "2026-12-05T19:15:39.260436-03:00",
    "itens": 5,
    "erro": null
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-05T15:43:16.118327-03:00",
+   "ultima_tentativa": "2026-12-05T19:15:40.405421-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-05T15:43:16.118344-03:00",
+   "ultimo_ok": "2026-12-05T19:15:40.405428-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-05T15:43:17.463147-03:00",
+   "ultima_tentativa": "2026-12-05T19:15:40.628290-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-05T15:43:17.463166-03:00",
+   "ultimo_ok": "2026-12-05T19:15:40.628296-03:00",
    "itens": 15,
    "erro": null
   },
@@ -9106,16 +9206,16 @@
  },
  "ultimo_resumo_semanal": null,
  "semana": {
-  "verificacoes": 16,
+  "verificacoes": 17,
   "novidades": 13
  },
  "ultima_execucao": {
-  "quando": "2026-12-05T15:43:18.660818-03:00",
+  "quando": "2026-12-05T19:15:40.629680-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
-  "notificados": 1,
-  "duracao_s": 23
+  "notificados": 0,
+  "duracao_s": 20
  }
 }
