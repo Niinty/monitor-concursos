@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 19,
+ "execucoes": 20,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -878,9 +878,62 @@
   "0576f2db86742de4": "2026-12-06T15:37:50.171459-03:00",
   "98f20ffa99dc08b3": "2026-12-06T15:37:50.171459-03:00",
   "97993d6f5723c359": "2026-12-06T15:37:50.174083-03:00",
-  "9633659b577e78ea": "2026-12-06T15:37:50.174083-03:00"
+  "9633659b577e78ea": "2026-12-06T15:37:50.174083-03:00",
+  "573e2f0768ae803a": "2026-12-06T19:20:53.291589-03:00",
+  "c0923c9714fad1c7": "2026-12-06T19:20:53.291589-03:00",
+  "2e0c9a2fca3506d0": "2026-12-06T19:20:53.297794-03:00",
+  "e6993678cf2d50cd": "2026-12-06T19:20:53.297794-03:00",
+  "7f4e0b85dc3035d2": "2026-12-06T19:20:53.301565-03:00",
+  "4294e194f36e904b": "2026-12-06T19:20:53.301565-03:00"
  },
  "historico": [
+  {
+   "id": "2e0c9a2fca3506d0",
+   "titulo": "Concurso Transpetro: confira quando saem os gabaritos das provas",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBTbl9jNTRsbWpoa0xBaVNzdW93and3Vm92RncwdTFSZHVBRTRmQmhydzJjTlpncnVYdmJ1SUxxNUdMTFdLOFh5b1luVTI5VlBhd3A0dktCekRqTGw1a20zU0JadjNLcXZDanVrSW4xWk9oN3c?oc=5",
+   "data": "2026-12-06T11:00:00-03:00",
+   "encontrado_em": "2026-12-06T19:20:53.296040-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Qconcursos Folha Dirigida",
+   "orgao": "Petrobras (REGAP Betim)",
+   "orgaos": [
+    "Petrobras (REGAP Betim)"
+   ],
+   "local": "nacional",
+   "fase": "andamento",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "573e2f0768ae803a",
+   "titulo": "Concursos policiais 2027: MP cria 2.100 cargos para PRF, PF e Depen!",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT1o0bkhIenNrZlFUeDZZMUV4T3F5YmVBbnZ4TlEzM0hRMmNZMHVMV1FkZVI1QVdKcHVLdzBScmwzZDctTmxSa1ZSbzNiS2xkUm9wVjhzWU1wNUYtSzVvNjR5cW9CUGN3RzktU3FuTENTLUQ3VV9sYk5VdWJCX3Z6UUdEaDFvOFBmdVU40gGQAUFVX3lxTE5JcFhoWUFVOUhQRVZKTzhWWFlJX3B6dkx0RzNwTktaUFlOQjVFZVVHaEtKcDRhbEIyV0Z6NUdkS2FmOEFYSG9RU3RNN1gtUnBLakN6SmZQaWVrLVpsWVY3dEJOS09CZ05WY05wdTZsWUdYMEhaSUZ3M0E4cDJxc3dzYThVU1BudVJvTHhfQ1hWeg?oc=5",
+   "data": "2026-12-04T08:23:36-03:00",
+   "encontrado_em": "2026-12-06T19:20:53.289705-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Estratégia Concursos",
+   "orgao": "Polícia Federal",
+   "orgaos": [
+    "Polícia Federal",
+    "PRF"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "97993d6f5723c359",
    "titulo": "Receita Federal: Isenções para Embarcações e Eventos",
@@ -9402,81 +9455,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-06T15:37:49.055933-03:00",
+   "ultima_tentativa": "2026-12-06T19:20:53.276788-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-06T15:37:49.055960-03:00",
-   "itens": 443,
+   "ultimo_ok": "2026-12-06T19:20:53.276818-03:00",
+   "itens": 447,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-06T15:37:49.682445-03:00",
+   "ultima_tentativa": "2026-12-06T19:20:53.868279-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-06T15:37:49.682463-03:00",
+   "ultimo_ok": "2026-12-06T19:20:53.868298-03:00",
    "itens": 351,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-06T15:37:49.747793-03:00",
+   "ultima_tentativa": "2026-12-06T19:20:53.928616-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-06T15:37:49.747810-03:00",
+   "ultimo_ok": "2026-12-06T19:20:53.928625-03:00",
    "itens": 37,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-06T15:37:50.168961-03:00",
+   "ultima_tentativa": "2026-12-06T19:20:54.288979-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-06T15:37:50.168967-03:00",
+   "ultimo_ok": "2026-12-06T19:20:54.288981-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-06T15:37:52.770954-03:00",
+   "ultima_tentativa": "2026-12-06T19:20:56.847696-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-06T15:37:52.770960-03:00",
+   "ultimo_ok": "2026-12-06T19:20:56.847701-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-06T15:37:54.586952-03:00",
+   "ultima_tentativa": "2026-12-06T19:20:58.471090-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-06T15:37:54.586970-03:00",
+   "ultimo_ok": "2026-12-06T19:20:58.471104-03:00",
    "itens": 85,
    "erro": null
   },
   "CEFET-MG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-06T15:37:57.315588-03:00",
+   "ultima_tentativa": "2026-12-06T19:20:59.493401-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-06T15:37:57.315606-03:00",
+   "ultimo_ok": "2026-12-06T19:20:59.493416-03:00",
    "itens": 5,
    "erro": null
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-06T15:37:58.425529-03:00",
+   "ultima_tentativa": "2026-12-06T19:21:00.648755-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-06T15:37:58.425547-03:00",
+   "ultimo_ok": "2026-12-06T19:21:00.648778-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-06T15:37:59.824708-03:00",
+   "ultima_tentativa": "2026-12-06T19:21:00.931240-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-06T15:37:59.824728-03:00",
+   "ultimo_ok": "2026-12-06T19:21:00.931257-03:00",
    "itens": 15,
    "erro": null
   },
@@ -9486,16 +9539,16 @@
  },
  "ultimo_resumo_semanal": null,
  "semana": {
-  "verificacoes": 19,
+  "verificacoes": 20,
   "novidades": 13
  },
  "ultima_execucao": {
-  "quando": "2026-12-06T15:37:59.826236-03:00",
+  "quando": "2026-12-06T19:21:00.932597-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
   "notificados": 0,
-  "duracao_s": 23
+  "duracao_s": 20
  }
 }

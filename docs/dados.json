@@ -1,15 +1,15 @@
 {
  "versao": "1.0",
- "gerado_em": "2026-12-06T15:37:59.837019-03:00",
- "execucoes": 19,
+ "gerado_em": "2026-12-06T19:21:00.942978-03:00",
+ "execucoes": 20,
  "ultima_execucao": {
-  "quando": "2026-12-06T15:37:59.826236-03:00",
+  "quando": "2026-12-06T19:21:00.932597-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
   "notificados": 0,
-  "duracao_s": 23
+  "duracao_s": 20
  },
  "fontes": [
   {
@@ -25,16 +25,16 @@
    "nome": "Google Notícias",
    "tipo": "google_news",
    "status": "ok",
-   "ultimo_ok": "2026-12-06T15:37:49.055960-03:00",
+   "ultimo_ok": "2026-12-06T19:20:53.276818-03:00",
    "erro": null,
-   "itens": 443,
+   "itens": 447,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Sudeste (MG)",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-06T15:37:49.682463-03:00",
+   "ultimo_ok": "2026-12-06T19:20:53.868298-03:00",
    "erro": null,
    "itens": 351,
    "falhas_seguidas": 0
@@ -43,7 +43,7 @@
    "nome": "PCI Concursos — Nacional",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-06T15:37:49.747810-03:00",
+   "ultimo_ok": "2026-12-06T19:20:53.928625-03:00",
    "erro": null,
    "itens": 37,
    "falhas_seguidas": 0
@@ -52,7 +52,7 @@
    "nome": "Estratégia Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-06T15:37:50.168967-03:00",
+   "ultimo_ok": "2026-12-06T19:20:54.288981-03:00",
    "erro": null,
    "itens": 10,
    "falhas_seguidas": 0
@@ -61,7 +61,7 @@
    "nome": "Gran Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-06T15:37:52.770960-03:00",
+   "ultimo_ok": "2026-12-06T19:20:56.847701-03:00",
    "erro": null,
    "itens": 30,
    "falhas_seguidas": 0
@@ -70,7 +70,7 @@
    "nome": "UFMG — página de concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-06T15:37:54.586970-03:00",
+   "ultimo_ok": "2026-12-06T19:20:58.471104-03:00",
    "erro": null,
    "itens": 85,
    "falhas_seguidas": 0
@@ -79,7 +79,7 @@
    "nome": "CEFET-MG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-06T15:37:57.315606-03:00",
+   "ultimo_ok": "2026-12-06T19:20:59.493416-03:00",
    "erro": null,
    "itens": 5,
    "falhas_seguidas": 0
@@ -88,7 +88,7 @@
    "nome": "IFMG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-06T15:37:58.425547-03:00",
+   "ultimo_ok": "2026-12-06T19:21:00.648778-03:00",
    "erro": null,
    "itens": 6,
    "falhas_seguidas": 0
@@ -97,7 +97,7 @@
    "nome": "TRT-3 — concursos de servidores",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-06T15:37:59.824728-03:00",
+   "ultimo_ok": "2026-12-06T19:21:00.931257-03:00",
    "erro": null,
    "itens": 15,
    "falhas_seguidas": 0
@@ -113,6 +113,40 @@
   }
  ],
  "itens": [
+  {
+   "id": "2e0c9a2fca3506d0",
+   "titulo": "Concurso Transpetro: confira quando saem os gabaritos das provas",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBTbl9jNTRsbWpoa0xBaVNzdW93and3Vm92RncwdTFSZHVBRTRmQmhydzJjTlpncnVYdmJ1SUxxNUdMTFdLOFh5b1luVTI5VlBhd3A0dktCekRqTGw1a20zU0JadjNLcXZDanVrSW4xWk9oN3c?oc=5",
+   "data": "2026-12-06T11:00:00-03:00",
+   "encontrado_em": "2026-12-06T19:20:53.296040-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Qconcursos Folha Dirigida",
+   "orgao": "Petrobras (REGAP Betim)",
+   "local": "nacional",
+   "fase": "andamento",
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "573e2f0768ae803a",
+   "titulo": "Concursos policiais 2027: MP cria 2.100 cargos para PRF, PF e Depen!",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT1o0bkhIenNrZlFUeDZZMUV4T3F5YmVBbnZ4TlEzM0hRMmNZMHVMV1FkZVI1QVdKcHVLdzBScmwzZDctTmxSa1ZSbzNiS2xkUm9wVjhzWU1wNUYtSzVvNjR5cW9CUGN3RzktU3FuTENTLUQ3VV9sYk5VdWJCX3Z6UUdEaDFvOFBmdVU40gGQAUFVX3lxTE5JcFhoWUFVOUhQRVZKTzhWWFlJX3B6dkx0RzNwTktaUFlOQjVFZVVHaEtKcDRhbEIyV0Z6NUdkS2FmOEFYSG9RU3RNN1gtUnBLakN6SmZQaWVrLVpsWVY3dEJOS09CZ05WY05wdTZsWUdYMEhaSUZ3M0E4cDJxc3dzYThVU1BudVJvTHhfQ1hWeg?oc=5",
+   "data": "2026-12-04T08:23:36-03:00",
+   "encontrado_em": "2026-12-06T19:20:53.289705-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Estratégia Concursos",
+   "orgao": "Polícia Federal",
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "97993d6f5723c359",
    "titulo": "Receita Federal: Isenções para Embarcações e Eventos",
@@ -5172,40 +5206,6 @@
    "fonte": "Google Notícias",
    "veiculo": "Agora Laguna",
    "orgao": "IBGE",
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "favorito": null,
-   "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
-  },
-  {
-   "id": "13d00f21c75089d9",
-   "titulo": "Receita Federal libera acesso aos conteúdos programáticos do próximo concurso público",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQVg3X1UtRzJobTMycHp5emhxQUFNeEgtLWlqaTNLcmtXdnk1V0swZEZRWjFzdThBekpoRmJ3cGhEaVZlZkh2d0ZUX0s1R1dfeE9MUFVQaWV6T2dQVmI5Q3N4UkpYOHp6eU02VGpSaEFuTTg1RVlLZVdKdU95UUJ5ajVabmgtSGV3YzlBS0ZWX1ZqeUI0MzNFU203OEhwcmlfTUNiUHlHVWNTbmRINkNFRGs1eHBTTmgwamdfYkxvNlhIaEU4ak81R05VZw?oc=5",
-   "data": "2026-11-27T19:33:00-03:00",
-   "encontrado_em": "2026-11-30T12:52:37.053030-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "www.jornalcruzeiro.com.br",
-   "orgao": "Receita Federal",
-   "local": "nacional",
-   "fase": "previsto",
-   "minha_area": false,
-   "favorito": null,
-   "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
-  },
-  {
-   "id": "de024c0e19371722",
-   "titulo": "Concurso Receita Federal 2027: conteúdos programáticos divulgados; veja as novidades e como estudar",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQenB2RnJkcnRjYVJnclpxT0dfY2NseXIzb19odmhpSkJQUWVwZEZDM2hLS2lXWXlNVTAtUG52Wms3eHNndlN4bnlXZkxUc0Q4V3VwU2ZmaHZOcGdfVklTV19ZME1aVVQydHRBQl9jRlc5b2tnUG91U05wRGxpdG5vSTZ6cEJHWW8xQXYwV05nZEs3d2xSeUpFeVVOaTl5c05uWGxlLXJ6RTJYeHl5NXlrWlh3ZTlTNFdPY09fcEV5SnZwYWJoVUQxNTRUUVo?oc=5",
-   "data": "2026-11-30T10:15:14-03:00",
-   "encontrado_em": "2026-11-30T12:52:37.049341-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "Proximos Concursos",
-   "orgao": "Receita Federal",
    "local": "nacional",
    "fase": null,
    "minha_area": false,
