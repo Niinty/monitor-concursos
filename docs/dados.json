@@ -1,15 +1,15 @@
 {
  "versao": "1.0",
- "gerado_em": "2026-12-05T19:15:40.641179-03:00",
- "execucoes": 17,
+ "gerado_em": "2026-12-05T23:16:04.578873-03:00",
+ "execucoes": 18,
  "ultima_execucao": {
-  "quando": "2026-12-05T19:15:40.629680-03:00",
+  "quando": "2026-12-05T23:16:04.560956-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
   "notificados": 0,
-  "duracao_s": 20
+  "duracao_s": 23
  },
  "fontes": [
   {
@@ -25,16 +25,16 @@
    "nome": "Google Notícias",
    "tipo": "google_news",
    "status": "ok",
-   "ultimo_ok": "2026-12-05T19:15:33.078677-03:00",
+   "ultimo_ok": "2026-12-05T23:15:54.256001-03:00",
    "erro": null,
-   "itens": 430,
+   "itens": 426,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Sudeste (MG)",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-05T19:15:33.692537-03:00",
+   "ultimo_ok": "2026-12-05T23:15:55.259361-03:00",
    "erro": null,
    "itens": 353,
    "falhas_seguidas": 0
@@ -43,7 +43,7 @@
    "nome": "PCI Concursos — Nacional",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-05T19:15:33.759899-03:00",
+   "ultimo_ok": "2026-12-05T23:15:55.359860-03:00",
    "erro": null,
    "itens": 39,
    "falhas_seguidas": 0
@@ -52,7 +52,7 @@
    "nome": "Estratégia Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-05T19:15:34.192813-03:00",
+   "ultimo_ok": "2026-12-05T23:15:55.938035-03:00",
    "erro": null,
    "itens": 10,
    "falhas_seguidas": 0
@@ -61,7 +61,7 @@
    "nome": "Gran Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-05T19:15:36.690425-03:00",
+   "ultimo_ok": "2026-12-05T23:15:59.021505-03:00",
    "erro": null,
    "itens": 30,
    "falhas_seguidas": 0
@@ -70,7 +70,7 @@
    "nome": "UFMG — página de concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-05T19:15:38.396889-03:00",
+   "ultimo_ok": "2026-12-05T23:16:01.185916-03:00",
    "erro": null,
    "itens": 85,
    "falhas_seguidas": 0
@@ -79,7 +79,7 @@
    "nome": "CEFET-MG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-05T19:15:39.260436-03:00",
+   "ultimo_ok": "2026-12-05T23:16:02.191270-03:00",
    "erro": null,
    "itens": 5,
    "falhas_seguidas": 0
@@ -88,7 +88,7 @@
    "nome": "IFMG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-05T19:15:40.405428-03:00",
+   "ultimo_ok": "2026-12-05T23:16:03.493105-03:00",
    "erro": null,
    "itens": 6,
    "falhas_seguidas": 0
@@ -97,7 +97,7 @@
    "nome": "TRT-3 — concursos de servidores",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-05T19:15:40.628296-03:00",
+   "ultimo_ok": "2026-12-05T23:16:04.558767-03:00",
    "erro": null,
    "itens": 15,
    "falhas_seguidas": 0
@@ -113,6 +113,40 @@
   }
  ],
  "itens": [
+  {
+   "id": "8fd4afbdbc7585a6",
+   "titulo": "Marinha prepara primeira seleção para prático em 15 anos e prevê edital em julho de 2027",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQelN5c1VHNTNkWGFZMl90MllNZFFra3E1cjBQSWhQR2ZkeVpHbWwxbDg2cDkzN3ZrRWhzZ3FyREJtWnRXV3lTVTk3Q3AxVWtpNG52WVp0R2dJd2g1NGlHc0M3MXhvNG5ZT1JGN2VEMXpWM0c3TWtLN1pVVTFkU1M4cjh3Y3VEcmhvTElUWnBFbzFwSGp6NVZDWU1GRjlidmNrTWdGNUVNUl8xcS11UF9YRi1kTjN4SkUzYTd5S3AwbUJ0aGxNTjdyZXIyTktkY3I4RngxZWF3?oc=5",
+   "data": "2026-12-05T22:31:12-03:00",
+   "encontrado_em": "2026-12-05T23:15:54.291877-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Ururau Notícias",
+   "orgao": "Marinha",
+   "local": "nacional",
+   "fase": "previsto",
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "9598bc03f2ad9d2e",
+   "titulo": "FGV confirma que edital da Receita Federal sai ainda em dezembro",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLVN5QzRwNXg0eVlrYkJnbmNKVW9pR3lwVTVzQ0VJVFBVTGVZVS1pU0otTG9BampJbTVINjVLNTZ5MnptakRGY0N0dDNDcnQtVl9OZDRrMzFzVkRDdkRzX25BYWhVR0gzckVhbU1SM1NLb2d3Y19VY0JrMkYyV0RuaFJrVHVudlUwNTc1d1VWSFVXU29HaDBmalZyV1ZjQy1hUVRhR1pPRUdCREhweXg0M1U5OA?oc=5",
+   "data": "2026-12-03T19:14:46-03:00",
+   "encontrado_em": "2026-12-05T23:15:54.281151-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "TV Sim Brasil",
+   "orgao": "Receita Federal",
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "e02454a7291674f7",
    "titulo": "Concurso AGU Unificado: editais em breve",
@@ -5174,40 +5208,6 @@
    "orgao": "Receita Federal",
    "local": "nacional",
    "fase": null,
-   "minha_area": false,
-   "favorito": null,
-   "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
-  },
-  {
-   "id": "e61c21a7bd223702",
-   "titulo": "Concurso Receita Federal já tem conteúdo programático!",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGtkaTRfN3ZERkQzYXI3dm1iYlBTMzlwZFVhYzQzUzNZTDBKVjFkanA5dkNRWm1wcnB3SWVPZkRDS2ZuTklTeTg4N2hZYUhwNW8tckVEbWxKVFJ0bllyeTh2ZXVsdHZyUTVRYmhPNGFrZEpvU0htWVdNU01lZTlpTGdhTThQM08zeTZpVkNSSjZKNnRFTEE?oc=5",
-   "data": "2026-11-28T08:07:00-03:00",
-   "encontrado_em": "2026-11-30T12:52:37.016038-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "Degrau Cultural",
-   "orgao": "Receita Federal",
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "favorito": null,
-   "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
-  },
-  {
-   "id": "361dda4b991b3758",
-   "titulo": "Concurso Receita Federal retifica conteúdo das provas; veja!",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMjNYVEZHYlpvRDAwSDd5U3VWZThCUmR0NW5jb3lRYWR5NTdQdTIwZVZmeThlakUwQUNpT2JoZTFCcjBRRFR5QVE4OTFJMDNkN3d5UzJzSFdFWWJnaFF2al8xZ1d4RWZHZGcwY05QSWs1cUkyTHlNSURKNDJ2b3Iydk9GRWM5OFVKckE?oc=5",
-   "data": "2026-11-29T13:32:26-03:00",
-   "encontrado_em": "2026-11-30T12:52:37.013399-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "Qconcursos Folha Dirigida",
-   "orgao": "Receita Federal",
-   "local": "nacional",
-   "fase": "andamento",
    "minha_area": false,
    "favorito": null,
    "notificado": false,

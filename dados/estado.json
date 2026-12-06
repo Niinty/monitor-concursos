@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 17,
+ "execucoes": 18,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -852,9 +852,59 @@
   "7920f1d3f4bec169": "2026-12-05T19:15:33.100606-03:00",
   "61a2da8e6f9d1970": "2026-12-05T19:15:33.100606-03:00",
   "e02454a7291674f7": "2026-12-05T19:15:33.106055-03:00",
-  "103d39e24386386c": "2026-12-05T19:15:33.106055-03:00"
+  "103d39e24386386c": "2026-12-05T19:15:33.106055-03:00",
+  "9598bc03f2ad9d2e": "2026-12-05T23:15:54.284527-03:00",
+  "60bef584c4d91953": "2026-12-05T23:15:54.284527-03:00",
+  "8fd4afbdbc7585a6": "2026-12-05T23:15:54.295777-03:00",
+  "8c01c0f9b455bddc": "2026-12-05T23:15:54.295777-03:00"
  },
  "historico": [
+  {
+   "id": "8fd4afbdbc7585a6",
+   "titulo": "Marinha prepara primeira seleção para prático em 15 anos e prevê edital em julho de 2027",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQelN5c1VHNTNkWGFZMl90MllNZFFra3E1cjBQSWhQR2ZkeVpHbWwxbDg2cDkzN3ZrRWhzZ3FyREJtWnRXV3lTVTk3Q3AxVWtpNG52WVp0R2dJd2g1NGlHc0M3MXhvNG5ZT1JGN2VEMXpWM0c3TWtLN1pVVTFkU1M4cjh3Y3VEcmhvTElUWnBFbzFwSGp6NVZDWU1GRjlidmNrTWdGNUVNUl8xcS11UF9YRi1kTjN4SkUzYTd5S3AwbUJ0aGxNTjdyZXIyTktkY3I4RngxZWF3?oc=5",
+   "data": "2026-12-05T22:31:12-03:00",
+   "encontrado_em": "2026-12-05T23:15:54.291877-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Ururau Notícias",
+   "orgao": "Marinha",
+   "orgaos": [
+    "Marinha"
+   ],
+   "local": "nacional",
+   "fase": "previsto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "9598bc03f2ad9d2e",
+   "titulo": "FGV confirma que edital da Receita Federal sai ainda em dezembro",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLVN5QzRwNXg0eVlrYkJnbmNKVW9pR3lwVTVzQ0VJVFBVTGVZVS1pU0otTG9BampJbTVINjVLNTZ5MnptakRGY0N0dDNDcnQtVl9OZDRrMzFzVkRDdkRzX25BYWhVR0gzckVhbU1SM1NLb2d3Y19VY0JrMkYyV0RuaFJrVHVudlUwNTc1d1VWSFVXU29HaDBmalZyV1ZjQy1hUVRhR1pPRUdCREhweXg0M1U5OA?oc=5",
+   "data": "2026-12-03T19:14:46-03:00",
+   "encontrado_em": "2026-12-05T23:15:54.281151-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "TV Sim Brasil",
+   "orgao": "Receita Federal",
+   "orgaos": [
+    "Receita Federal"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "e02454a7291674f7",
    "titulo": "Concurso AGU Unificado: editais em breve",
@@ -9122,81 +9172,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-05T19:15:33.078663-03:00",
+   "ultima_tentativa": "2026-12-05T23:15:54.255980-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-05T19:15:33.078677-03:00",
-   "itens": 430,
+   "ultimo_ok": "2026-12-05T23:15:54.256001-03:00",
+   "itens": 426,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-05T19:15:33.692525-03:00",
+   "ultima_tentativa": "2026-12-05T23:15:55.259347-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-05T19:15:33.692537-03:00",
+   "ultimo_ok": "2026-12-05T23:15:55.259361-03:00",
    "itens": 353,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-05T19:15:33.759894-03:00",
+   "ultima_tentativa": "2026-12-05T23:15:55.359852-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-05T19:15:33.759899-03:00",
+   "ultimo_ok": "2026-12-05T23:15:55.359860-03:00",
    "itens": 39,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-05T19:15:34.192810-03:00",
+   "ultima_tentativa": "2026-12-05T23:15:55.938030-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-05T19:15:34.192813-03:00",
+   "ultimo_ok": "2026-12-05T23:15:55.938035-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-05T19:15:36.690421-03:00",
+   "ultima_tentativa": "2026-12-05T23:15:59.021500-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-05T19:15:36.690425-03:00",
+   "ultimo_ok": "2026-12-05T23:15:59.021505-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-05T19:15:38.396879-03:00",
+   "ultima_tentativa": "2026-12-05T23:16:01.185903-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-05T19:15:38.396889-03:00",
+   "ultimo_ok": "2026-12-05T23:16:01.185916-03:00",
    "itens": 85,
    "erro": null
   },
   "CEFET-MG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-05T19:15:39.260428-03:00",
+   "ultima_tentativa": "2026-12-05T23:16:02.191256-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-05T19:15:39.260436-03:00",
+   "ultimo_ok": "2026-12-05T23:16:02.191270-03:00",
    "itens": 5,
    "erro": null
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-05T19:15:40.405421-03:00",
+   "ultima_tentativa": "2026-12-05T23:16:03.493093-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-05T19:15:40.405428-03:00",
+   "ultimo_ok": "2026-12-05T23:16:03.493105-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-05T19:15:40.628290-03:00",
+   "ultima_tentativa": "2026-12-05T23:16:04.558754-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-05T19:15:40.628296-03:00",
+   "ultimo_ok": "2026-12-05T23:16:04.558767-03:00",
    "itens": 15,
    "erro": null
   },
@@ -9206,16 +9256,16 @@
  },
  "ultimo_resumo_semanal": null,
  "semana": {
-  "verificacoes": 17,
+  "verificacoes": 18,
   "novidades": 13
  },
  "ultima_execucao": {
-  "quando": "2026-12-05T19:15:40.629680-03:00",
+  "quando": "2026-12-05T23:16:04.560956-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
   "notificados": 0,
-  "duracao_s": 20
+  "duracao_s": 23
  }
 }
