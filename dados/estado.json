@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 20,
+ "execucoes": 21,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -884,9 +884,84 @@
   "2e0c9a2fca3506d0": "2026-12-06T19:20:53.297794-03:00",
   "e6993678cf2d50cd": "2026-12-06T19:20:53.297794-03:00",
   "7f4e0b85dc3035d2": "2026-12-06T19:20:53.301565-03:00",
-  "4294e194f36e904b": "2026-12-06T19:20:53.301565-03:00"
+  "4294e194f36e904b": "2026-12-06T19:20:53.301565-03:00",
+  "0da5e35007e0602d": "2026-12-06T23:27:15.784741-03:00",
+  "7a0afb444da2c00b": "2026-12-06T23:27:15.784741-03:00",
+  "3bfd197d31d78f4a": "2026-12-06T23:27:15.789285-03:00",
+  "1495f614bf914f0a": "2026-12-06T23:27:15.789285-03:00",
+  "6d4a67bbf1b69451": "2026-12-06T23:27:15.810295-03:00",
+  "68c04e0ee5b5aa8a": "2026-12-06T23:27:15.810295-03:00"
  },
  "historico": [
+  {
+   "id": "6d4a67bbf1b69451",
+   "titulo": "Concurso Advogado AGU: edital em breve com 50 vagas",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE82eWdaUElteDJoUzQ3TEFITE5tSWg1QmZIVjBZZkJaZVZsdm1aMnk2QzNySWc2Z0h6X2lvVEUwODVoSklqYVE0S1EwOFFCSk9OX1B6X2NkZ0NIMGFIY3JQT3BZbVR1Zw?oc=5",
+   "data": "2026-12-03T05:00:00-03:00",
+   "encontrado_em": "2026-12-06T23:27:15.807413-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Estratégia Carreiras Jurídicas",
+   "orgao": "AGU / PGFN",
+   "orgaos": [
+    "AGU / PGFN"
+   ],
+   "local": "nacional",
+   "fase": "previsto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "agu",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "3bfd197d31d78f4a",
+   "titulo": "MPF denuncia 45 pessoas por fraude em concursos públicos; Criminosos agiam em diversos Estados",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTDF5RmtoX1RjSE13OFlkNjNDRmVtR2VWdG5NZmxZTFV3RFh5STVKdDJGc0lyVzhqREM1SjNDUU9KU0FYeDFzeG1SdHkyeVh1VWhDaU1qUnRyT0lGSXlpWTlvSXBVVGpzeV9wVjdYRUs4eVZjZHI3RnotY0k5X0VJM25ZMFpiV1kzNmpxOW5GemFyS3FmQzhreUtUT3c3NHhNNU94TkpXV2sxWGxRQmNpaXkwV29fV1ZvM3E4anE4bHU5dGV0ekQ5d29PVEZ0V1VFcDhWVHNidw?oc=5",
+   "data": "2026-12-03T15:43:31-03:00",
+   "encontrado_em": "2026-12-06T23:27:15.785724-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "JC",
+   "orgao": "MPU / MPF / MPT",
+   "orgaos": [
+    "MPU / MPF / MPT"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "mpf",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "0da5e35007e0602d",
+   "titulo": "Governo federal convoca 1.388 aprovados na lista de espera do Concurso Nacional Unificado",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcjV4dzdXemNIUEtVZ3d3dG9iWDFxeGxQVHlXNXQyOENYeWdVTnBJZ09tSDhTbVBKMjZLdGEycl80T21SRVlfZFByeF9qTWZpbGJYcjNGSVlLRTRnNFlwT0NiSEgwUmV4djNCaWE4RWFVUWJ2bGhmVThaMG43ZEc5c2w5TXM0TWtfQmpNVWlGUHNETXVkOG10ODdvZ21EUmsycFNKY0hxSmg0R094UWxKSnhkY0c4eDc2cVZ0UVMycXdUX3hmQ0lsV201TDFhcHFMZWMyNVJ3?oc=5",
+   "data": "2026-12-04T09:04:00-03:00",
+   "encontrado_em": "2026-12-06T23:27:15.781338-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Revista Metropolitana",
+   "orgao": "CNU (Concurso Nacional Unificado)",
+   "orgaos": [
+    "CNU (Concurso Nacional Unificado)"
+   ],
+   "local": "nacional",
+   "fase": "andamento",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": "CNU",
+   "notificado": false,
+   "obs": "notícia não é de agora"
+  },
   {
    "id": "2e0c9a2fca3506d0",
    "titulo": "Concurso Transpetro: confira quando saem os gabaritos das provas",
@@ -9455,81 +9530,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-06T19:20:53.276788-03:00",
+   "ultima_tentativa": "2026-12-06T23:27:15.766399-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-06T19:20:53.276818-03:00",
-   "itens": 447,
+   "ultimo_ok": "2026-12-06T23:27:15.766427-03:00",
+   "itens": 441,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-06T19:20:53.868279-03:00",
+   "ultima_tentativa": "2026-12-06T23:27:16.842693-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-06T19:20:53.868298-03:00",
+   "ultimo_ok": "2026-12-06T23:27:16.842714-03:00",
    "itens": 351,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-06T19:20:53.928616-03:00",
+   "ultima_tentativa": "2026-12-06T23:27:16.955002-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-06T19:20:53.928625-03:00",
+   "ultimo_ok": "2026-12-06T23:27:16.955020-03:00",
    "itens": 37,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-06T19:20:54.288979-03:00",
+   "ultima_tentativa": "2026-12-06T23:27:17.454190-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-06T19:20:54.288981-03:00",
+   "ultimo_ok": "2026-12-06T23:27:17.454196-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-06T19:20:56.847696-03:00",
+   "ultima_tentativa": "2026-12-06T23:27:20.289553-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-06T19:20:56.847701-03:00",
+   "ultimo_ok": "2026-12-06T23:27:20.289558-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-06T19:20:58.471090-03:00",
+   "ultima_tentativa": "2026-12-06T23:27:22.546554-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-06T19:20:58.471104-03:00",
+   "ultimo_ok": "2026-12-06T23:27:22.546574-03:00",
    "itens": 85,
    "erro": null
   },
   "CEFET-MG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-06T19:20:59.493401-03:00",
+   "ultima_tentativa": "2026-12-06T23:27:24.922621-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-06T19:20:59.493416-03:00",
+   "ultimo_ok": "2026-12-06T23:27:24.922639-03:00",
    "itens": 5,
    "erro": null
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-06T19:21:00.648755-03:00",
+   "ultima_tentativa": "2026-12-06T23:27:26.248800-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-06T19:21:00.648778-03:00",
+   "ultimo_ok": "2026-12-06T23:27:26.248817-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-06T19:21:00.931240-03:00",
+   "ultima_tentativa": "2026-12-06T23:27:27.295284-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-06T19:21:00.931257-03:00",
+   "ultimo_ok": "2026-12-06T23:27:27.295300-03:00",
    "itens": 15,
    "erro": null
   },
@@ -9539,16 +9614,16 @@
  },
  "ultimo_resumo_semanal": null,
  "semana": {
-  "verificacoes": 20,
+  "verificacoes": 21,
   "novidades": 13
  },
  "ultima_execucao": {
-  "quando": "2026-12-06T19:21:00.932597-03:00",
+  "quando": "2026-12-06T23:27:27.297531-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
   "notificados": 0,
-  "duracao_s": 20
+  "duracao_s": 24
  }
 }

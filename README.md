@@ -14,7 +14,7 @@ mesmo sem créditos.
 ## Últimos concursos encontrados
 
 <!-- LISTA:INICIO -->
-**Última verificação:** 06/12/2026 às 19:21 · fontes OK: 9/9
+**Última verificação:** 06/12/2026 às 23:27 · fontes OK: 9/9
 
 _Favoritos primeiro, depois abertos e previstos; BH antes do resto; até 2 notícias por órgão. Lista completa no painel._
 
@@ -41,9 +41,9 @@ _Favoritos primeiro, depois abertos e previstos; BH antes do resto; até 2 notí
 | 🟢 | IBGE | [Concurso IBGE 2026: inscrições prorrogadas para 27 mil vagas; 67 localidades não tinham inscritos](https://news.google.com/rss/articles/CBMiygFBVV95cUxQckpFcm5yMU1YQVduTlJCeENRUmh1Yk1uYlY0OFo0N0lRaVJDZGJZME1OYS00UVdNUWlGQk5kbVFuaXE5N0lHQmNwLUs3OFJLS1Vta1huZXRIV2FlUEREeG9wS3ZCREpxSGwzWUE5N3VDTmtyWF93RERVLVNCSlFCQ2RVbVhvaUVUU2NtN0VPNmszNko0bTdGVWE3dV9WSHlvR1psc0RXSFNvYnIybjMwUWNtQm96ZEdYbF9FbE1DRm5sVTFhRVFxc29n?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 30/11 |
 | 🟢 | Ministérios (federal) | [Ministério da Saúde](https://www.pciconcursos.com.br/noticias/saa-ms-abre-processo-seletivo-com-salarios-de-ate-10354) | 🇧🇷 Nacional (pode ter vaga em BH) | 30/11 |
 | 🟢 | Banco Central | [Concurso do Banco Central abre 150 vagas de Auditor e Técnico](https://news.google.com/rss/articles/CBMisAFBVV95cUxPMEdfeHdleGZ2WW14RGlta1BmMTMxUk5DUVBXUFhwOWlRcXVRdUJUeWZLd180Wl80OFZObzBrQkxaYUxVenhIYU81bW5qZlBTZFFjNFd0LTJxX0FvVzJSeXVPZWlJazFuS1F3TU9NNndfQTdQY0c5UUMyVzdsbDQ1bUxTSHNHNGhPLTNQOUlYMzJ4dVlUY0dOZVVwYVFUdUhmbm1XaHRxcGVMWXJIa3RxYw?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 30/11 |
+| 🟡 | AGU / PGFN | [Concurso Advogado AGU: edital em breve com 50 vagas](https://news.google.com/rss/articles/CBMiZkFVX3lxTE82eWdaUElteDJoUzQ3TEFITE5tSWg1QmZIVjBZZkJaZVZsdm1aMnk2QzNySWc2Z0h6X2lvVEUwODVoSklqYVE0S1EwOFFCSk9OX1B6X2NkZ0NIMGFIY3JQT3BZbVR1Zw?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 06/12 |
 | 🟡 | AGU / PGFN | [Concurso AGU banca definida: Cebraspe, ENAP e 170 vagas](https://news.google.com/rss/articles/CBMijwFBVV95cUxNQTdTT3loVWNCYkFnazA2WTI1aHhlYkg5NTJZRUo5Vl9LVDFuUVZUeGhLam8wZ0FFbWhNM1R2LWdDLV9kTk1DVEhhcUhkaFg3ZlNfbjRqa2Y3VGtuRTZ2UlgxRUsyYU1KXzJBZlJsWEliblJrZXdvS1NfWDlVb2E3RzhLMklSTTRMVTNWRUNDaw?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 06/12 |
 | 🟡 | Polícia Federal | [Concurso Delegado PF: novo edital em breve?](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYN25CQ0RLTDFEbkdPU1c4dzlCelRBMGNrdVBFWnVTM29yQTVhOE50YnVULVhVclUzWXNiRFp4SUZveVVqYzBvX18zNjRyTUJQVmRVcTVDclFaaFoxeDBzREc2dzU?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 06/12 |
-| 🟡 | AGU / PGFN | [Concurso AGU Unificado: editais em breve](https://news.google.com/rss/articles/CBMic0FVX3lxTE5lN2gzS196WWFYa2dJNGtEb1BBTTZJaVpkakRjdGw5dHNIQllKem1lNzJERWVUOXMwemZ4YXIxYktuMVJEckplX21qZElpOW93bE15b2pFMXExTXo1amVBbndXejNMTGVUbzRFUDJqNHJ5eEE?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 05/12 |
 | 🟡 | Receita Federal | [Concurso Receita Federal com 146 vagas: edital em breve](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLU5RZThGaTlXOXBrUktrTnRvYUExemozZkhDM2RGeGZEX0ZLbkVkSUpRVE1tUVMyQ054RkVwZm5QTDk1SU1KY1hHZjBqMzB4RXQ2QUpjVnl1NWxnNmFGRG02eUdQZkNnNUNPOTQxSE1Ca2IzTkZkSVlOaEVWY29yOGdRcDBfQ2JUWjRsVUJidVQtS1QySDRXQ3Y3U0lmV0FiLV9XZkpjWlF4QQ?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 05/12 |
 | 🟡 | PRF | [Concurso PRF Administrativo: veja os cargos vagos!](https://concursos.estrategia.com/portal/concurso-prf-administrativo-cargos-vagos/) | 🇧🇷 Nacional (pode ter vaga em BH) | 05/12 |
 | 🟡 | Receita Federal | [Acordo de leniência: resumo para o concurso da Receita Federal](https://concursos.estrategia.com/portal/acordo-leni-receita-federal/) | 🇧🇷 Nacional (pode ter vaga em BH) | 05/12 |
