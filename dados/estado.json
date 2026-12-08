@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 22,
+ "execucoes": 23,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -920,9 +920,59 @@
   "435b22669b51708a": "2026-12-07T20:42:11.223473-03:00",
   "4b3be3e11189ae11": "2026-12-07T20:42:11.223473-03:00",
   "70d405633be5d36c": "2026-12-07T20:42:11.228181-03:00",
-  "140b9e07d607cb24": "2026-12-07T20:42:11.228181-03:00"
+  "140b9e07d607cb24": "2026-12-07T20:42:11.228181-03:00",
+  "aecfbd25165ae7e2": "2026-12-08T01:15:41.570198-03:00",
+  "729628efdcdabe15": "2026-12-08T01:15:41.570198-03:00",
+  "d886c232ed9bb102": "2026-12-08T01:15:41.580831-03:00",
+  "0301a182c8f22a86": "2026-12-08T01:15:41.580831-03:00"
  },
  "historico": [
+  {
+   "id": "d886c232ed9bb102",
+   "titulo": "Concurso da Marinha: como ingressar, requisitos e seleções oficiais",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qXzZMeU5VWGR0RW9STm1rNU9ucWRkNGJEODBqMGd4VW1BS0dVSXBqQmdpdnZfSTUyemh5ZURKWWJ4YVUxb2txMl9QR18tUncybUdRNjNkZlFEZw?oc=5",
+   "data": "2026-12-03T13:30:00-03:00",
+   "encontrado_em": "2026-12-08T01:15:41.578384-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Envanter Medya",
+   "orgao": "Marinha",
+   "orgaos": [
+    "Marinha"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "aecfbd25165ae7e2",
+   "titulo": "Concurso PRF: MP cria 1.000 cargos para policiais",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS2tfbXVPVG5vSThBNE52d2l6dkF3emFBQzdSSi1saDUxRGpYQVZoMHpXcE4wY2IyRmlMeUJTYy1sTGpGVDJlakp5TmhNTXpzd2wyWkMxeldSa0l3RnZVT2dBVnlmVmc1WUloQ2RpSnRuaDVUY0Y4TVgtS1pPYWJVSV9XbVExRnFFN0V0eVpULVI3WnBjUksxTXZXNWFrQTJiRzNmTXJRQy04YWRsY25aeXFSNTMzWXdXT1E?oc=5",
+   "data": "2026-12-07T19:29:00-03:00",
+   "encontrado_em": "2026-12-08T01:15:41.567863-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Focus Concursos",
+   "orgao": "PRF",
+   "orgaos": [
+    "PRF"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "70d405633be5d36c",
    "titulo": "Concurso AGU: autorização formal para novas vagas avança no MGI",
@@ -9883,81 +9933,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-07T20:42:11.141151-03:00",
+   "ultima_tentativa": "2026-12-08T01:15:41.550874-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-07T20:42:11.141174-03:00",
-   "itens": 437,
+   "ultimo_ok": "2026-12-08T01:15:41.550899-03:00",
+   "itens": 444,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-07T20:42:11.765453-03:00",
+   "ultima_tentativa": "2026-12-08T01:15:42.194810-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-07T20:42:11.765464-03:00",
-   "itens": 357,
+   "ultimo_ok": "2026-12-08T01:15:42.194834-03:00",
+   "itens": 337,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-07T20:42:11.822582-03:00",
+   "ultima_tentativa": "2026-12-08T01:15:42.265982-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-07T20:42:11.822590-03:00",
-   "itens": 37,
+   "ultimo_ok": "2026-12-08T01:15:42.266000-03:00",
+   "itens": 34,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-07T20:42:12.284488-03:00",
+   "ultima_tentativa": "2026-12-08T01:15:42.636892-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-07T20:42:12.284493-03:00",
+   "ultimo_ok": "2026-12-08T01:15:42.636898-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-07T20:42:14.893004-03:00",
+   "ultima_tentativa": "2026-12-08T01:15:45.072538-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-07T20:42:14.893010-03:00",
+   "ultimo_ok": "2026-12-08T01:15:45.072544-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-07T20:42:16.305372-03:00",
+   "ultima_tentativa": "2026-12-08T01:15:46.701984-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-07T20:42:16.305383-03:00",
+   "ultimo_ok": "2026-12-08T01:15:46.702002-03:00",
    "itens": 85,
    "erro": null
   },
   "CEFET-MG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-07T20:42:17.583682-03:00",
+   "ultima_tentativa": "2026-12-08T01:15:47.603033-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-07T20:42:17.583692-03:00",
+   "ultimo_ok": "2026-12-08T01:15:47.603053-03:00",
    "itens": 5,
    "erro": null
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-07T20:42:18.865838-03:00",
+   "ultima_tentativa": "2026-12-08T01:15:48.634398-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-07T20:42:18.865848-03:00",
+   "ultimo_ok": "2026-12-08T01:15:48.634417-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-07T20:42:19.067286-03:00",
+   "ultima_tentativa": "2026-12-08T01:15:49.977933-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-07T20:42:19.067294-03:00",
+   "ultimo_ok": "2026-12-08T01:15:49.977955-03:00",
    "itens": 15,
    "erro": null
   },
@@ -9967,11 +10017,11 @@
  },
  "ultimo_resumo_semanal": "2026-12-07T20:42:19.068682-03:00",
  "semana": {
-  "verificacoes": 0,
+  "verificacoes": 1,
   "novidades": 0
  },
  "ultima_execucao": {
-  "quando": "2026-12-07T20:42:19.106150-03:00",
+  "quando": "2026-12-08T01:15:49.979811-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
