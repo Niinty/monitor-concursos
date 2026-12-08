@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 23,
+ "execucoes": 24,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -924,9 +924,36 @@
   "aecfbd25165ae7e2": "2026-12-08T01:15:41.570198-03:00",
   "729628efdcdabe15": "2026-12-08T01:15:41.570198-03:00",
   "d886c232ed9bb102": "2026-12-08T01:15:41.580831-03:00",
-  "0301a182c8f22a86": "2026-12-08T01:15:41.580831-03:00"
+  "0301a182c8f22a86": "2026-12-08T01:15:41.580831-03:00",
+  "d22b28d64bed4a50": "2026-12-08T04:04:06.504161-03:00",
+  "57cea70d39d8f225": "2026-12-08T04:04:06.504161-03:00",
+  "615b3f1ee79cc1d1": "2026-12-08T04:04:06.514115-03:00",
+  "05ce33b450833a16": "2026-12-08T04:04:06.514115-03:00"
  },
  "historico": [
+  {
+   "id": "615b3f1ee79cc1d1",
+   "titulo": "Concurso AGU: banca oficializada para 170 vagas e primeira edição do ENAP",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRnVoR3RIQXU2VFFYWVZVcjdjekRhTFZfRUtYbmF1UlE2QWctT0c5R3V6VUtGdG9GVnJYU1dPRnB5WEstbU1COGlaNFpsZXpVLUVVSnVCMjNKdHo0OWJjUlVLNi1mZWFiaHJvU1pUN05Kai1tZFE2azR2dFlwMGhaZy02LW1ZU09uMlJQX2t6SUNOV2tSdXNGSzBHNkMxTHowaGd6Rk5idEk4N3Z6YkZzbnhaQWh5X1hnT3BrbGR3ak05d9IBxwFBVV95cUxPd29xX215VW1yRTd3OEQ4ZUJOMVFQZnBhQWV1UFRmZjBKMDZiTVVXdEtGbHh6NDlLU0R1czBBNVVRMG5CUUJVWDJUVjJqUnhSVk1mdUlJSk4zYkpnWlBxUVFtVkpiUjZzeTFoUWRZaWJFalJwanZUNFVUVkk3TTNmQ0pkNXdodVVCYzBtdTAxTklCOEF2cHc5eE9pZGxSVnNvM0VZSUZabHpGRlJHVmJieVBiX3pwVkRvU1dtRmpkYnlQdkhIdlJ3?oc=5",
+   "data": "2026-12-04T09:05:02-03:00",
+   "encontrado_em": "2026-12-08T04:04:06.512160-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "JC Concursos",
+   "orgao": "AGU / PGFN",
+   "orgaos": [
+    "AGU / PGFN"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "agu",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "d886c232ed9bb102",
    "titulo": "Concurso da Marinha: como ingressar, requisitos e seleções oficiais",
@@ -9933,81 +9960,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-08T01:15:41.550874-03:00",
+   "ultima_tentativa": "2026-12-08T04:04:06.488167-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-08T01:15:41.550899-03:00",
-   "itens": 444,
+   "ultimo_ok": "2026-12-08T04:04:06.488198-03:00",
+   "itens": 446,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-08T01:15:42.194810-03:00",
+   "ultima_tentativa": "2026-12-08T04:04:07.081563-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-08T01:15:42.194834-03:00",
+   "ultimo_ok": "2026-12-08T04:04:07.081581-03:00",
    "itens": 337,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-08T01:15:42.265982-03:00",
+   "ultima_tentativa": "2026-12-08T04:04:07.141965-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-08T01:15:42.266000-03:00",
+   "ultimo_ok": "2026-12-08T04:04:07.141974-03:00",
    "itens": 34,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-08T01:15:42.636892-03:00",
+   "ultima_tentativa": "2026-12-08T04:04:07.579750-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-08T01:15:42.636898-03:00",
+   "ultimo_ok": "2026-12-08T04:04:07.579754-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-08T01:15:45.072538-03:00",
+   "ultima_tentativa": "2026-12-08T04:04:10.148179-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-08T01:15:45.072544-03:00",
+   "ultimo_ok": "2026-12-08T04:04:10.148184-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-08T01:15:46.701984-03:00",
+   "ultima_tentativa": "2026-12-08T04:04:11.825180-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-08T01:15:46.702002-03:00",
+   "ultimo_ok": "2026-12-08T04:04:11.825195-03:00",
    "itens": 85,
    "erro": null
   },
   "CEFET-MG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-08T01:15:47.603033-03:00",
+   "ultima_tentativa": "2026-12-08T04:04:12.936061-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-08T01:15:47.603053-03:00",
+   "ultimo_ok": "2026-12-08T04:04:12.936079-03:00",
    "itens": 5,
    "erro": null
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-08T01:15:48.634398-03:00",
+   "ultima_tentativa": "2026-12-08T04:04:14.096662-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-08T01:15:48.634417-03:00",
+   "ultimo_ok": "2026-12-08T04:04:14.096678-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-08T01:15:49.977933-03:00",
+   "ultima_tentativa": "2026-12-08T04:04:15.733592-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-08T01:15:49.977955-03:00",
+   "ultimo_ok": "2026-12-08T04:04:15.733610-03:00",
    "itens": 15,
    "erro": null
   },
@@ -10017,16 +10044,16 @@
  },
  "ultimo_resumo_semanal": "2026-12-07T20:42:19.068682-03:00",
  "semana": {
-  "verificacoes": 1,
+  "verificacoes": 2,
   "novidades": 0
  },
  "ultima_execucao": {
-  "quando": "2026-12-08T01:15:49.979811-03:00",
+  "quando": "2026-12-08T04:04:15.735043-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
   "notificados": 0,
-  "duracao_s": 21
+  "duracao_s": 22
  }
 }
