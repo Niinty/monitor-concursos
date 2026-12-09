@@ -1,15 +1,15 @@
 {
  "versao": "1.0",
- "gerado_em": "2026-12-08T22:16:07.408134-03:00",
- "execucoes": 26,
+ "gerado_em": "2026-12-09T02:34:15.625304-03:00",
+ "execucoes": 27,
  "ultima_execucao": {
-  "quando": "2026-12-08T22:16:07.394580-03:00",
+  "quando": "2026-12-09T02:34:15.605514-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
   "notificados": 0,
-  "duracao_s": 21
+  "duracao_s": 22
  },
  "fontes": [
   {
@@ -25,34 +25,34 @@
    "nome": "Google Notícias",
    "tipo": "google_news",
    "status": "ok",
-   "ultimo_ok": "2026-12-08T22:15:59.840730-03:00",
+   "ultimo_ok": "2026-12-09T02:34:06.200373-03:00",
    "erro": null,
-   "itens": 429,
+   "itens": 434,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Sudeste (MG)",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-08T22:16:00.089177-03:00",
+   "ultimo_ok": "2026-12-09T02:34:06.945211-03:00",
    "erro": null,
-   "itens": 362,
+   "itens": 347,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Nacional",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-08T22:16:00.130936-03:00",
+   "ultimo_ok": "2026-12-09T02:34:07.031484-03:00",
    "erro": null,
-   "itens": 34,
+   "itens": 32,
    "falhas_seguidas": 0
   },
   {
    "nome": "Estratégia Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-08T22:16:00.487960-03:00",
+   "ultimo_ok": "2026-12-09T02:34:07.474942-03:00",
    "erro": null,
    "itens": 10,
    "falhas_seguidas": 0
@@ -61,7 +61,7 @@
    "nome": "Gran Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-08T22:16:03.366629-03:00",
+   "ultimo_ok": "2026-12-09T02:34:10.557801-03:00",
    "erro": null,
    "itens": 30,
    "falhas_seguidas": 0
@@ -70,7 +70,7 @@
    "nome": "UFMG — página de concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-08T22:16:04.681280-03:00",
+   "ultimo_ok": "2026-12-09T02:34:12.130737-03:00",
    "erro": null,
    "itens": 85,
    "falhas_seguidas": 0
@@ -79,7 +79,7 @@
    "nome": "CEFET-MG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-08T22:16:05.403198-03:00",
+   "ultimo_ok": "2026-12-09T02:34:13.083644-03:00",
    "erro": null,
    "itens": 5,
    "falhas_seguidas": 0
@@ -88,7 +88,7 @@
    "nome": "IFMG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-08T22:16:06.369720-03:00",
+   "ultimo_ok": "2026-12-09T02:34:14.233777-03:00",
    "erro": null,
    "itens": 6,
    "falhas_seguidas": 0
@@ -97,7 +97,7 @@
    "nome": "TRT-3 — concursos de servidores",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-08T22:16:07.392860-03:00",
+   "ultimo_ok": "2026-12-09T02:34:15.603242-03:00",
    "erro": null,
    "itens": 15,
    "falhas_seguidas": 0
@@ -113,6 +113,23 @@
   }
  ],
  "itens": [
+  {
+   "id": "0122bc6a0702aabd",
+   "titulo": "Veto presidencial garante exigência de nível médio no próximo Concurso do Banco Central",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85TlNSbVlibnRUYm45Rzc2NEU3NDJqUGx3VkpBcG55UG15X0JYZldHeEFGcjdyQTZBakpZQUl1bjFkTFZfakV1SlVET1BnMHphRWdMdHBGWURyT2NGb21NVTN0ZktZQUFEejNj?oc=5",
+   "data": "2026-12-03T10:43:08-03:00",
+   "encontrado_em": "2026-12-09T02:34:06.231331-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Imprensa 24h",
+   "orgao": "Banco Central",
+   "local": "nacional",
+   "fase": "previsto",
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "103f9620fd7617e7",
    "titulo": "Concurso CGU: 30 mil inscritos para o cargo de auditor!",
@@ -5191,23 +5208,6 @@
    "orgao": "Banco Central",
    "local": "nacional",
    "fase": null,
-   "minha_area": false,
-   "favorito": null,
-   "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte"
-  },
-  {
-   "id": "ceee1f74c08d5ce6",
-   "titulo": "Concurso Bacen 2026: edital previsto até dezembro para 170 vagas; veja como se preparar • Notícias e Atualizações",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdS1RYWtmVWFDajVRaFIwa0phQ293bjB2c3d3ekVFYllSX0dJZUJQOTRGRjFvZWFPZFZCelpENXo3NHhXTldTY0VnVmRoUDVqYzhzSGdLQXAtejFPUWxCbWVRUkk1UDhjZWhsZ3QwN2E2ZXhsTHBKbXZ2d2ZBTDZsRFRNd1p3RFNmUVpvczg5NGx1WUVGbW5US0l1LUU3RVFQQnpRWldmR3VMRFkxajhmM2pLNWZ2eVlxMXFsMQ?oc=5",
-   "data": "2026-11-18T05:00:00-03:00",
-   "encontrado_em": "2026-11-30T12:52:37.222024-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "Proximos Concursos",
-   "orgao": "Banco Central",
-   "local": "nacional",
-   "fase": "previsto",
    "minha_area": false,
    "favorito": null,
    "notificado": false,
