@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 28,
+ "execucoes": 29,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -1004,9 +1004,86 @@
   "4b159fa8d2c141ed": "2026-12-09T21:43:27.285933-03:00",
   "617cc543d4fe21e5": "2026-12-09T21:43:27.285933-03:00",
   "19ef99e781ab170f": "2026-12-09T21:43:27.290799-03:00",
-  "4228dcab411078e7": "2026-12-09T21:43:27.290799-03:00"
+  "4228dcab411078e7": "2026-12-09T21:43:27.290799-03:00",
+  "d076e0f27402b25f": "2026-12-10T02:39:19.476872-03:00",
+  "1f9290798b3e425c": "2026-12-10T02:39:19.476872-03:00",
+  "4dc8e89bfffd5693": "2026-12-10T02:39:19.478092-03:00",
+  "f3cb22926b107a39": "2026-12-10T02:39:19.478092-03:00",
+  "f770bed6fe414c29": "2026-12-10T02:39:19.493339-03:00",
+  "dc1d1c193dcb2af0": "2026-12-10T02:39:19.493339-03:00",
+  "15f8add5de9a88ed": "2026-12-10T02:39:19.507225-03:00",
+  "4b1df14ceb682d23": "2026-12-10T02:39:19.507225-03:00"
  },
  "historico": [
+  {
+   "id": "15f8add5de9a88ed",
+   "titulo": "Concurso CGU aplica provas para Auditor com inicial de R$ 20 mil",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01MGJrLTdqbVZadmNxdlhzeVBQZC0yVnE1OTNvVWNhYV9XQjZBQmpTUkJadGtUQWRpTm5QY2N6Q1Z1N3VLcWJPWG5FZG9PNnFXQXI2dGFNbHduY215V3FMZHJ1ZHVYNHhBamJ1cVg1d1M2MG5IRU15Q1FrRQ?oc=5",
+   "data": "2026-12-06T07:50:20-03:00",
+   "encontrado_em": "2026-12-10T02:39:19.504559-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Imprensa 24h",
+   "orgao": "CGU / TCU",
+   "orgaos": [
+    "CGU / TCU"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "cgu",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "f770bed6fe414c29",
+   "titulo": "NotebookLM consegue resumir edital de concurso? Testamos com um PDF do IBGE",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUVyVENNR3ZqVUp2S3FXMGIxX2c2ajF1Z3NjeXJtSzdLZ0ZqZkVRd3VTeFpEV1AzRXNxcC0xSGotNVl4OWs4UWRfUWh0OEJ0M2IxQ2NmWGF5NDItajYzbTdiVk1ieFpITWxxektXbkIxY0NiZGhLLXVpOFBOY1ZlNjFSWEI1U24zb3NmdkJXTEpmZ09INUllQlVtZldGUDFjenBfZmN1YnhGemdYd2c5N245WEF3Uzd0ajFGM2tMdkZ1dzNaOWt1OHAtR3RQQdIB3AFBVV95cUxPeWdnMVNtZE9ZbTVlVHNFWEEtWkNPdEZjQVNjaHNKcmI4MG1VcFROUTNBY01UNmtxSGNwRTBMeUFZeEFNT0NINGVTcFB2NlRmZWJqWEc5bTk0SGUtMzJrXzRUajVKNkQ1ZXVsQnhvWjN4YXpCNnU3dlY2dnV3VXI0TndJQkFRdkFwSHZxdHNXUGU3QzJMTG9ac2w0ZkdodjJoUmNFV05GU3BuNFZUb3ZaYUFSUWlwdlZ6Zm1Xa1VCV0ZRXzFvT1NPSFBZVnR2dGJFMkF3Y21KT19TZGZt?oc=5",
+   "data": "2026-12-10T00:00:01-03:00",
+   "encontrado_em": "2026-12-10T02:39:19.490577-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "TechTudo",
+   "orgao": "IBGE",
+   "orgaos": [
+    "IBGE"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "d076e0f27402b25f",
+   "titulo": "Receita Federal revela conteúdo do concurso para 146 vagas",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWklQazRhSnRLSlI1VWVyZFdKLTE0eUhBREZRcWxMNThOY3lxUWY1Rl9kREpBbjc4M0lKajN3WGJqZHpKNkNoWjIwa2VEZDlXR0s5eElGR1lkbXZxOWFUUGo2aFFWN3hFOWZwczZnLVlRVGxCZmd4ZThtS2xpd0NqbmJudks3ZU0tME05RVVwbG5iZzBRUmNtVV9DRFBsTDFzMzNjNzl1R1JpeWtYZlRyUFBTRQ?oc=5",
+   "data": "2026-11-27T05:00:00-03:00",
+   "encontrado_em": "2026-12-10T02:39:19.474256-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "TV Sim Brasil",
+   "orgao": "Receita Federal",
+   "orgaos": [
+    "Receita Federal"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "19ef99e781ab170f",
    "titulo": "Concurso Ministério da Saúde Temporários: até R$ 10,3 mil!",
@@ -10143,76 +10220,6 @@
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte",
    "favorito": null
-  },
-  {
-   "id": "ff916bddf54e46d8",
-   "titulo": "Concurso ANTT: 720 vagas solicitadas ao MGI",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qaFVLejdBcUNPcHNMVHc5UXloMGlOMmxxc3ZDYW0yU2dTMFNkSUNMeHRpamRFeWc1QW16cnBVcGZWV0FHcE1NeWtfQmgxQldDby13bEtmUXN4VlFvWFZqUQ?oc=5",
-   "data": "2026-11-23T13:57:59-03:00",
-   "encontrado_em": "2026-11-30T12:52:36.949756-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Blog Gran Cursos Online",
-   "orgao": "Ministérios (federal)",
-   "orgaos": [
-    "Ministérios (federal)",
-    "Agências reguladoras"
-   ],
-   "local": "nacional",
-   "fase": "previsto",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "mgi",
-   "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte",
-   "favorito": null
-  },
-  {
-   "id": "9036c7a936e1a76e",
-   "titulo": "Concurso Ministério da Saúde: saiu edital com 759 vagas!",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBhZXNwZ0IxUmZXX2g1QjQ1Q1IzUFg4ODNBdC1yZWVCdXR3QjlQN2FsSTdwS2xRNTNiLVJ4MlZLTXhHQWgxZHFJNmlrZWhYLXJab0twRlFTSmtsc2Q4c2tUaXhSV2VIcVhvejdsY0N4OVJKUFRGajMwNNIBfkFVX3lxTE1XTVNCN0x6NDY5ZTZzeHBwdllBSlBQcEFSczE4ZHIxVWY1SkctbVcwNTdnc3JqZVhtWWN1UmtWNDdwZmtqdk14MGdfeFhSLTM4U3dZU0Rkdm05SThWekxtS3dNLWNma2d6ZXFJSTRZdS10SDJpdGVhUFMxLUhFZw?oc=5",
-   "data": "2026-11-28T05:18:00-03:00",
-   "encontrado_em": "2026-11-30T12:52:36.948381-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Estratégia Concursos",
-   "orgao": "Ministérios (federal)",
-   "orgaos": [
-    "Ministérios (federal)"
-   ],
-   "local": "nacional",
-   "fase": "aberto",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "ministerio da saude",
-   "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte",
-   "favorito": null
-  },
-  {
-   "id": "d92d87e14e230ccb",
-   "titulo": "Concurso INSS: presidente confirma pedido de 10 mil vagas",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xZE9OQU1oNXdOZ2VNaHU4bXZpQzNMbDE3bC05bU5rWGNHbVF5dnBBc3pQeVlQUnNaZ2NOWDhjX3NDbmN3TjBTMXVnTmRUejFHQXBjejlhSC05OVk4NnE0cw?oc=5",
-   "data": "2026-11-24T09:06:17-03:00",
-   "encontrado_em": "2026-11-30T12:52:36.947059-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Blog Gran Cursos Online",
-   "orgao": "INSS",
-   "orgaos": [
-    "INSS"
-   ],
-   "local": "nacional",
-   "fase": "previsto",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte",
-   "favorito": null
   }
  ],
  "avisos_recentes": {
@@ -10240,81 +10247,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-09T21:43:22.063208-03:00",
+   "ultima_tentativa": "2026-12-10T02:39:19.468176-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-09T21:43:22.063233-03:00",
-   "itens": 443,
+   "ultimo_ok": "2026-12-10T02:39:19.468198-03:00",
+   "itens": 446,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-09T21:43:23.170503-03:00",
+   "ultima_tentativa": "2026-12-10T02:39:19.948580-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-09T21:43:23.170530-03:00",
-   "itens": 377,
+   "ultimo_ok": "2026-12-10T02:39:19.948598-03:00",
+   "itens": 354,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-09T21:43:23.280529-03:00",
+   "ultima_tentativa": "2026-12-10T02:39:19.995914-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-09T21:43:23.280544-03:00",
-   "itens": 32,
+   "ultimo_ok": "2026-12-10T02:39:19.995924-03:00",
+   "itens": 31,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-09T21:43:23.729061-03:00",
+   "ultima_tentativa": "2026-12-10T02:39:20.374879-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-09T21:43:23.729066-03:00",
+   "ultimo_ok": "2026-12-10T02:39:20.374884-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-09T21:43:27.280566-03:00",
+   "ultima_tentativa": "2026-12-10T02:39:23.325494-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-09T21:43:27.280572-03:00",
+   "ultimo_ok": "2026-12-10T02:39:23.325500-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-09T21:43:29.044896-03:00",
+   "ultima_tentativa": "2026-12-10T02:39:24.679662-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-09T21:43:29.044912-03:00",
+   "ultimo_ok": "2026-12-10T02:39:24.679679-03:00",
    "itens": 85,
    "erro": null
   },
   "CEFET-MG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-09T21:43:30.211799-03:00",
+   "ultima_tentativa": "2026-12-10T02:39:25.540016-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-09T21:43:30.211813-03:00",
+   "ultimo_ok": "2026-12-10T02:39:25.540032-03:00",
    "itens": 5,
    "erro": null
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-09T21:43:31.539967-03:00",
+   "ultima_tentativa": "2026-12-10T02:39:26.355060-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-09T21:43:31.539981-03:00",
+   "ultimo_ok": "2026-12-10T02:39:26.355075-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-09T21:43:32.255067-03:00",
+   "ultima_tentativa": "2026-12-10T02:39:30.377689-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-09T21:43:32.255083-03:00",
+   "ultimo_ok": "2026-12-10T02:39:30.377707-03:00",
    "itens": 15,
    "erro": null
   },
@@ -10324,16 +10331,16 @@
  },
  "ultimo_resumo_semanal": "2026-12-07T20:42:19.068682-03:00",
  "semana": {
-  "verificacoes": 6,
+  "verificacoes": 7,
   "novidades": 2
  },
  "ultima_execucao": {
-  "quando": "2026-12-09T21:43:33.509204-03:00",
+  "quando": "2026-12-10T02:39:30.379602-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
-  "notificados": 1,
-  "duracao_s": 24
+  "notificados": 0,
+  "duracao_s": 23
  }
 }

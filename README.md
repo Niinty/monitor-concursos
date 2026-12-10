@@ -14,7 +14,7 @@ mesmo sem créditos.
 ## Últimos concursos encontrados
 
 <!-- LISTA:INICIO -->
-**Última verificação:** 09/12/2026 às 21:43 · fontes OK: 9/9
+**Última verificação:** 10/12/2026 às 02:39 · fontes OK: 9/9
 
 _Favoritos primeiro, depois abertos e previstos; BH antes do resto; até 2 notícias por órgão. Lista completa no painel._
 
