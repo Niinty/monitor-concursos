@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 29,
+ "execucoes": 30,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -1012,9 +1012,111 @@
   "f770bed6fe414c29": "2026-12-10T02:39:19.493339-03:00",
   "dc1d1c193dcb2af0": "2026-12-10T02:39:19.493339-03:00",
   "15f8add5de9a88ed": "2026-12-10T02:39:19.507225-03:00",
-  "4b1df14ceb682d23": "2026-12-10T02:39:19.507225-03:00"
+  "4b1df14ceb682d23": "2026-12-10T02:39:19.507225-03:00",
+  "d2ea227cac046176": "2026-12-10T06:25:36.418604-03:00",
+  "877d1b4c8928b08a": "2026-12-10T06:25:36.418604-03:00",
+  "5cddc023ec10ebe4": "2026-12-10T06:25:36.424305-03:00",
+  "f971a2811389f3ea": "2026-12-10T06:25:36.424305-03:00",
+  "85ecf35c9d19abaf": "2026-12-10T06:25:36.442548-03:00",
+  "b7d556fb9423c378": "2026-12-10T06:25:36.442548-03:00",
+  "51a351e6da2551d1": "2026-12-10T06:25:36.447305-03:00",
+  "84ffdcd6281b310c": "2026-12-10T06:25:36.447305-03:00",
+  "9a2c212806e9c21f": "2026-12-10T06:25:36.463225-03:00",
+  "2d1765b5926c788a": "2026-12-10T06:25:36.463225-03:00"
  },
  "historico": [
+  {
+   "id": "9a2c212806e9c21f",
+   "titulo": "Concurso CGU: consulta aos locais de prova é liberada!",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZGZ1YzZDVFBuandlX0hsMTlDTW1yOUJpNHdBVjFOZ2RDUm93dEs4VjVkdjdBU003QktpUHNjbWEwRFF6UGNoc1l2Wlo3VFlZbVFGdlJaX1NSR2ZlVFMtUnBPakZzY3lkUFplcTh4djFZeS1XNTlzQWl5dlo4eF9CSEpYcV9fUHR6S0E1ZTBHY283aXM?oc=5",
+   "data": "2026-12-08T12:09:36-03:00",
+   "encontrado_em": "2026-12-10T06:25:36.459834-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Magistrar",
+   "orgao": "CGU / TCU",
+   "orgaos": [
+    "CGU / TCU"
+   ],
+   "local": "nacional",
+   "fase": "andamento",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "cgu",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "51a351e6da2551d1",
+   "titulo": "Concurso Receita Federal: FGV é a banca para 146 vagas de Auditor-Fiscal e Analista-Tributário; edital ainda sem data",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObGVCVWpwMGVIVmpLQ2JaMmxKWnJWS21lb2xwRjhEd21wN2lPSzlVUlJJc09rbXdFR3hOMEVRZTZWeFY4emFmaWZqaEJuekxhMFMybjZpZXY4LUZnSUMzV3FoSkZjTkFodjhRaWNCYXpnajdiTTNOTnppN01YSUZnalY2VkJZUi14V0dTdDM2Z0J6emNTSFVyckhEOHJwTEtvS1V5Uno2OFNKTlBWYjZNT3pyT0FKN0hqUkpFcjZINDA0Z1gwaEFUOGpZNU9nM3VqOWJJcHdnOXl0TjdoNlE?oc=5",
+   "data": "2026-12-06T18:35:14-03:00",
+   "encontrado_em": "2026-12-10T06:25:36.442816-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Meu Preparatório",
+   "orgao": "Receita Federal",
+   "orgaos": [
+    "Receita Federal"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "5cddc023ec10ebe4",
+   "titulo": "Concurso EBSERH 2026: prova, gabarito e resultado",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1RRlVTT2NKMnlQb1p1ZkVHcXdZTnNlejNuMlViSzVMVlBFZ0tLUUN1T0NJREprS2ozc29QaFc2cTRaUmZoM09DNTd1Rm9xbnQzcmFqRDluWHBYSUd3?oc=5",
+   "data": "2026-12-01T05:00:00-03:00",
+   "encontrado_em": "2026-12-10T06:25:36.421240-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Ache Concursos",
+   "orgao": "EBSERH (hospitais universitários)",
+   "orgaos": [
+    "EBSERH (hospitais universitários)"
+   ],
+   "local": "nacional",
+   "fase": "andamento",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "d2ea227cac046176",
+   "titulo": "Concurso Ministério da Saúde 2026: edital publicado com 759 oportunidades temporárias; veja como estudar",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbllrQTVZay1Telk1dm03T25pc0VJMnNWX3RQSzBsZ1UxT3NpQk5JdWNvMnJkZFlHcFVJWFBiZk5aWHpVaERFNkJRTnlfUy1wQ3NiWlN4YXFRdkJNOWI4M0hma0VxQXFReW5YdmVVdWx0S055N094RUFOc2ltSXlaMnBJaGZtdVZfWndPWmNMdlRtMkZhcG15bDdqLXZueTlPRUlYZ19aVHAwaTYxNWk1YnZrQlB2Sm5reUxwOGh5dTIteWVVZFNN?oc=5",
+   "data": "2026-12-04T05:00:00-03:00",
+   "encontrado_em": "2026-12-10T06:25:36.414410-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Proximos Concursos",
+   "orgao": "Ministérios (federal)",
+   "orgaos": [
+    "Ministérios (federal)"
+   ],
+   "local": "nacional",
+   "fase": "aberto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "ministerio da saude",
+   "favorito": null,
+   "notificado": false,
+   "obs": "notícia não é de agora"
+  },
   {
    "id": "15f8add5de9a88ed",
    "titulo": "Concurso CGU aplica provas para Auditor com inicial de R$ 20 mil",
@@ -10128,98 +10230,6 @@
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte",
    "favorito": null
-  },
-  {
-   "id": "89971674c0e74738",
-   "titulo": "Concurso PRF Administrativo: novo edital pode sair em 2027?",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS2JsaUd3ZUxfRGtYcGVXN0FDYlEwb3hBbXp2OEt5VDRWN1VsVnltTDFBV1BYN2lUSzFiUVVIbmh6TF8zNXppSGdXdjJ2a0xyc3BXZm5VdHJFN29udHBsUllwMUt1S0ZnME5qMk8taExaOUwwb2JMYUJOa1FTS3VLT3Q5YmZxQ3E5dmtwSW1iMDZ1RDFxcUZyUQ?oc=5",
-   "data": "2026-11-18T05:00:00-03:00",
-   "encontrado_em": "2026-11-30T12:52:36.956877-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Qconcursos Folha Dirigida",
-   "orgao": "PRF",
-   "orgaos": [
-    "PRF"
-   ],
-   "local": "nacional",
-   "fase": "previsto",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte",
-   "favorito": null
-  },
-  {
-   "id": "c4716a2e1fd84f89",
-   "titulo": "Inscrições para PSS de recenseador do IBGE são prorrogadas até o dia 30 de novembro - Agência de Notícias",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNa3JSQWEwck9pTDFvcElIQ2piWm1STnlkdlFuUEdLak1lanVObk9oUXMzdGlKOXRvdWg1YTBEd2hiOVQwR1k0UlRzS1B2QzRpaEEzbzRPTnQ2eXR3S1dSeDJWbS1KVWN1eUtJREtiWHRRa0FSSWNFbW0zOEE4Z2VCV0xzcHJiNVVYRU5ycmJLV3p2MmhnQzl5TE1LUUw0TUJiYzItUmJ2Q3YwT2xEaDFCOW84dTZ3MFdKdXpVLVFoYjdnT1p0bHJmOUxYSXl3YXZxSGRBNTFpNW9haDU1Q3Zwa0FTRnFlRm43eTZ1aEhBc00ySklSOTB6dW1PWnlGdkFId3FxUlBtX2lqQQ?oc=5",
-   "data": "2026-11-25T17:00:00-03:00",
-   "encontrado_em": "2026-11-30T12:52:36.954953-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "IBGE",
-   "orgao": "IBGE",
-   "orgaos": [
-    "IBGE"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte",
-   "favorito": null
-  },
-  {
-   "id": "151e697fe3eaa407",
-   "titulo": "IBGE lança edital com 27.279 vagas de recenseador para o 12° Censo Agropecuário",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLXhLcGJVQ0FQc2tXS2dESjNYZjJXZnFxZjB1WjVQTDhPcUdsWVVqRC1sUmdXOV9HT2VHd2xWZ1BVaE5wUWxsNWRQQjJnTXhfMWphUG9rM1hQc1c4X0FnU3Rna0dhb3N3YTZHZXZWcFlRbUc4LU9WSWJRdm5aV015NmFXZmdwOWhlQXNWLXhEdmcwSVpiU1JwWXdzX2J2cl8wQ0ZGbGZwV1l3NnNxRzBpNEJnbVVmbnY3SUtnLUpzRS16andWZVJDaDJBMVFuaC15Rnh0S2ZEZUc?oc=5",
-   "data": "2026-11-19T05:00:00-03:00",
-   "encontrado_em": "2026-11-30T12:52:36.953174-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Governo Federal",
-   "orgao": "IBGE",
-   "orgaos": [
-    "IBGE"
-   ],
-   "local": "nacional",
-   "fase": "aberto",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte",
-   "favorito": null
-  },
-  {
-   "id": "723bc1efc052debd",
-   "titulo": "Concurso INSS: órgão solicita novo concurso com 10 mil vagas",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ3djYmhGV192YTNHZUw1SFNyTFk5Y0NiaGdURmtfQVRZTjJFR0xNTlRIZWl0TjZMQnZ2d1RnVWEyajctQUs0cDZqNURsSHB0RXVlVDJBZ1hSOFl4OWhoMk0xeVRCZ3cwRkptNHR5bUlSS3pQRDdyekVtNHVXdnVoUFhUa3dMYVFNVi0tVUs4Qi10OEhL?oc=5",
-   "data": "2026-11-24T10:54:53-03:00",
-   "encontrado_em": "2026-11-30T12:52:36.951226-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Ceisc",
-   "orgao": "INSS",
-   "orgaos": [
-    "INSS"
-   ],
-   "local": "nacional",
-   "fase": "previsto",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte",
-   "favorito": null
   }
  ],
  "avisos_recentes": {
@@ -10247,81 +10257,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-10T02:39:19.468176-03:00",
+   "ultima_tentativa": "2026-12-10T06:25:36.407896-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-10T02:39:19.468198-03:00",
-   "itens": 446,
+   "ultimo_ok": "2026-12-10T06:25:36.407922-03:00",
+   "itens": 440,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-10T02:39:19.948580-03:00",
+   "ultima_tentativa": "2026-12-10T06:25:37.244021-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-10T02:39:19.948598-03:00",
+   "ultimo_ok": "2026-12-10T06:25:37.244041-03:00",
    "itens": 354,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-10T02:39:19.995914-03:00",
+   "ultima_tentativa": "2026-12-10T06:25:37.340331-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-10T02:39:19.995924-03:00",
+   "ultimo_ok": "2026-12-10T06:25:37.340347-03:00",
    "itens": 31,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-10T02:39:20.374879-03:00",
+   "ultima_tentativa": "2026-12-10T06:25:38.019428-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-10T02:39:20.374884-03:00",
+   "ultimo_ok": "2026-12-10T06:25:38.019433-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-10T02:39:23.325494-03:00",
+   "ultima_tentativa": "2026-12-10T06:25:41.253368-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-10T02:39:23.325500-03:00",
+   "ultimo_ok": "2026-12-10T06:25:41.253374-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-10T02:39:24.679662-03:00",
+   "ultima_tentativa": "2026-12-10T06:25:43.274452-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-10T02:39:24.679679-03:00",
+   "ultimo_ok": "2026-12-10T06:25:43.274469-03:00",
    "itens": 85,
    "erro": null
   },
   "CEFET-MG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-10T02:39:25.540016-03:00",
+   "ultima_tentativa": "2026-12-10T06:25:44.320828-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-10T02:39:25.540032-03:00",
+   "ultimo_ok": "2026-12-10T06:25:44.320849-03:00",
    "itens": 5,
    "erro": null
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-10T02:39:26.355060-03:00",
+   "ultima_tentativa": "2026-12-10T06:25:45.523476-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-10T02:39:26.355075-03:00",
+   "ultimo_ok": "2026-12-10T06:25:45.523493-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-10T02:39:30.377689-03:00",
+   "ultima_tentativa": "2026-12-10T06:25:46.652154-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-10T02:39:30.377707-03:00",
+   "ultimo_ok": "2026-12-10T06:25:46.652171-03:00",
    "itens": 15,
    "erro": null
   },
@@ -10331,11 +10341,11 @@
  },
  "ultimo_resumo_semanal": "2026-12-07T20:42:19.068682-03:00",
  "semana": {
-  "verificacoes": 7,
+  "verificacoes": 8,
   "novidades": 2
  },
  "ultima_execucao": {
-  "quando": "2026-12-10T02:39:30.379602-03:00",
+  "quando": "2026-12-10T06:25:46.654551-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
