@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 31,
+ "execucoes": 32,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -1062,7 +1062,9 @@
   "3cc56997acc59e15": "2026-12-11T00:09:44.037817-03:00",
   "c2886031d4e312c2": "2026-12-11T00:09:44.037817-03:00",
   "041802870584cbb8": "2026-12-11T00:09:44.044316-03:00",
-  "5d0ee5b014efac1a": "2026-12-11T00:09:44.044316-03:00"
+  "5d0ee5b014efac1a": "2026-12-11T00:09:44.044316-03:00",
+  "532bb5c44ca22c4f": "2026-12-11T04:34:53.508815-03:00",
+  "7dd81b426ff71d7b": "2026-12-11T04:34:53.508815-03:00"
  },
  "historico": [
   {
@@ -10301,81 +10303,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-11T00:09:38.401228-03:00",
+   "ultima_tentativa": "2026-12-11T04:34:53.485423-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-11T00:09:38.401252-03:00",
-   "itens": 460,
+   "ultimo_ok": "2026-12-11T04:34:53.485449-03:00",
+   "itens": 454,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-11T00:09:39.608068-03:00",
+   "ultima_tentativa": "2026-12-11T04:34:54.199551-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-11T00:09:39.608085-03:00",
+   "ultimo_ok": "2026-12-11T04:34:54.199572-03:00",
    "itens": 361,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-11T00:09:39.722937-03:00",
+   "ultima_tentativa": "2026-12-11T04:34:54.271109-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-11T00:09:39.722948-03:00",
+   "ultimo_ok": "2026-12-11T04:34:54.271127-03:00",
    "itens": 28,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-11T00:09:40.168370-03:00",
+   "ultima_tentativa": "2026-12-11T04:34:54.705278-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-11T00:09:40.168375-03:00",
+   "ultimo_ok": "2026-12-11T04:34:54.705284-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-11T00:09:44.031284-03:00",
+   "ultima_tentativa": "2026-12-11T04:34:58.199027-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-11T00:09:44.031290-03:00",
+   "ultimo_ok": "2026-12-11T04:34:58.199034-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-11T00:09:45.806379-03:00",
+   "ultima_tentativa": "2026-12-11T04:34:59.531844-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-11T00:09:45.806393-03:00",
+   "ultimo_ok": "2026-12-11T04:34:59.531862-03:00",
    "itens": 85,
    "erro": null
   },
   "CEFET-MG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-11T00:09:46.883358-03:00",
+   "ultima_tentativa": "2026-12-11T04:35:00.460276-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-11T00:09:46.883372-03:00",
+   "ultimo_ok": "2026-12-11T04:35:00.460294-03:00",
    "itens": 5,
    "erro": null
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-11T00:09:48.177622-03:00",
+   "ultima_tentativa": "2026-12-11T04:35:01.394179-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-11T00:09:48.177635-03:00",
+   "ultimo_ok": "2026-12-11T04:35:01.394198-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-11T00:09:49.838763-03:00",
+   "ultima_tentativa": "2026-12-11T04:35:02.574926-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-11T00:09:49.838791-03:00",
+   "ultimo_ok": "2026-12-11T04:35:02.574944-03:00",
    "itens": 15,
    "erro": null
   },
@@ -10385,16 +10387,16 @@
  },
  "ultimo_resumo_semanal": "2026-12-07T20:42:19.068682-03:00",
  "semana": {
-  "verificacoes": 9,
+  "verificacoes": 10,
   "novidades": 5
  },
  "ultima_execucao": {
-  "quando": "2026-12-11T00:09:53.554266-03:00",
+  "quando": "2026-12-11T04:35:02.577227-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
-  "notificados": 3,
-  "duracao_s": 28
+  "notificados": 0,
+  "duracao_s": 22
  }
 }
