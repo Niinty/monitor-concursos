@@ -1,15 +1,15 @@
 {
  "versao": "1.0",
- "gerado_em": "2026-12-12T00:07:50.994069-03:00",
- "execucoes": 34,
+ "gerado_em": "2026-12-12T04:38:23.364580-03:00",
+ "execucoes": 35,
  "ultima_execucao": {
-  "quando": "2026-12-12T00:07:50.982840-03:00",
+  "quando": "2026-12-12T04:38:23.344527-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
-  "notificados": 1,
-  "duracao_s": 22
+  "notificados": 0,
+  "duracao_s": 21
  },
  "fontes": [
   {
@@ -25,25 +25,25 @@
    "nome": "Google Notícias",
    "tipo": "google_news",
    "status": "ok",
-   "ultimo_ok": "2026-12-12T00:07:41.274573-03:00",
+   "ultimo_ok": "2026-12-12T04:38:14.784504-03:00",
    "erro": null,
-   "itens": 456,
+   "itens": 454,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Sudeste (MG)",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-12T00:07:41.926893-03:00",
+   "ultimo_ok": "2026-12-12T04:38:15.507258-03:00",
    "erro": null,
-   "itens": 371,
+   "itens": 372,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Nacional",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-12T00:07:41.989903-03:00",
+   "ultimo_ok": "2026-12-12T04:38:15.564601-03:00",
    "erro": null,
    "itens": 29,
    "falhas_seguidas": 0
@@ -52,7 +52,7 @@
    "nome": "Estratégia Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-12T00:07:42.434625-03:00",
+   "ultimo_ok": "2026-12-12T04:38:16.054917-03:00",
    "erro": null,
    "itens": 10,
    "falhas_seguidas": 0
@@ -61,7 +61,7 @@
    "nome": "Gran Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-12T00:07:44.758216-03:00",
+   "ultimo_ok": "2026-12-12T04:38:18.637955-03:00",
    "erro": null,
    "itens": 30,
    "falhas_seguidas": 0
@@ -70,7 +70,7 @@
    "nome": "UFMG — página de concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-12T00:07:46.452649-03:00",
+   "ultimo_ok": "2026-12-12T04:38:20.008101-03:00",
    "erro": null,
    "itens": 85,
    "falhas_seguidas": 0
@@ -79,7 +79,7 @@
    "nome": "CEFET-MG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-12T00:07:47.442645-03:00",
+   "ultimo_ok": "2026-12-12T04:38:20.904608-03:00",
    "erro": null,
    "itens": 5,
    "falhas_seguidas": 0
@@ -88,7 +88,7 @@
    "nome": "IFMG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-12T00:07:48.563813-03:00",
+   "ultimo_ok": "2026-12-12T04:38:22.197130-03:00",
    "erro": null,
    "itens": 6,
    "falhas_seguidas": 0
@@ -97,7 +97,7 @@
    "nome": "TRT-3 — concursos de servidores",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-12T00:07:49.847260-03:00",
+   "ultimo_ok": "2026-12-12T04:38:23.342114-03:00",
    "erro": null,
    "itens": 15,
    "falhas_seguidas": 0
@@ -113,6 +113,23 @@
   }
  ],
  "itens": [
+  {
+   "id": "458680ecc2ea63e3",
+   "titulo": "Concurso INSS: ministra do MGI prevê novo edital em 2027",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VUFI2ZFlKaV9GVXhXLW0zanF1dTdHcC1CM0xHQU14M0FIMGg2V3RGVW4tcENxUU1Yb2t4TnJiXzhsMmxERENwRzdWYUxGek9XbUdhb01JQ1BUYjBHbnRwUWQwZ1BhVEo0ZVJZcm1pSVJ1SFh2WUp6VkRsX19la3PSAYQBQVVfeXFMT09fcE9PRHRmT0M3LS1Hd3dyVFR0dnFaM1pDYjB1TXgtNDBpWGZEWFJ6MHAxMnRabnBNTzJieXB6T3Atb1FCS0lsM2tQMUh4U1EyaUduNVNRalQ4ajVLX3FmazJzcG45Yjd1UVZyTF9fNGI2bUpuSDVuMU1sMDhYOG1pSWhf?oc=5",
+   "data": "2026-12-11T05:21:00-03:00",
+   "encontrado_em": "2026-12-12T04:38:14.801754-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Estratégia Concursos",
+   "orgao": "INSS",
+   "local": "nacional",
+   "fase": "previsto",
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "9bc539c265cd3e60",
    "titulo": "Concurso Hemobrás: novo edital confirmado! Banca em definição",
@@ -5188,23 +5205,6 @@
    "encontrado_em": "2026-11-30T12:53:56.612599-03:00",
    "fonte": "Google Notícias",
    "veiculo": "Nova Concursos",
-   "orgao": "IBGE",
-   "local": "nacional",
-   "fase": "aberto",
-   "minha_area": false,
-   "favorito": null,
-   "notificado": false,
-   "obs": "mesmo órgão já avisado há pouco"
-  },
-  {
-   "id": "d06ee3688cf92e30",
-   "titulo": "IBGE prorroga inscrições para concurso com mais de 27 mil vagas",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUEpnVGJCRkluT3V4WHRwS2VWdDNnSl9Lc1hVTHVvaHJ2VnR1NVVhMjZybG1pU19hTVZVN0MtLUIwUVl1c2RUWTd6VzhoYkUtWE5rd0h6clhUYlNnUTFja1RIeU9zNXRtRTN2QS1XanhuMmhLV0xRUnhTWlFSODloNWQwUmtZeFd1czZOSERGc2w0TXZxcUY5clJwb1h3dw?oc=5",
-   "data": "2026-11-25T18:25:00-03:00",
-   "encontrado_em": "2026-11-30T12:53:56.608424-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "Metrópoles",
    "orgao": "IBGE",
    "local": "nacional",
    "fase": "aberto",

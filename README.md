@@ -14,7 +14,7 @@ mesmo sem créditos.
 ## Últimos concursos encontrados
 
 <!-- LISTA:INICIO -->
-**Última verificação:** 12/12/2026 às 00:07 · fontes OK: 9/9
+**Última verificação:** 12/12/2026 às 04:38 · fontes OK: 9/9
 
 _Favoritos primeiro, depois abertos e previstos; BH antes do resto; até 2 notícias por órgão. Lista completa no painel._
 
@@ -44,12 +44,12 @@ _Favoritos primeiro, depois abertos e previstos; BH antes do resto; até 2 notí
 | 🟢 | IBGE | [Concurso IBGE 2026 inscrições abertas, veja o passo a passo](https://news.google.com/rss/articles/CBMijwFBVV95cUxNTExUQVRIU0x3dWJ1TkNjVkNwSnFSMXdWbkV1dzhQc3YySXI5QlVQd2N2X29aSmd3UFVnNmhrcVVuVXRBRE53N3hVWjBDeWpuWnl3MUNweGZvQ1FkUng2WGRuQm5zdUtQVnVxWFZCV3ZueTZQMnlfM3NZTER6TWR0VFJlYlJxYlRvWjUzdDJkMA?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 04/12 |
 | 🟢 | IBGE | [Concurso IBGE 2026: inscrições prorrogadas para 27 mil vagas; 67 localidades não tinham inscritos](https://news.google.com/rss/articles/CBMiygFBVV95cUxQckpFcm5yMU1YQVduTlJCeENRUmh1Yk1uYlY0OFo0N0lRaVJDZGJZME1OYS00UVdNUWlGQk5kbVFuaXE5N0lHQmNwLUs3OFJLS1Vta1huZXRIV2FlUEREeG9wS3ZCREpxSGwzWUE5N3VDTmtyWF93RERVLVNCSlFCQ2RVbVhvaUVUU2NtN0VPNmszNko0bTdGVWE3dV9WSHlvR1psc0RXSFNvYnIybjMwUWNtQm96ZEdYbF9FbE1DRm5sVTFhRVFxc29n?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 30/11 |
 | 🟢 | Banco Central | [Concurso do Banco Central abre 150 vagas de Auditor e Técnico](https://news.google.com/rss/articles/CBMisAFBVV95cUxPMEdfeHdleGZ2WW14RGlta1BmMTMxUk5DUVBXUFhwOWlRcXVRdUJUeWZLd180Wl80OFZObzBrQkxaYUxVenhIYU81bW5qZlBTZFFjNFd0LTJxX0FvVzJSeXVPZWlJazFuS1F3TU9NNndfQTdQY0c5UUMyVzdsbDQ1bUxTSHNHNGhPLTNQOUlYMzJ4dVlUY0dOZVVwYVFUdUhmbm1XaHRxcGVMWXJIa3RxYw?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 30/11 |
+| 🟡 | INSS | [Concurso INSS: ministra do MGI prevê novo edital em 2027](https://news.google.com/rss/articles/CBMif0FVX3lxTE9VUFI2ZFlKaV9GVXhXLW0zanF1dTdHcC1CM0xHQU14M0FIMGg2V3RGVW4tcENxUU1Yb2t4TnJiXzhsMmxERENwRzdWYUxGek9XbUdhb01JQ1BUYjBHbnRwUWQwZ1BhVEo0ZVJZcm1pSVJ1SFh2WUp6VkRsX19la3PSAYQBQVVfeXFMT09fcE9PRHRmT0M3LS1Hd3dyVFR0dnFaM1pDYjB1TXgtNDBpWGZEWFJ6MHAxMnRabnBNTzJieXB6T3Atb1FCS0lsM2tQMUh4U1EyaUduNVNRalQ4ajVLX3FmazJzcG45Yjd1UVZyTF9fNGI2bUpuSDVuMU1sMDhYOG1pSWhf?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 12/12 |
 | 🟡 | Pesquisa federal (Embrapa, Fiocruz, CDTN...) | [Concurso Fundacentro: órgão define prazo para novo pedido em 2027](https://blog.grancursosonline.com.br/concurso-fundacentro/) | 🇧🇷 Nacional (pode ter vaga em BH) | 12/12 |
 | 🟡 | MPU / MPF / MPT | [Concursos Tribunais: mais de 5 mil vagas previstas para 2027](https://concursos.estrategia.com/portal/concursos-tribunais/) | 🇧🇷 Nacional (pode ter vaga em BH) | 12/12 |
 | 🟡 | Petrobras (REGAP Betim) | [Petrobras ainda não confirma edital, mas expectativa é de até 1.400 vagas em novo concurso](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNYW9BOEZjd1ViWjI5d083am51NDh0X28tMU5mOFNwSlFaS2FlSXVJdUVkLUxjRk5iaEptZ2NWamlnMHgzVV9iQ3hkNEkxcEZONXNYSElzV0xxcUtRcjg3NlJ0OThXVkRQbE03czY3REVlZ0ZXck9vYV9NOGxaOVNRNS1xdGY3ZXR0U2xCcmtqRnRDLTEzMmlNZkFsSVE1T0J5TWJKcl9KRWVwZUxGXzd3ZVZwSXdlUzV0ZUR4TE5UYmczRGt5bEZaLWdSeTRjTGU0SUNhY3ZkZlpzeEtHbUF3RkRxYXJlR094?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 12/12 |
 | 🟡 | Meio ambiente e terras | [Concurso IBAMA: novos chamamentos em breve!](https://concursos.estrategia.com/portal/concurso-ibama/) | 🇧🇷 Nacional (pode ter vaga em BH) | 11/12 |
 | 🟡 | AGU / PGFN | [Concurso AGU: 170 vagas, ENAP prévio e banca escolhida!](https://news.google.com/rss/articles/CBMicEFVX3lxTE1ybEdZdURPSDFKTnhfSjlvSTUxNkFFcFlzWElpX2RadGlvV3NQc0dMb0VjVWpPZnkzc2VqZ2NuWVVWVUhWNEl3bU1QMEpTS1Q2cFRmQWwtQUctT2NTYmNxTmE4XzBuS0VVV2t6YmRjdHQ?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 11/12 |
-| 🟡 | Receita Federal | [Receita Federal terá novo concurso para auditor-fiscal e analista-tributário](https://news.google.com/rss/articles/CBMivgFBVV95cUxQSkpoTjBOeUZ4SW01YVpEcGJaVi0yWTc5Z1NvdXFseGtSc0I5RDhIR2FaNGMzSGRKYnJPRmVBbGt5WGdIYzQtN1pLdWUyN3pSWkcybXl5OVdSbDdCMFJsdUlrSVhpZVlYMTU3MldzZDFsVDZTVkVUZjZpN1JtRzBzMGlqN2J4VlRfVXRWN01ON0xUalBfSlpCYlVycWloWkJQS3NVV1R1QTNvMHBrYWNRWmdpV2wzZ2xsNmVRc0pB?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 11/12 |
 
 🟢 edital/inscrições · 🟡 previsto/autorizado · ⭐ favorito · 🎯 sua área
 <!-- LISTA:FIM -->
