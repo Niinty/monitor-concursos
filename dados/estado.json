@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 35,
+ "execucoes": 36,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -1130,9 +1130,34 @@
   "b90fed2326e3ed83": "2026-12-12T04:38:14.811725-03:00",
   "9eed2ca873cca0ca": "2026-12-12T04:38:14.811725-03:00",
   "15c99948b8610a6f": "2026-12-12T04:38:14.815000-03:00",
-  "03251c1aaddba9bc": "2026-12-12T04:38:14.815000-03:00"
+  "03251c1aaddba9bc": "2026-12-12T04:38:14.815000-03:00",
+  "a78d73036a7aec36": "2026-12-12T07:58:54.306079-03:00",
+  "8e6008fbae4d75a9": "2026-12-12T07:58:54.306079-03:00"
  },
  "historico": [
+  {
+   "id": "a78d73036a7aec36",
+   "titulo": "Concurso PF: MP cria 600 novos cargos policiais; entenda",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iM19JVndaUGNxNk5YLURBQkw0dTRPQUIwUDRxWUFQMHFUWElGc2tLTkZaMjBRUGR6Um5IaWdoVnRRaUd2UzYwbE5jQXRhOENaN3BQVU4yZWtucW5KNEV5MFdjRkIyaUExZVF2dnVn?oc=5",
+   "data": "2026-12-04T05:00:00-03:00",
+   "encontrado_em": "2026-12-12T07:58:54.303038-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Magistrar",
+   "orgao": "Polícia Federal",
+   "orgaos": [
+    "Polícia Federal"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "458680ecc2ea63e3",
    "titulo": "Concurso INSS: ministra do MGI prevê novo edital em 2027",
@@ -10325,29 +10350,6 @@
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte",
    "favorito": null
-  },
-  {
-   "id": "ec79ffd63f128cad",
-   "titulo": "Concurso Bacen: FGV é banca; edital até 30 de dezembro!",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JWE1ObVdNMnRFVExZY1NMWXZWczlpdU0xWXk4LTU2VndkSW5kUVRSMkctR0J5MmhSTktPbFVxYi1peVVXTm91SklVbkh4YzNEWWdwRGpJbUprN0xyaFhwMnZn?oc=5",
-   "data": "2026-11-19T05:00:00-03:00",
-   "encontrado_em": "2026-11-30T12:52:37.095592-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Blog Gran Cursos Online",
-   "orgao": "Banco Central",
-   "orgaos": [
-    "Banco Central"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte",
-   "favorito": null
   }
  ],
  "avisos_recentes": {
@@ -10376,81 +10378,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-12T04:38:14.784480-03:00",
+   "ultima_tentativa": "2026-12-12T07:58:54.279030-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-12T04:38:14.784504-03:00",
-   "itens": 454,
+   "ultimo_ok": "2026-12-12T07:58:54.279056-03:00",
+   "itens": 449,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-12T04:38:15.507243-03:00",
+   "ultima_tentativa": "2026-12-12T07:58:55.296584-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-12T04:38:15.507258-03:00",
+   "ultimo_ok": "2026-12-12T07:58:55.296607-03:00",
    "itens": 372,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-12T04:38:15.564593-03:00",
+   "ultima_tentativa": "2026-12-12T07:58:55.398642-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-12T04:38:15.564601-03:00",
+   "ultimo_ok": "2026-12-12T07:58:55.398659-03:00",
    "itens": 29,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-12T04:38:16.054911-03:00",
+   "ultima_tentativa": "2026-12-12T07:58:56.165554-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-12T04:38:16.054917-03:00",
+   "ultimo_ok": "2026-12-12T07:58:56.165562-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-12T04:38:18.637950-03:00",
+   "ultima_tentativa": "2026-12-12T07:58:58.677467-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-12T04:38:18.637955-03:00",
+   "ultimo_ok": "2026-12-12T07:58:58.677473-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-12T04:38:20.008087-03:00",
+   "ultima_tentativa": "2026-12-12T07:59:00.471899-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-12T04:38:20.008101-03:00",
+   "ultimo_ok": "2026-12-12T07:59:00.471918-03:00",
    "itens": 85,
    "erro": null
   },
   "CEFET-MG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-12T04:38:20.904595-03:00",
+   "ultima_tentativa": "2026-12-12T07:59:01.447292-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-12T04:38:20.904608-03:00",
+   "ultimo_ok": "2026-12-12T07:59:01.447308-03:00",
    "itens": 5,
    "erro": null
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-12T04:38:22.197116-03:00",
+   "ultima_tentativa": "2026-12-12T07:59:02.738325-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-12T04:38:22.197130-03:00",
+   "ultimo_ok": "2026-12-12T07:59:02.738341-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-12T04:38:23.342099-03:00",
+   "ultima_tentativa": "2026-12-12T07:59:04.227477-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-12T04:38:23.342114-03:00",
+   "ultimo_ok": "2026-12-12T07:59:04.227494-03:00",
    "itens": 15,
    "erro": null
   },
@@ -10460,16 +10462,16 @@
  },
  "ultimo_resumo_semanal": "2026-12-07T20:42:19.068682-03:00",
  "semana": {
-  "verificacoes": 13,
+  "verificacoes": 14,
   "novidades": 6
  },
  "ultima_execucao": {
-  "quando": "2026-12-12T04:38:23.344527-03:00",
+  "quando": "2026-12-12T07:59:04.230094-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
   "notificados": 0,
-  "duracao_s": 21
+  "duracao_s": 22
  }
 }

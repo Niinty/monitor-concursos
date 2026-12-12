@@ -1,15 +1,15 @@
 {
  "versao": "1.0",
- "gerado_em": "2026-12-12T04:38:23.364580-03:00",
- "execucoes": 35,
+ "gerado_em": "2026-12-12T07:59:04.247725-03:00",
+ "execucoes": 36,
  "ultima_execucao": {
-  "quando": "2026-12-12T04:38:23.344527-03:00",
+  "quando": "2026-12-12T07:59:04.230094-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
   "notificados": 0,
-  "duracao_s": 21
+  "duracao_s": 22
  },
  "fontes": [
   {
@@ -25,16 +25,16 @@
    "nome": "Google Notícias",
    "tipo": "google_news",
    "status": "ok",
-   "ultimo_ok": "2026-12-12T04:38:14.784504-03:00",
+   "ultimo_ok": "2026-12-12T07:58:54.279056-03:00",
    "erro": null,
-   "itens": 454,
+   "itens": 449,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Sudeste (MG)",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-12T04:38:15.507258-03:00",
+   "ultimo_ok": "2026-12-12T07:58:55.296607-03:00",
    "erro": null,
    "itens": 372,
    "falhas_seguidas": 0
@@ -43,7 +43,7 @@
    "nome": "PCI Concursos — Nacional",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-12T04:38:15.564601-03:00",
+   "ultimo_ok": "2026-12-12T07:58:55.398659-03:00",
    "erro": null,
    "itens": 29,
    "falhas_seguidas": 0
@@ -52,7 +52,7 @@
    "nome": "Estratégia Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-12T04:38:16.054917-03:00",
+   "ultimo_ok": "2026-12-12T07:58:56.165562-03:00",
    "erro": null,
    "itens": 10,
    "falhas_seguidas": 0
@@ -61,7 +61,7 @@
    "nome": "Gran Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-12T04:38:18.637955-03:00",
+   "ultimo_ok": "2026-12-12T07:58:58.677473-03:00",
    "erro": null,
    "itens": 30,
    "falhas_seguidas": 0
@@ -70,7 +70,7 @@
    "nome": "UFMG — página de concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-12T04:38:20.008101-03:00",
+   "ultimo_ok": "2026-12-12T07:59:00.471918-03:00",
    "erro": null,
    "itens": 85,
    "falhas_seguidas": 0
@@ -79,7 +79,7 @@
    "nome": "CEFET-MG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-12T04:38:20.904608-03:00",
+   "ultimo_ok": "2026-12-12T07:59:01.447308-03:00",
    "erro": null,
    "itens": 5,
    "falhas_seguidas": 0
@@ -88,7 +88,7 @@
    "nome": "IFMG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-12T04:38:22.197130-03:00",
+   "ultimo_ok": "2026-12-12T07:59:02.738341-03:00",
    "erro": null,
    "itens": 6,
    "falhas_seguidas": 0
@@ -97,7 +97,7 @@
    "nome": "TRT-3 — concursos de servidores",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-12T04:38:23.342114-03:00",
+   "ultimo_ok": "2026-12-12T07:59:04.227494-03:00",
    "erro": null,
    "itens": 15,
    "falhas_seguidas": 0
@@ -113,6 +113,23 @@
   }
  ],
  "itens": [
+  {
+   "id": "a78d73036a7aec36",
+   "titulo": "Concurso PF: MP cria 600 novos cargos policiais; entenda",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iM19JVndaUGNxNk5YLURBQkw0dTRPQUIwUDRxWUFQMHFUWElGc2tLTkZaMjBRUGR6Um5IaWdoVnRRaUd2UzYwbE5jQXRhOENaN3BQVU4yZWtucW5KNEV5MFdjRkIyaUExZVF2dnVn?oc=5",
+   "data": "2026-12-04T05:00:00-03:00",
+   "encontrado_em": "2026-12-12T07:58:54.303038-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Magistrar",
+   "orgao": "Polícia Federal",
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "458680ecc2ea63e3",
    "titulo": "Concurso INSS: ministra do MGI prevê novo edital em 2027",
@@ -5195,23 +5212,6 @@
    "favorito": null,
    "notificado": false,
    "obs": "fase não avisada"
-  },
-  {
-   "id": "f62852aed3d2ccea",
-   "titulo": "Concurso IBGE inscrições prorrogadas: novo prazo é 30/11",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTFlUeUM0R2R2MU4wdHF6eHNVdmVkeFBwd1RSNWlWbmFGdXJnamZqSnd3eUxJMnNrWS02NUdoVTh2UnJWU1pZUjBfeURCcXdFS2RJYXloYy1ILXNuX1BxQ2lkVTNkMG1BVEU5YUFTSURwdHFjRDVGWXI1X3dOVWVNZlI4UHhkdXJ0XzNhbHliUDllSXZfdDd0VmhUU2k1cDQ?oc=5",
-   "data": "2026-11-24T15:24:11-03:00",
-   "encontrado_em": "2026-11-30T12:53:56.612599-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "Nova Concursos",
-   "orgao": "IBGE",
-   "local": "nacional",
-   "fase": "aberto",
-   "minha_area": false,
-   "favorito": null,
-   "notificado": false,
-   "obs": "mesmo órgão já avisado há pouco"
   }
  ]
 }
