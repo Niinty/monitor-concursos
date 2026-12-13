@@ -1,15 +1,15 @@
 {
  "versao": "1.0",
- "gerado_em": "2026-12-12T22:55:52.609483-03:00",
- "execucoes": 37,
+ "gerado_em": "2026-12-13T02:55:07.744959-03:00",
+ "execucoes": 38,
  "ultima_execucao": {
-  "quando": "2026-12-12T22:55:52.592785-03:00",
+  "quando": "2026-12-13T02:55:07.732446-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
-  "notificados": 1,
-  "duracao_s": 23
+  "notificados": 0,
+  "duracao_s": 21
  },
  "fontes": [
   {
@@ -25,25 +25,25 @@
    "nome": "Google Notícias",
    "tipo": "google_news",
    "status": "ok",
-   "ultimo_ok": "2026-12-12T22:55:42.183881-03:00",
+   "ultimo_ok": "2026-12-13T02:54:59.794306-03:00",
    "erro": null,
-   "itens": 444,
+   "itens": 441,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Sudeste (MG)",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-12T22:55:43.152091-03:00",
+   "ultimo_ok": "2026-12-13T02:55:00.457841-03:00",
    "erro": null,
-   "itens": 387,
+   "itens": 386,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Nacional",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-12T22:55:43.247143-03:00",
+   "ultimo_ok": "2026-12-13T02:55:00.526604-03:00",
    "erro": null,
    "itens": 29,
    "falhas_seguidas": 0
@@ -52,7 +52,7 @@
    "nome": "Estratégia Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-12T22:55:43.644812-03:00",
+   "ultimo_ok": "2026-12-13T02:55:00.885905-03:00",
    "erro": null,
    "itens": 10,
    "falhas_seguidas": 0
@@ -61,7 +61,7 @@
    "nome": "Gran Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-12T22:55:45.939567-03:00",
+   "ultimo_ok": "2026-12-13T02:55:03.164016-03:00",
    "erro": null,
    "itens": 30,
    "falhas_seguidas": 0
@@ -70,7 +70,7 @@
    "nome": "UFMG — página de concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-12T22:55:47.758675-03:00",
+   "ultimo_ok": "2026-12-13T02:55:04.735124-03:00",
    "erro": null,
    "itens": 85,
    "falhas_seguidas": 0
@@ -79,7 +79,7 @@
    "nome": "CEFET-MG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-12T22:55:48.753594-03:00",
+   "ultimo_ok": "2026-12-13T02:55:05.573983-03:00",
    "erro": null,
    "itens": 5,
    "falhas_seguidas": 0
@@ -88,7 +88,7 @@
    "nome": "IFMG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-12T22:55:49.986683-03:00",
+   "ultimo_ok": "2026-12-13T02:55:06.695897-03:00",
    "erro": null,
    "itens": 6,
    "falhas_seguidas": 0
@@ -97,7 +97,7 @@
    "nome": "TRT-3 — concursos de servidores",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-12T22:55:51.405223-03:00",
+   "ultimo_ok": "2026-12-13T02:55:07.730773-03:00",
    "erro": null,
    "itens": 15,
    "falhas_seguidas": 0
@@ -113,6 +113,23 @@
   }
  ],
  "itens": [
+  {
+   "id": "0c2ead6f5a9bde84",
+   "titulo": "Concurso Receita Federal: FGV contratada para 146 vagas",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DVUx1OTlIVHktWEdGVENrcU16a3JNclRjc05wSmkwMXhrSGYyZ1o5RnlrV2JmR1VyR0gwdGt0dUsyUDB0YUlibkR2M1V4LVkybE1yZW1mMzgtdnpKcE5IcHpHRkJub2owYjVfblBINGV3TjQ?oc=5",
+   "data": "2026-12-11T14:17:02-03:00",
+   "encontrado_em": "2026-12-13T02:54:59.810646-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Monster Concursos",
+   "orgao": "Receita Federal",
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "6e91563ee7aaf03a",
    "titulo": "Auditor ou Analista: qual o melhor cargo da Receita Federal para você?",
@@ -5195,23 +5212,6 @@
    "favorito": null,
    "notificado": false,
    "obs": "notícia não é de agora"
-  },
-  {
-   "id": "c24bcf9487be7541",
-   "titulo": "Edital CRF MG publicado: 6 vagas e 204 de reserva",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaWYwM080d0dFd3pWMWpoejFXMERIMTJBdU5OVDdXWmNncTlwZ1ZPTm1ncE9Ycjk2aEd5TDJHenZDUHA3ODd1d3lNSURTeWl0V25ZQThVX1I0UFB0UGtJYk1BVWljTEhpbFM5M18wRzJsZmFmdlVlU3FJUHotN2NscWR0Y3MwOUw1RWYzTTc1TFIxRjRDUE01ejVDeHdSRktsenVpUw?oc=5",
-   "data": "2026-11-27T08:23:06-03:00",
-   "encontrado_em": "2026-11-30T13:02:47.464621-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "Nova Concursos",
-   "orgao": "Conselho profissional (autarquia federal)",
-   "local": "mg",
-   "fase": null,
-   "minha_area": false,
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
   }
  ]
 }

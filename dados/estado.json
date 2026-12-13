@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 37,
+ "execucoes": 38,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -1142,9 +1142,34 @@
   "009a98181c42badc": "2026-12-12T22:55:42.224419-03:00",
   "907aaa70479758ad": "2026-12-12T22:55:42.224419-03:00",
   "6e91563ee7aaf03a": "2026-12-12T22:55:43.648765-03:00",
-  "794f08a0505f95c2": "2026-12-12T22:55:43.648765-03:00"
+  "794f08a0505f95c2": "2026-12-12T22:55:43.648765-03:00",
+  "0c2ead6f5a9bde84": "2026-12-13T02:54:59.812665-03:00",
+  "7f20a3af7ad98966": "2026-12-13T02:54:59.812665-03:00"
  },
  "historico": [
+  {
+   "id": "0c2ead6f5a9bde84",
+   "titulo": "Concurso Receita Federal: FGV contratada para 146 vagas",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DVUx1OTlIVHktWEdGVENrcU16a3JNclRjc05wSmkwMXhrSGYyZ1o5RnlrV2JmR1VyR0gwdGt0dUsyUDB0YUlibkR2M1V4LVkybE1yZW1mMzgtdnpKcE5IcHpHRkJub2owYjVfblBINGV3TjQ?oc=5",
+   "data": "2026-12-11T14:17:02-03:00",
+   "encontrado_em": "2026-12-13T02:54:59.810646-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Monster Concursos",
+   "orgao": "Receita Federal",
+   "orgaos": [
+    "Receita Federal"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "6e91563ee7aaf03a",
    "titulo": "Auditor ou Analista: qual o melhor cargo da Receita Federal para você?",
@@ -10337,29 +10362,6 @@
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte",
    "favorito": null
-  },
-  {
-   "id": "b1d6b233590bf860",
-   "titulo": "Concurso Caixa: salário até R$ 16,4 mil; homologado!",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5LMy1PeXpQclF4cGdCeGZCbUE4NWgwSzB6RmlsbzZWVFFKR2lkY2xxd0R1NkRUNmM2R0tMUTBYdmRUbERHWXpwWnduWnk1eDhVQ2ZPN3lGdUJxWlRnTXFsWVNB?oc=5",
-   "data": "2026-11-27T14:52:28-03:00",
-   "encontrado_em": "2026-11-30T12:52:37.120593-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Blog Gran Cursos Online",
-   "orgao": "Caixa Econômica Federal",
-   "orgaos": [
-    "Caixa Econômica Federal"
-   ],
-   "local": "nacional",
-   "fase": "andamento",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte",
-   "favorito": null
   }
  ],
  "avisos_recentes": {
@@ -10389,81 +10391,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-12T22:55:42.183858-03:00",
+   "ultima_tentativa": "2026-12-13T02:54:59.794284-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-12T22:55:42.183881-03:00",
-   "itens": 444,
+   "ultimo_ok": "2026-12-13T02:54:59.794306-03:00",
+   "itens": 441,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-12T22:55:43.152073-03:00",
+   "ultima_tentativa": "2026-12-13T02:55:00.457828-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-12T22:55:43.152091-03:00",
-   "itens": 387,
+   "ultimo_ok": "2026-12-13T02:55:00.457841-03:00",
+   "itens": 386,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-12T22:55:43.247127-03:00",
+   "ultima_tentativa": "2026-12-13T02:55:00.526596-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-12T22:55:43.247143-03:00",
+   "ultimo_ok": "2026-12-13T02:55:00.526604-03:00",
    "itens": 29,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-12T22:55:43.644807-03:00",
+   "ultima_tentativa": "2026-12-13T02:55:00.885901-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-12T22:55:43.644812-03:00",
+   "ultimo_ok": "2026-12-13T02:55:00.885905-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-12T22:55:45.939562-03:00",
+   "ultima_tentativa": "2026-12-13T02:55:03.164011-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-12T22:55:45.939567-03:00",
+   "ultimo_ok": "2026-12-13T02:55:03.164016-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-12T22:55:47.758657-03:00",
+   "ultima_tentativa": "2026-12-13T02:55:04.735106-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-12T22:55:47.758675-03:00",
+   "ultimo_ok": "2026-12-13T02:55:04.735124-03:00",
    "itens": 85,
    "erro": null
   },
   "CEFET-MG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-12T22:55:48.753580-03:00",
+   "ultima_tentativa": "2026-12-13T02:55:05.573965-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-12T22:55:48.753594-03:00",
+   "ultimo_ok": "2026-12-13T02:55:05.573983-03:00",
    "itens": 5,
    "erro": null
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-12T22:55:49.986668-03:00",
+   "ultima_tentativa": "2026-12-13T02:55:06.695884-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-12T22:55:49.986683-03:00",
+   "ultimo_ok": "2026-12-13T02:55:06.695897-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-12T22:55:51.405206-03:00",
+   "ultima_tentativa": "2026-12-13T02:55:07.730761-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-12T22:55:51.405223-03:00",
+   "ultimo_ok": "2026-12-13T02:55:07.730773-03:00",
    "itens": 15,
    "erro": null
   },
@@ -10473,16 +10475,16 @@
  },
  "ultimo_resumo_semanal": "2026-12-07T20:42:19.068682-03:00",
  "semana": {
-  "verificacoes": 15,
+  "verificacoes": 16,
   "novidades": 7
  },
  "ultima_execucao": {
-  "quando": "2026-12-12T22:55:52.592785-03:00",
+  "quando": "2026-12-13T02:55:07.732446-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
-  "notificados": 1,
-  "duracao_s": 23
+  "notificados": 0,
+  "duracao_s": 21
  }
 }
