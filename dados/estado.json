@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 36,
+ "execucoes": 37,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -1132,9 +1132,134 @@
   "15c99948b8610a6f": "2026-12-12T04:38:14.815000-03:00",
   "03251c1aaddba9bc": "2026-12-12T04:38:14.815000-03:00",
   "a78d73036a7aec36": "2026-12-12T07:58:54.306079-03:00",
-  "8e6008fbae4d75a9": "2026-12-12T07:58:54.306079-03:00"
+  "8e6008fbae4d75a9": "2026-12-12T07:58:54.306079-03:00",
+  "0543075e9c99f202": "2026-12-12T22:55:42.194085-03:00",
+  "838bce4f26dd866f": "2026-12-12T22:55:42.194085-03:00",
+  "e4e2a5dcabc12f7e": "2026-12-12T22:55:42.201664-03:00",
+  "e2ff0fb8c6775fb0": "2026-12-12T22:55:42.201664-03:00",
+  "ad1ed4f6a32c4708": "2026-12-12T22:55:42.211626-03:00",
+  "7c422af44199347a": "2026-12-12T22:55:42.211626-03:00",
+  "009a98181c42badc": "2026-12-12T22:55:42.224419-03:00",
+  "907aaa70479758ad": "2026-12-12T22:55:42.224419-03:00",
+  "6e91563ee7aaf03a": "2026-12-12T22:55:43.648765-03:00",
+  "794f08a0505f95c2": "2026-12-12T22:55:43.648765-03:00"
  },
  "historico": [
+  {
+   "id": "6e91563ee7aaf03a",
+   "titulo": "Auditor ou Analista: qual o melhor cargo da Receita Federal para você?",
+   "resumo": "Auditor ou Analista: qual o melhor cargo da Receita Federal para você? O post Auditor ou Analista: qual o melhor cargo da Receita Federal para você? apareceu primeiro em Estratégia Concursos .",
+   "url": "https://concursos.estrategia.com/portal/auditor-analista-receita-federal/",
+   "data": "2026-12-12T11:24:00-03:00",
+   "encontrado_em": "2026-12-12T22:55:43.645704-03:00",
+   "fonte": "Estratégia Concursos (blog)",
+   "tipo_fonte": "rss",
+   "veiculo": "",
+   "orgao": "Receita Federal",
+   "orgaos": [
+    "Receita Federal"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "009a98181c42badc",
+   "titulo": "Concurso CGU: provas neste domingo (13); veja horários, o que levar e orientações",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSGtJb2xveVhacTJRc0pKcXk5M3Q1MXQzd1BHQlh2S3BWU3FyTDFSRVhNbS1CVVdDMldTV0tGY3JxUEh1dy1kajJDWV9GYVhDTjhjX1hOLVFxWHZfV0xRN1VJNmoxLVliRzY3YWFOZDc2RkIwLTVUUFU2N3kxY2hvS21hUzBpVmJDalVsMmtsM2RxOFQ4aEhhT2pSZXZ0cTd1VkVRcUNEZ3J5S2JmRldkTmFhYw?oc=5",
+   "data": "2026-12-12T08:11:00-03:00",
+   "encontrado_em": "2026-12-12T22:55:42.221368-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Magistrar",
+   "orgao": "CGU / TCU",
+   "orgaos": [
+    "CGU / TCU"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "cgu",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "ad1ed4f6a32c4708",
+   "titulo": "Concurso Bacen: veto mantém nível médio para carreira de Técnico",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaFJZcDZucEdEalJ5VXJZYjJfc052aWl1MGREc0xlXzc4aEd4T0JyRkNGVEo4NDNUZ2VnbzhnX1FEekZLdXVvVmpzdFZpVnN1TkhfRE1OZ0YwMzF3X2RJbUtzZGh1T0stQ2todTExWTdjNWhTSUZBVmVHU2dtUXpVeXlIdkc3d1NkUVpjczVCSUlrTzVUaW00VVN3?oc=5",
+   "data": "2026-12-08T12:15:42-03:00",
+   "encontrado_em": "2026-12-12T22:55:42.208835-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Ceisc",
+   "orgao": "Banco Central",
+   "orgaos": [
+    "Banco Central"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "e4e2a5dcabc12f7e",
+   "titulo": "Concurso PRF: Esther Dweck prevê novo edital para 2027",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdWJtbkpHTkVEV0EzcjNIbk5EcEd6eVZtLWlkVDB5c2NLY3hFd2FPd0M3X1JBWUlNaHFyYTYtREN5amJueGZua1NmbUplcFlMWXgwSEFkNkJTdEU5NVBmSHc4eUU5cEZoeGF6cXY1aU83RWhvUFB4TW1obmJ3OFVHQtIBhgFBVV95cUxNZms0WndfclIwX1Z4U0xHeW43d1F0M29nLWZYRUVzNzUzZFFkb1BST3Y4R1JsbkFDdkplSFZSaEczZWZxMzdmc3FYemhET3lubWRQSGxPVmZrc2VsWElTeGVSN2ozb3hwbV9wR3FibExHUk9uVGx1eXM4MUtkd1lYQ1BNaEZCZw?oc=5",
+   "data": "2026-12-11T04:57:00-03:00",
+   "encontrado_em": "2026-12-12T22:55:42.199054-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Estratégia Concursos",
+   "orgao": "PRF",
+   "orgaos": [
+    "PRF"
+   ],
+   "local": "nacional",
+   "fase": "previsto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "0543075e9c99f202",
+   "titulo": "UFMG publica Gabarito preliminar da nova etapa do processo seletivo seriado",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPblpiOVJxRzJuWFY5Y1NqenVRcmJIdVRvdGZvYnhBNVE1eXY4UkNOZmdCSHNmYUJOU2wwMkhxenhEMzA0WmhOaENUMGx1OGtlRmY1bW83NzhMRGlSMWJnMTBFYzFQanJTV0MwcmlXUS16UUFoNFBDVkRlekpGSVJZa0Zoc1g4czBCa3dSQQ?oc=5",
+   "data": "2026-12-12T17:33:19-03:00",
+   "encontrado_em": "2026-12-12T22:55:42.191241-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "FiiBrasil",
+   "orgao": "UFMG",
+   "orgaos": [
+    "UFMG"
+   ],
+   "local": "bh",
+   "fase": "andamento",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": "UFMG",
+   "notificado": true,
+   "obs": ""
+  },
   {
    "id": "a78d73036a7aec36",
    "titulo": "Concurso PF: MP cria 600 novos cargos policiais; entenda",
@@ -10235,121 +10360,6 @@
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte",
    "favorito": null
-  },
-  {
-   "id": "6d9c7e5d3f0af58b",
-   "titulo": "Concurso Bacen: Fundação Getúlio Vargas será banca de novo edital com 170 vagas",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaEhxZ0ZMLTZfUkxtNVYtbUZfaTlHdGhfN3hsc21ia2ZoeE0xeUpicVRGdTcyNzBMYkZVUkpITVI4QzB6YmlFUzRzQjZiRmlzTGVMWmZpS2RnN2pPM25ELUIxMEt6QW8wV3BJYzRLTlA1YzZ1ZVhiQVNBTkNIbmtBT0tCVmJWcS14SzJ1ZzJ0VlY4RVByNmVLN0tSaWxNMkhoclN5emxwYVNvVGJzc0E?oc=5",
-   "data": "2026-11-19T10:42:06-03:00",
-   "encontrado_em": "2026-11-30T12:52:37.116239-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Ceisc",
-   "orgao": "Banco Central",
-   "orgaos": [
-    "Banco Central"
-   ],
-   "local": "nacional",
-   "fase": "previsto",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte",
-   "favorito": null
-  },
-  {
-   "id": "f74afb06b2da4563",
-   "titulo": "FGV fará concurso do BACEN e edital sai em dezembro",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN3BaYUZwelotQVVBUE1XN0lqenVNZC1Qa2k4amc2YzZ5UFdsS0lmYUxGbmlMbXV4eW5qY1dSZ3Zkb3VRNkRHWTJmbHNvdjNHS3llVHdKcE9KUDFGN01sWGFOM0ZGb2VXR3VTSS1jaWlXLUFMTHBPa3dqSXVDanFDWXhjbDY4TDFMcHJuYS1CbmxjclljSVpuVmpvUHhYMk5z?oc=5",
-   "data": "2026-11-19T05:00:00-03:00",
-   "encontrado_em": "2026-11-30T12:52:37.112429-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Ache Concursos",
-   "orgao": "Banco Central",
-   "orgaos": [
-    "Banco Central"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte",
-   "favorito": null
-  },
-  {
-   "id": "85ab4ef6a3471817",
-   "titulo": "Concurso Caixa Econômica Federal: novo edital para técnico bancário previsto para 2027",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdDd2Q05DVXJNVktCaHBMaDk0VDBIYVVsZVJPS1hYZS0wU0lWbnlNZ1FmM0tGSExEVUJyYURaTnplOHpNbFpOTGxSSWpZLXJPMnRRQ09TODlJNi0wS0c3VnZlcFRKNmtrRnp5NnFqWWZOOERSTUZraXRmNXY1TUlvbVprS1NMa19OVDJfaC0xcGdlQWwyWDdQMHE4aVFFU1Rhcl9McU9Yb2FqR3gxd2ZJa0FKM054R3pXZWNwTTJ5SVdlSG56WXpfdlB4SWt3eWxhQ0xN0gHYAUFVX3lxTE92bS03aFdnSkdNYUdGYlJFLUJNWDlkTThfT2dpYmpjSTQzMTNtVEtRb28tNEhxazUwNmc3Z1RPanBGa0NTNXhMVjdxaTRZdjVoUWN6cVNRMVBHUGNZQWRoOTZILUl4blJwLTU0WnZMZHhTNXo3d0VXTDlvaGc4WDNjcXFQa1d5Mm9LMDNYOFBfb3Z4a1BUYzcxZFpsMDdFMlNXeXlFSUZyQVJnWS1aMlBTbmgxbHNkcVQ1MUNzWkk4VmRFZ3VNVXRMUnc4TUlNcnFpMTE2MHN4aQ?oc=5",
-   "data": "2026-11-25T08:37:50-03:00",
-   "encontrado_em": "2026-11-30T12:52:37.107969-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "JC Concursos",
-   "orgao": "Caixa Econômica Federal",
-   "orgaos": [
-    "Caixa Econômica Federal"
-   ],
-   "local": "nacional",
-   "fase": "previsto",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte",
-   "favorito": null
-  },
-  {
-   "id": "ca4ff1c2dd711ba8",
-   "titulo": "Concurso Banco Central: 170 vagas autorizadas e edital até janeiro de 2027",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQR29zbjRKcDNXMWhLc2F0dmpMRzI3VW12dWVGWkRhQ1BTVkxYcl8xc3RQMTVwdFJic0NMbWdqc1R5ZGNQNTduVDNuNnNkVFJfT0huZmRWTkU1aEFRTzdaWGJmYmlXdU9xbWJFVjRqdFl2VTg0MXliVXJwNlhFWExSV0l2ci1IaGVRWnRvQlNCenNzT0FaUWZHOWUyUW9LTUVlbXMxUTFkY3p3QWVJZTNpamR4NHFGSG9uN2ZlQmZR?oc=5",
-   "data": "2026-11-17T05:00:00-03:00",
-   "encontrado_em": "2026-11-30T12:52:37.103795-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Focus Concursos",
-   "orgao": "Banco Central",
-   "orgaos": [
-    "Banco Central"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte",
-   "favorito": null
-  },
-  {
-   "id": "fdf1d97e1e68f213",
-   "titulo": "Concurso Bacen 2026: veja as últimas atualizações para 170 vagas",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1hZlpnRXYtNXZaajZITTExOXV4NnFzd29wdzQwZnZpVlA2MXFqdlJKSVJVNU94QXloWnJ3ZnRxRjVVVWVWUTgteG1JWjdsRGhYdXk3VUdfXzlteXVfTkUtbk94Z2tTRDUxN0lqT2ZCeGdGYlF5UjdhZQ?oc=5",
-   "data": "2026-11-18T05:00:00-03:00",
-   "encontrado_em": "2026-11-30T12:52:37.099312-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Qconcursos Folha Dirigida",
-   "orgao": "Banco Central",
-   "orgaos": [
-    "Banco Central"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte",
-   "favorito": null
   }
  ],
  "avisos_recentes": {
@@ -10369,7 +10379,8 @@
   "Correios|aberto": "2026-12-04T23:51:54.454097-03:00",
   "Meio ambiente e terras|funai|aberto": "2026-12-08T18:50:47.732916-03:00",
   "a2ad8b14a1adcce8|aberto": "2026-12-09T21:43:32.508426-03:00",
-  "Banco Central|aberto": "2026-12-11T00:09:52.553180-03:00"
+  "Banco Central|aberto": "2026-12-11T00:09:52.553180-03:00",
+  "UFMG|andamento": "2026-12-12T22:55:51.591863-03:00"
  },
  "saude": {
   "Diário Oficial da União": {
@@ -10378,81 +10389,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-12T07:58:54.279030-03:00",
+   "ultima_tentativa": "2026-12-12T22:55:42.183858-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-12T07:58:54.279056-03:00",
-   "itens": 449,
+   "ultimo_ok": "2026-12-12T22:55:42.183881-03:00",
+   "itens": 444,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-12T07:58:55.296584-03:00",
+   "ultima_tentativa": "2026-12-12T22:55:43.152073-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-12T07:58:55.296607-03:00",
-   "itens": 372,
+   "ultimo_ok": "2026-12-12T22:55:43.152091-03:00",
+   "itens": 387,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-12T07:58:55.398642-03:00",
+   "ultima_tentativa": "2026-12-12T22:55:43.247127-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-12T07:58:55.398659-03:00",
+   "ultimo_ok": "2026-12-12T22:55:43.247143-03:00",
    "itens": 29,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-12T07:58:56.165554-03:00",
+   "ultima_tentativa": "2026-12-12T22:55:43.644807-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-12T07:58:56.165562-03:00",
+   "ultimo_ok": "2026-12-12T22:55:43.644812-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-12T07:58:58.677467-03:00",
+   "ultima_tentativa": "2026-12-12T22:55:45.939562-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-12T07:58:58.677473-03:00",
+   "ultimo_ok": "2026-12-12T22:55:45.939567-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-12T07:59:00.471899-03:00",
+   "ultima_tentativa": "2026-12-12T22:55:47.758657-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-12T07:59:00.471918-03:00",
+   "ultimo_ok": "2026-12-12T22:55:47.758675-03:00",
    "itens": 85,
    "erro": null
   },
   "CEFET-MG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-12T07:59:01.447292-03:00",
+   "ultima_tentativa": "2026-12-12T22:55:48.753580-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-12T07:59:01.447308-03:00",
+   "ultimo_ok": "2026-12-12T22:55:48.753594-03:00",
    "itens": 5,
    "erro": null
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-12T07:59:02.738325-03:00",
+   "ultima_tentativa": "2026-12-12T22:55:49.986668-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-12T07:59:02.738341-03:00",
+   "ultimo_ok": "2026-12-12T22:55:49.986683-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-12T07:59:04.227477-03:00",
+   "ultima_tentativa": "2026-12-12T22:55:51.405206-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-12T07:59:04.227494-03:00",
+   "ultimo_ok": "2026-12-12T22:55:51.405223-03:00",
    "itens": 15,
    "erro": null
   },
@@ -10462,16 +10473,16 @@
  },
  "ultimo_resumo_semanal": "2026-12-07T20:42:19.068682-03:00",
  "semana": {
-  "verificacoes": 14,
-  "novidades": 6
+  "verificacoes": 15,
+  "novidades": 7
  },
  "ultima_execucao": {
-  "quando": "2026-12-12T07:59:04.230094-03:00",
+  "quando": "2026-12-12T22:55:52.592785-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
-  "notificados": 0,
-  "duracao_s": 22
+  "notificados": 1,
+  "duracao_s": 23
  }
 }
