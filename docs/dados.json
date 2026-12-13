@@ -1,9 +1,9 @@
 {
  "versao": "1.0",
- "gerado_em": "2026-12-13T02:55:07.744959-03:00",
- "execucoes": 38,
+ "gerado_em": "2026-12-13T06:04:43.935381-03:00",
+ "execucoes": 39,
  "ultima_execucao": {
-  "quando": "2026-12-13T02:55:07.732446-03:00",
+  "quando": "2026-12-13T06:04:43.923972-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
@@ -25,25 +25,25 @@
    "nome": "Google Notícias",
    "tipo": "google_news",
    "status": "ok",
-   "ultimo_ok": "2026-12-13T02:54:59.794306-03:00",
+   "ultimo_ok": "2026-12-13T06:04:35.124620-03:00",
    "erro": null,
-   "itens": 441,
+   "itens": 438,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Sudeste (MG)",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-13T02:55:00.457841-03:00",
+   "ultimo_ok": "2026-12-13T06:04:35.892943-03:00",
    "erro": null,
-   "itens": 386,
+   "itens": 388,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Nacional",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-13T02:55:00.526604-03:00",
+   "ultimo_ok": "2026-12-13T06:04:35.951782-03:00",
    "erro": null,
    "itens": 29,
    "falhas_seguidas": 0
@@ -52,7 +52,7 @@
    "nome": "Estratégia Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-13T02:55:00.885905-03:00",
+   "ultimo_ok": "2026-12-13T06:04:36.335847-03:00",
    "erro": null,
    "itens": 10,
    "falhas_seguidas": 0
@@ -61,7 +61,7 @@
    "nome": "Gran Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-13T02:55:03.164016-03:00",
+   "ultimo_ok": "2026-12-13T06:04:38.806718-03:00",
    "erro": null,
    "itens": 30,
    "falhas_seguidas": 0
@@ -70,7 +70,7 @@
    "nome": "UFMG — página de concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-13T02:55:04.735124-03:00",
+   "ultimo_ok": "2026-12-13T06:04:40.515808-03:00",
    "erro": null,
    "itens": 85,
    "falhas_seguidas": 0
@@ -79,7 +79,7 @@
    "nome": "CEFET-MG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-13T02:55:05.573983-03:00",
+   "ultimo_ok": "2026-12-13T06:04:41.452043-03:00",
    "erro": null,
    "itens": 5,
    "falhas_seguidas": 0
@@ -88,7 +88,7 @@
    "nome": "IFMG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-13T02:55:06.695897-03:00",
+   "ultimo_ok": "2026-12-13T06:04:42.592146-03:00",
    "erro": null,
    "itens": 6,
    "falhas_seguidas": 0
@@ -97,7 +97,7 @@
    "nome": "TRT-3 — concursos de servidores",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-13T02:55:07.730773-03:00",
+   "ultimo_ok": "2026-12-13T06:04:43.922204-03:00",
    "erro": null,
    "itens": 15,
    "falhas_seguidas": 0
@@ -113,6 +113,23 @@
   }
  ],
  "itens": [
+  {
+   "id": "9b0d997aafff12df",
+   "titulo": "Cetesb, Unesp, Marinha e outros órgãos: concursos ofertam 37,6 mil vagas",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOU9DUEtDTnZlU0xhQXRvNEU4NTNhU3RvX25tMGp3ZGZDbG9hRWFFTml5UENSRnBTaHBUM2M5MjRnYmFtVVc2X1l2ZE1XZGhRVHh2U1ItSjI0SGEybXRfcjZyTmpvWnplNmZiWExCMDMwaFpja0xWYzZfMHE1UDZWSEVhUjZNQ1ZPWUZfRTRWbDN3VV9YY1RmZm14MHltdUV0?oc=5",
+   "data": "2026-12-13T05:30:00-03:00",
+   "encontrado_em": "2026-12-13T06:04:35.142484-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "UOL Economia",
+   "orgao": "Marinha",
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "0c2ead6f5a9bde84",
    "titulo": "Concurso Receita Federal: FGV contratada para 146 vagas",
@@ -5195,23 +5212,6 @@
    "favorito": "CNU",
    "notificado": false,
    "obs": "fase não avisada"
-  },
-  {
-   "id": "798cc813f811756d",
-   "titulo": "Ministério da Saúde abre 300 vagas temporárias com salários de até R$ 10,3 mil e oportunidades em BH",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNG0xdWJzbzk5VnRsaldqc280bWtyWTI5b2NTU3lsZ3ROZ1owWTQzVk9IS3JqOG9ZbUNyR3FoTURtRUFtbVhwbmxaOTliNWlnaGtGRjRXbF91dlZaWlZFd0VIX1ZXUHdOZDctMGJKQ1JJMWlqVFdhSERNRkROTlJCZUs0YjZZMExvNTFDNWFqN2N5MHQxUlEtaVNBRDFVdUs5alo2US1IamhzZEstS2ZUbFNzTkV4bU5RTGk1dWNEeVltcFFIU2ZrMHNIQnVtbmlmMzBiNW5qNGQ?oc=5",
-   "data": "2026-11-16T14:55:00-03:00",
-   "encontrado_em": "2026-11-30T13:02:47.467891-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "Mais Minas",
-   "orgao": "Ministérios (federal)",
-   "local": "bh",
-   "fase": "aberto",
-   "minha_area": false,
-   "favorito": null,
-   "notificado": false,
-   "obs": "notícia não é de agora"
   }
  ]
 }

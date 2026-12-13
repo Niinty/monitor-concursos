@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 38,
+ "execucoes": 39,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -1144,9 +1144,34 @@
   "6e91563ee7aaf03a": "2026-12-12T22:55:43.648765-03:00",
   "794f08a0505f95c2": "2026-12-12T22:55:43.648765-03:00",
   "0c2ead6f5a9bde84": "2026-12-13T02:54:59.812665-03:00",
-  "7f20a3af7ad98966": "2026-12-13T02:54:59.812665-03:00"
+  "7f20a3af7ad98966": "2026-12-13T02:54:59.812665-03:00",
+  "9b0d997aafff12df": "2026-12-13T06:04:35.144469-03:00",
+  "48856bdcd7c8ebba": "2026-12-13T06:04:35.144469-03:00"
  },
  "historico": [
+  {
+   "id": "9b0d997aafff12df",
+   "titulo": "Cetesb, Unesp, Marinha e outros órgãos: concursos ofertam 37,6 mil vagas",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOU9DUEtDTnZlU0xhQXRvNEU4NTNhU3RvX25tMGp3ZGZDbG9hRWFFTml5UENSRnBTaHBUM2M5MjRnYmFtVVc2X1l2ZE1XZGhRVHh2U1ItSjI0SGEybXRfcjZyTmpvWnplNmZiWExCMDMwaFpja0xWYzZfMHE1UDZWSEVhUjZNQ1ZPWUZfRTRWbDN3VV9YY1RmZm14MHltdUV0?oc=5",
+   "data": "2026-12-13T05:30:00-03:00",
+   "encontrado_em": "2026-12-13T06:04:35.142484-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "UOL Economia",
+   "orgao": "Marinha",
+   "orgaos": [
+    "Marinha"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "0c2ead6f5a9bde84",
    "titulo": "Concurso Receita Federal: FGV contratada para 146 vagas",
@@ -10339,29 +10364,6 @@
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte",
    "favorito": null
-  },
-  {
-   "id": "b0dd6912fb1955e9",
-   "titulo": "Concurso BACEN 2026: FGV é contratada; serão 170 vagas!",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SZmNPdEhTdnl1UXdoWUxGMXM1NE9sRkJUajUyTUNBaF9QalJyTHhhNDByUm1VZG90d09hZVB4ankyb1FGT2daSUFuWEdFSklEaGRfdFVLdVZmMkhtQWhmRmNRRk1aZ9IBowFBVV95cUxORjR4ZFRTV2V2SzYtUUlreW4xamMzTnZxbWx3amVsRXM5R0UxczlubHVpZ25vam5nUldaY1JycldNQ2t6RzIwX2RtU3RiZklMLU5ERGFGZXZDZXdENXdHNjd1cDgxcDg4OTR5TGE1MXZXY3BKTEhVQkhwdk5POGVDRUtLbUx0Wm5xZ1VKZERETENOOU5lRUxXcEEtNC0xYnl6RC1B?oc=5",
-   "data": "2026-11-19T05:00:00-03:00",
-   "encontrado_em": "2026-11-30T12:52:37.124515-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Estratégia Concursos",
-   "orgao": "Banco Central",
-   "orgaos": [
-    "Banco Central"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte",
-   "favorito": null
   }
  ],
  "avisos_recentes": {
@@ -10391,81 +10393,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-13T02:54:59.794284-03:00",
+   "ultima_tentativa": "2026-12-13T06:04:35.124610-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-13T02:54:59.794306-03:00",
-   "itens": 441,
+   "ultimo_ok": "2026-12-13T06:04:35.124620-03:00",
+   "itens": 438,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-13T02:55:00.457828-03:00",
+   "ultima_tentativa": "2026-12-13T06:04:35.892932-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-13T02:55:00.457841-03:00",
-   "itens": 386,
+   "ultimo_ok": "2026-12-13T06:04:35.892943-03:00",
+   "itens": 388,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-13T02:55:00.526596-03:00",
+   "ultima_tentativa": "2026-12-13T06:04:35.951776-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-13T02:55:00.526604-03:00",
+   "ultimo_ok": "2026-12-13T06:04:35.951782-03:00",
    "itens": 29,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-13T02:55:00.885901-03:00",
+   "ultima_tentativa": "2026-12-13T06:04:36.335845-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-13T02:55:00.885905-03:00",
+   "ultimo_ok": "2026-12-13T06:04:36.335847-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-13T02:55:03.164011-03:00",
+   "ultima_tentativa": "2026-12-13T06:04:38.806714-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-13T02:55:03.164016-03:00",
+   "ultimo_ok": "2026-12-13T06:04:38.806718-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-13T02:55:04.735106-03:00",
+   "ultima_tentativa": "2026-12-13T06:04:40.515801-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-13T02:55:04.735124-03:00",
+   "ultimo_ok": "2026-12-13T06:04:40.515808-03:00",
    "itens": 85,
    "erro": null
   },
   "CEFET-MG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-13T02:55:05.573965-03:00",
+   "ultima_tentativa": "2026-12-13T06:04:41.452036-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-13T02:55:05.573983-03:00",
+   "ultimo_ok": "2026-12-13T06:04:41.452043-03:00",
    "itens": 5,
    "erro": null
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-13T02:55:06.695884-03:00",
+   "ultima_tentativa": "2026-12-13T06:04:42.592140-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-13T02:55:06.695897-03:00",
+   "ultimo_ok": "2026-12-13T06:04:42.592146-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-13T02:55:07.730761-03:00",
+   "ultima_tentativa": "2026-12-13T06:04:43.922197-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-13T02:55:07.730773-03:00",
+   "ultimo_ok": "2026-12-13T06:04:43.922204-03:00",
    "itens": 15,
    "erro": null
   },
@@ -10475,11 +10477,11 @@
  },
  "ultimo_resumo_semanal": "2026-12-07T20:42:19.068682-03:00",
  "semana": {
-  "verificacoes": 16,
+  "verificacoes": 17,
   "novidades": 7
  },
  "ultima_execucao": {
-  "quando": "2026-12-13T02:55:07.732446-03:00",
+  "quando": "2026-12-13T06:04:43.923972-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
