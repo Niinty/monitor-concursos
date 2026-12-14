@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 40,
+ "execucoes": 41,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -1180,9 +1180,109 @@
   "4286476d7e22a441": "2026-12-13T22:40:23.786460-03:00",
   "aa94c9d21f673bbd": "2026-12-13T22:40:23.786460-03:00",
   "704ece7d68af9c61": "2026-12-13T22:40:25.920801-03:00",
-  "0e2ee7a9fb5960cf": "2026-12-13T22:40:25.920801-03:00"
+  "0e2ee7a9fb5960cf": "2026-12-13T22:40:25.920801-03:00",
+  "009c79940c5afc0e": "2026-12-14T02:36:04.455945-03:00",
+  "fbe541ce416982fe": "2026-12-14T02:36:04.455945-03:00",
+  "7ca7d3fff1bc603f": "2026-12-14T02:36:04.478130-03:00",
+  "9b857654baca3c20": "2026-12-14T02:36:04.478130-03:00",
+  "0e49a4786c63e7c4": "2026-12-14T02:36:04.482124-03:00",
+  "f5bd9f065b738e9d": "2026-12-14T02:36:04.482124-03:00",
+  "60c42e7428942e20": "2026-12-14T02:36:04.500704-03:00",
+  "2edeece07150dc75": "2026-12-14T02:36:04.500704-03:00"
  },
  "historico": [
+  {
+   "id": "60c42e7428942e20",
+   "titulo": "Gabarito do concurso CGU: consulta abre terça (15), 19h",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZzl1ZEhpTnpLdFpzRUFEQjdvRHhSanJVY0hhQ29CNElvSlltSU1xeHl0eDJvdHVzMmdJekFFdWs2Um5vWGN4Z3BEZ0RDR3JMSVpmX3Faemx5YWVFWldtRzJyMEZkclU5cHkxZmY1eS1jVUo4LVdZY3Nsb0tEWkdyRXhTeXdyd0tLaUluZEpJaw?oc=5",
+   "data": "2026-12-13T23:36:09-03:00",
+   "encontrado_em": "2026-12-14T02:36:04.497302-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Imprensa 24h",
+   "orgao": "CGU / TCU",
+   "orgaos": [
+    "CGU / TCU"
+   ],
+   "local": "nacional",
+   "fase": "andamento",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "cgu",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "0e49a4786c63e7c4",
+   "titulo": "IBGE abre 87 vagas temporárias na região de Umuarama",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSnlDUGN6aEdvUnZ5U3dtbjkxamNmMnI2S1RfSS1JRlZqd2lyQzJfQnJBenZ6WTBMMW1yWkV4d0JGT0U2bjJZM3d0TGlkQlJqNTEyZXdyc2hGZm5ZSFhtaVZmbHNKa3o4VXBKY0NJYXpBamY4UXNzSzlvMEFlQ3laMWdfLUc?oc=5",
+   "data": "2026-12-09T14:23:36-03:00",
+   "encontrado_em": "2026-12-14T02:36:04.478677-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Jornal Ilustrado",
+   "orgao": "IBGE",
+   "orgaos": [
+    "IBGE"
+   ],
+   "local": "nacional",
+   "fase": "aberto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "notícia não é de agora"
+  },
+  {
+   "id": "7ca7d3fff1bc603f",
+   "titulo": "Concurso Polícia Federal 2026: Prepare-se com Cursos do Qconcursos",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hN1NaX1UwNHVhNlZTWHJaSFZrRVhuWHNnUVV5RmY5OXR4U0VzOXVSM0R1ZUI0VUt5SFd2OWt3X0NSbURtaXNuOHdSakNvRmlPQlNwSkhGa1NrUWw3cXJqaUMwaXNBa3ZIQUp1RW1lcDl4dkdmN3Nz?oc=5",
+   "data": "2026-12-04T05:00:00-03:00",
+   "encontrado_em": "2026-12-14T02:36:04.474603-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Qconcursos",
+   "orgao": "Polícia Federal",
+   "orgaos": [
+    "Polícia Federal"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "009c79940c5afc0e",
+   "titulo": "Ministério da Saúde abre concurso com 759 vagas e salários de até R$ 10 mil",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQndEcmp1b2g5ajNZcWJOTjExc3J4czYwdE5HY2dvaHYzM3EtOUM5YzRuemNMZ3VZQndvVVRaemJZMFR6ZWRaSGZMWGhVZll3NnNoMWpJR2xYSEJOWEhPSzJ6Ymp2OUIzLVB2dG13bjNPb2FtRjR1VGdpUWdrZWFtYnFmQ09KeHFPUWFreHMwQWY0aEZNNk9maERqWHVlWHdYLXZUVkFadXh4emdO?oc=5",
+   "data": "2026-12-11T16:59:00-03:00",
+   "encontrado_em": "2026-12-14T02:36:04.452110-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Metrópoles",
+   "orgao": "Ministérios (federal)",
+   "orgaos": [
+    "Ministérios (federal)"
+   ],
+   "local": "nacional",
+   "fase": "aberto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "ministerio da saude",
+   "favorito": null,
+   "notificado": false,
+   "obs": "notícia não é de agora"
+  },
   {
    "id": "704ece7d68af9c61",
    "titulo": "Gabarito extraoficial CGU Auditoria neste domingo (13/12)!",
@@ -10306,99 +10406,6 @@
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte",
    "favorito": null
-  },
-  {
-   "id": "170e280cfd8c1b7a",
-   "titulo": "Concurso Transpetro: prova em 52 municípios",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ2pkeVlYbGhrZnJncVlGZWZubHlzWmh1c0R1VG1hcEM0THQ3QTZxWnduZnlyaHpUVFkxNE9TdmZSQkR5WnJCb09QWWVZeURFclg0dzAyRDRRUU43dkt4VlJPSlpxNlRRcks3U21Jd2FEanFieG1NV3ZwZ05lSFFVeEZ2VTE?oc=5",
-   "data": "2026-11-23T06:27:57-03:00",
-   "encontrado_em": "2026-11-30T12:52:37.217591-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Blog Gran Cursos Online",
-   "orgao": "Petrobras (REGAP Betim)",
-   "orgaos": [
-    "Petrobras (REGAP Betim)"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte",
-   "favorito": null
-  },
-  {
-   "id": "768553e7a38513af",
-   "titulo": "Concurso Bacen Servidores: banca é contratada e edital com 150 vagas é iminente!",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLUhRNUhzTXhtNzRwZXFkN3dRYkpRNS13OGx4aUY1ejdfMlJHbDIxT1pickVPVXJBRkhOdUtuOUdLaHh3c1JoS3AtTmQ4NlpGV1JPSlJtVGtuRUxxUkNhSW8xZ0tEaXZmV1BOU2ZuQWV1ei1EQjNJVjNHekhEeUlEaEdHam1KbmRmUlBNemsteWMtdDBweEk5eGlCZ3RWVkhnSFgyaHVobjVJSUJSZm5ZVzlLUW5wZw?oc=5",
-   "data": "2026-11-19T05:00:00-03:00",
-   "encontrado_em": "2026-11-30T12:52:37.212214-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Magistrar",
-   "orgao": "Banco Central",
-   "orgaos": [
-    "Banco Central"
-   ],
-   "local": "nacional",
-   "fase": "previsto",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte",
-   "favorito": null
-  },
-  {
-   "id": "0163bf196e3ce87c",
-   "titulo": "Concurso Bacen: FGV escolhida como organizadora",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVTVKSTc3VkpIN3dPWl9YNDB3ZURJNU5obnlMWE9zNFNQX3VRMGFiYi1wMS1kNk0xNm4ybnRPNE5lUnd1cy1rUUxFTzlNT0NkaEp3VWZOcE1TbTlOYTZDc1pUNkk1UlRBU3piMUVlYmtZX3lzQ1A0eU5fblRwdDRDWEhQYXV6ZFVhNWJpVw?oc=5",
-   "data": "2026-11-19T05:05:00-03:00",
-   "encontrado_em": "2026-11-30T12:52:37.207919-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Degrau Cultural",
-   "orgao": "Banco Central",
-   "orgaos": [
-    "Banco Central"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte",
-   "favorito": null
-  },
-  {
-   "id": "995f54f342a74e47",
-   "titulo": "Concurso SUSEP: edital com 70 vagas é solicitado ao MGI! Confira",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKbTJTSHR1NGxSYmJMTVRyV3BQeGhlWWhNQkdWWW1RZXVaOEZnQm9nNWtPV2hucWRPNy02RHUzTVp0bHZGSS1KeUdCOVI4U3VpWTRQb3Uya2tmc1M3ZU9OTW1R?oc=5",
-   "data": "2026-11-27T12:18:06-03:00",
-   "encontrado_em": "2026-11-30T12:52:37.200915-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Blog Gran Cursos Online",
-   "orgao": "Ministérios (federal)",
-   "orgaos": [
-    "Ministérios (federal)",
-    "Agências reguladoras"
-   ],
-   "local": "nacional",
-   "fase": "previsto",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "mgi",
-   "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte",
-   "favorito": null
   }
  ],
  "avisos_recentes": {
@@ -10428,81 +10435,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-13T22:40:22.577529-03:00",
+   "ultima_tentativa": "2026-12-14T02:36:04.446295-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-13T22:40:22.577558-03:00",
+   "ultimo_ok": "2026-12-14T02:36:04.446317-03:00",
    "itens": 454,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-13T22:40:23.341624-03:00",
+   "ultima_tentativa": "2026-12-14T02:36:05.176180-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-13T22:40:23.341644-03:00",
-   "itens": 397,
+   "ultimo_ok": "2026-12-14T02:36:05.176197-03:00",
+   "itens": 385,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-13T22:40:23.396744-03:00",
+   "ultima_tentativa": "2026-12-14T02:36:05.234793-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-13T22:40:23.396754-03:00",
+   "ultimo_ok": "2026-12-14T02:36:05.234808-03:00",
    "itens": 29,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-13T22:40:23.777564-03:00",
+   "ultima_tentativa": "2026-12-14T02:36:05.583431-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-13T22:40:23.777568-03:00",
+   "ultimo_ok": "2026-12-14T02:36:05.583437-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-13T22:40:25.917827-03:00",
+   "ultima_tentativa": "2026-12-14T02:36:07.771093-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-13T22:40:25.917833-03:00",
+   "ultimo_ok": "2026-12-14T02:36:07.771098-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-13T22:40:27.805892-03:00",
+   "ultima_tentativa": "2026-12-14T02:36:09.465328-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-13T22:40:27.805906-03:00",
+   "ultimo_ok": "2026-12-14T02:36:09.465342-03:00",
    "itens": 85,
    "erro": null
   },
   "CEFET-MG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-13T22:40:28.687644-03:00",
+   "ultima_tentativa": "2026-12-14T02:36:10.455195-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-13T22:40:28.687658-03:00",
+   "ultimo_ok": "2026-12-14T02:36:10.455209-03:00",
    "itens": 5,
    "erro": null
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-13T22:40:29.623255-03:00",
+   "ultima_tentativa": "2026-12-14T02:36:11.404425-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-13T22:40:29.623273-03:00",
+   "ultimo_ok": "2026-12-14T02:36:11.404440-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-13T22:40:29.823963-03:00",
+   "ultima_tentativa": "2026-12-14T02:36:12.361853-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-13T22:40:29.823976-03:00",
+   "ultimo_ok": "2026-12-14T02:36:12.361882-03:00",
    "itens": 15,
    "erro": null
   },
@@ -10510,18 +10517,18 @@
    "ok": null
   }
  },
- "ultimo_resumo_semanal": "2026-12-07T20:42:19.068682-03:00",
+ "ultimo_resumo_semanal": "2026-12-14T02:36:12.363314-03:00",
  "semana": {
-  "verificacoes": 18,
-  "novidades": 8
+  "verificacoes": 0,
+  "novidades": 0
  },
  "ultima_execucao": {
-  "quando": "2026-12-13T22:40:31.196338-03:00",
+  "quando": "2026-12-14T02:36:12.507759-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
-  "notificados": 1,
-  "duracao_s": 22
+  "notificados": 0,
+  "duracao_s": 21
  }
 }
