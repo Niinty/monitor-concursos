@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 44,
+ "execucoes": 45,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -1250,9 +1250,138 @@
   "da8b588b728d7d28": "2026-12-15T08:58:32.109245-03:00",
   "819d578b593cb427": "2026-12-15T08:58:32.109245-03:00",
   "b4c7205deeae12a1": "2026-12-15T08:58:32.110335-03:00",
-  "caed3a1b4a62836b": "2026-12-15T08:58:32.110335-03:00"
+  "caed3a1b4a62836b": "2026-12-15T08:58:32.110335-03:00",
+  "de7f8c59e5606246": "2026-12-15T12:22:08.764410-03:00",
+  "e3b53fca44a1e7ac": "2026-12-15T12:22:08.764410-03:00",
+  "a79894b3a2d5d020": "2026-12-15T12:22:08.774742-03:00",
+  "e00261a2001811b8": "2026-12-15T12:22:08.774742-03:00",
+  "54481d9855b584fa": "2026-12-15T12:22:08.782144-03:00",
+  "3a67eabb37502f2f": "2026-12-15T12:22:08.782144-03:00",
+  "0ca030e8c15fe434": "2026-12-15T12:22:08.784126-03:00",
+  "fe344d0b45c334b6": "2026-12-15T12:22:08.784126-03:00",
+  "e3146ffb5019b4a3": "2026-12-15T12:22:08.790202-03:00",
+  "1051fbe01e21de4d": "2026-12-15T12:22:08.790202-03:00",
+  "85817f25be3f386e": "2026-12-15T12:22:08.795964-03:00",
+  "239004e152f8b926": "2026-12-15T12:22:08.795964-03:00",
+  "2bcbf77491a68d16": "2026-12-15T12:22:13.374682-03:00",
+  "7fdde575fd8dd193": "2026-12-15T12:22:13.374682-03:00"
  },
  "historico": [
+  {
+   "id": "2bcbf77491a68d16",
+   "titulo": "Concurso IFMG 2026: retificação altera temas de prova!",
+   "resumo": "O Concurso IFMG, do Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais, publicou a Retificação nº 7 do Edital nº 1077/2026, com atualização de temas para as provas de Letras Português/Inglês e de referências bibliográficas para áreas específicas do cargo de Professor EBTT. O documen",
+   "url": "https://blog.grancursosonline.com.br/concurso-ifmg/",
+   "data": "2026-12-15T11:48:19-03:00",
+   "encontrado_em": "2026-12-15T12:22:13.371050-03:00",
+   "fonte": "Gran Concursos (blog)",
+   "tipo_fonte": "rss",
+   "veiculo": "",
+   "orgao": "IFMG",
+   "orgaos": [
+    "IFMG"
+   ],
+   "local": "bh",
+   "fase": "andamento",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": "IFMG",
+   "notificado": true,
+   "obs": ""
+  },
+  {
+   "id": "85817f25be3f386e",
+   "titulo": "STF julga até sexta (18) se a Aeronáutica pode limitar vagas para mulheres nos concursos, e a PGR pede que elas possam disputar 100% das vagas da FAB",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZVFtdE8zU3Y0bm81M0o2UzVOUWI0TU9KRWxnRHNobUh3OU5XNGtvTVFZa1V4alpKbVlVZjFpOUVud3J5SzZYMWxyN1dnSU1GX2djYk1BcEFleGxOTmxjbjZhSHhOVHRkc0FtUjhLdHlpUXlXdkt6cDVOUHQxX1k2RGVpZWpkSWxnMWNiU1I3LWttZ3U2eU1WLUNxbW95UE1KRzFGZ2VkNkdCR09WVEJwNTA2X2U3QUhsZkk1QnlrbHNEMFVlZWc?oc=5",
+   "data": "2026-12-15T10:58:00-03:00",
+   "encontrado_em": "2026-12-15T12:22:08.790776-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Revista Sociedade Militar",
+   "orgao": "Aeronáutica / CIAAR (Lagoa Santa)",
+   "orgaos": [
+    "Aeronáutica / CIAAR (Lagoa Santa)"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "e3146ffb5019b4a3",
+   "titulo": "Concurso da Aeronáutica abre inscrições para EAGS com 173 vagas",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQnItTVRHbXZMUlQ2LUhWb1R1ZVRQemVpZGVwR2pQdENHZm1BRThrWEZVMDRZQVRDQUVRSk01UzhWdFY2WWdJWndNUHFuMFJrUlBkajZrMVFkaXcxNWhUWnhlaHktTXh3alBtNU1BUjM3aV9wem9WZ3ViZ0RzOUphb0ZEdHNUc2NtMF9RTVJYWjc0N3RBTDdQakRadUphVHBOdU5nN2R3MzgyU1BNQWNLczRiUlhsUdIBuwFBVV95cUxNekpWa25jQkM1T2c2VEhGcDJuaU03bUIyZDhiUnQySlBsdlZLWXd5cjBHY3dUcFJqSEFqcmhiTUZvMmdzeHNoMmZqMzB6V2NvNFhQQVdILWo2OGhNT3JPN0tCeDVIdHk2MThUYUZfcGZtaUJ4dHc3UVlSM2gxWS1NYkV0Wl9lZWxCbXRPWWZOWUFHV0R2TmZGN2hRTFVfdDYxcGpfeFNqWDlFQUliSU1pSGlFN213U2NzSjhj?oc=5",
+   "data": "2026-12-15T10:10:38-03:00",
+   "encontrado_em": "2026-12-15T12:22:08.786632-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "JC Concursos",
+   "orgao": "Aeronáutica / CIAAR (Lagoa Santa)",
+   "orgaos": [
+    "Aeronáutica / CIAAR (Lagoa Santa)"
+   ],
+   "local": "nacional",
+   "fase": "aberto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": true,
+   "obs": ""
+  },
+  {
+   "id": "54481d9855b584fa",
+   "titulo": "Concurso AGU Unificado: editais serão divulgados em breve!",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaXVlWkY5dmhCRE13NDRyTEJKcVlqcGU0ZEpIa1JJZW9wS05hSlpkMHlHbnM4N0xDX2FnVmJMMm5vRWlQaHN2SkhrY1RkTlZnRnYyM2xBQi1qZHBQSWk3N3pWaG5JMml4LXRWU0NVQXA0OUVNcXVZejB6am9vMzJHdVZrOEVfQ0trYXc?oc=5",
+   "data": "2026-12-03T15:25:37-03:00",
+   "encontrado_em": "2026-12-15T12:22:08.778773-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Blog Gran Cursos Online",
+   "orgao": "AGU / PGFN",
+   "orgaos": [
+    "AGU / PGFN"
+   ],
+   "local": "nacional",
+   "fase": "previsto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "agu",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "de7f8c59e5606246",
+   "titulo": "Concurso ANM 2026: veja convocação para curso de formação",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9VS2hGbldxSnVJUFA2TmRUX0dHOE5hUFh1eGFIUjlpMjVrRjBXUGc2bGZkMFkybWs3NFNtWVBILTVrc3owNUFqWTdYUTlVc3FJby1zV3I5QWFDNE9hRXI4MXlja9IBaEFVX3lxTE5FdTlpWTRjdy1JREpSelFUMHp6dW5EYjNLNUtsakpYVDZTTjhWeHVKRklBUkpjSHBJd09DdlZJbDNHMlZ4cEhod3NNc0VkVl9IM3hWcXB2d0k2bllNOEU5R0R0eTREOG8x?oc=5",
+   "data": "2026-12-15T02:24:00-03:00",
+   "encontrado_em": "2026-12-15T12:22:08.760989-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Estratégia Concursos",
+   "orgao": "Agências reguladoras",
+   "orgaos": [
+    "Agências reguladoras"
+   ],
+   "local": "nacional",
+   "fase": "andamento",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "anm",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "da8b588b728d7d28",
    "titulo": "Concurso ANP: 158 vagas solicitadas ao MGI. Confira!",
@@ -10361,121 +10490,6 @@
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte",
    "favorito": null
-  },
-  {
-   "id": "aebf14ddcda4ebc1",
-   "titulo": "Concurso TCU: vice-presidente defende edital só para mulheres!",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UODVLeXFVUG84R3pqUVJ6V1NONjYyYUFobHZ1VXRrNHhLVXJxQmNXU3hPdGViX0ppX0tRT3ZYUHdWZF9UOXFYcmhtN25Gand3WGlOQnJZOFVEbmptUUdsa1oyWkdCSlBMNjFwTFN3a3FWYWlTOTc0OHNyQQ?oc=5",
-   "data": "2026-11-19T05:00:00-03:00",
-   "encontrado_em": "2026-11-30T12:52:37.411130-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Blog Gran Cursos Online",
-   "orgao": "CGU / TCU",
-   "orgaos": [
-    "CGU / TCU"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "tcu",
-   "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte",
-   "favorito": null
-  },
-  {
-   "id": "199bd501c766b545",
-   "titulo": "Concurso TCU 2027: o que se sabe até agora?",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1OT3kybElPSDl5VU9PcTFLVXNURDNvUXhHSVM4ekF4d05pU1N4ZDVWR0loRkdXd3FzTnh2RnJrT2RGSG0yd1JyS09SaFJtNGFHN2FNaHc2aEtoZVF3N3dVcU5VdWkxdWVNTUZWYS1udw?oc=5",
-   "data": "2026-11-23T15:17:00-03:00",
-   "encontrado_em": "2026-11-30T12:52:37.405256-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Blog Gran Cursos Online",
-   "orgao": "CGU / TCU",
-   "orgaos": [
-    "CGU / TCU"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "tcu",
-   "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte",
-   "favorito": null
-  },
-  {
-   "id": "4a1cf943ce04d597",
-   "titulo": "Concurso TCU: proposta prevê edital exclusivo para mulheres?",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40aFNZLWZ2U1FwV2NzSGhNQUJkbjJTTU8tcmdBa0FPNVR2a1g0ZmF5YVJFVnJZeGExZV93WXNhVnNCNU1wUWtjWVlURHQycDhnV1FVQldTOWM5OVNYZlNz?oc=5",
-   "data": "2026-11-23T10:04:05-03:00",
-   "encontrado_em": "2026-11-30T12:52:37.399120-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Blog Gran Cursos Online",
-   "orgao": "CGU / TCU",
-   "orgaos": [
-    "CGU / TCU"
-   ],
-   "local": "nacional",
-   "fase": "previsto",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "tcu",
-   "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte",
-   "favorito": null
-  },
-  {
-   "id": "d9a1acb9abb45457",
-   "titulo": "Concurso CGU 2026: período para indicar lotação vai até 4/12!",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKWXVrNGZBLTk3QmhSZjVwWjJwbUxoTVJYYTRzMkRJc0NrZUpZc0JEZV9wbW1BNzVKa3hHal9vU3Qyc3NLazQxdFJ4TzFLREdfS081WGxxY0FIYS1RRHdV?oc=5",
-   "data": "2026-11-26T09:26:47-03:00",
-   "encontrado_em": "2026-11-30T12:52:37.392756-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Blog Gran Cursos Online",
-   "orgao": "CGU / TCU",
-   "orgaos": [
-    "CGU / TCU"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "cgu",
-   "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte",
-   "favorito": null
-  },
-  {
-   "id": "97d0a72bc5080f0a",
-   "titulo": "Concursos de Controle 2027: TCU, CGU, CGE e TCE com editais publicados e previstos",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKb2FfQUFMTXEyN0dYblJGd3F3Q1hIaDhFcWRVaThFZ1VVamFaMERtbGhiM290QWVaVEhKZ0NyOTJaQnhTVEJqWEVtNHUyRFp0OUd4cEt1V2p6emVtNmxOM251dzYzQQ?oc=5",
-   "data": "2026-11-27T05:00:00-03:00",
-   "encontrado_em": "2026-11-30T12:52:37.386056-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Magistrar",
-   "orgao": "CGU / TCU",
-   "orgaos": [
-    "CGU / TCU"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "cgu",
-   "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte",
-   "favorito": null
   }
  ],
  "avisos_recentes": {
@@ -10496,7 +10510,9 @@
   "Meio ambiente e terras|funai|aberto": "2026-12-08T18:50:47.732916-03:00",
   "a2ad8b14a1adcce8|aberto": "2026-12-09T21:43:32.508426-03:00",
   "Banco Central|aberto": "2026-12-11T00:09:52.553180-03:00",
-  "UFMG|andamento": "2026-12-12T22:55:51.591863-03:00"
+  "UFMG|andamento": "2026-12-12T22:55:51.591863-03:00",
+  "IFMG|andamento": "2026-12-15T12:22:18.107554-03:00",
+  "Aeronáutica / CIAAR (Lagoa Santa)|aberto": "2026-12-15T12:22:19.199421-03:00"
  },
  "saude": {
   "Diário Oficial da União": {
@@ -10505,81 +10521,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-15T08:58:27.908990-03:00",
+   "ultima_tentativa": "2026-12-15T12:22:08.745376-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-15T08:58:27.909018-03:00",
-   "itens": 445,
+   "ultimo_ok": "2026-12-15T12:22:08.745403-03:00",
+   "itens": 457,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-15T08:58:28.828531-03:00",
+   "ultima_tentativa": "2026-12-15T12:22:09.436813-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-15T08:58:28.828553-03:00",
-   "itens": 392,
+   "ultimo_ok": "2026-12-15T12:22:09.436832-03:00",
+   "itens": 407,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-15T08:58:28.918679-03:00",
+   "ultima_tentativa": "2026-12-15T12:22:09.508889-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-15T08:58:28.918695-03:00",
+   "ultimo_ok": "2026-12-15T12:22:09.508902-03:00",
    "itens": 28,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-15T08:58:29.585455-03:00",
+   "ultima_tentativa": "2026-12-15T12:22:09.910667-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-15T08:58:29.585460-03:00",
+   "ultimo_ok": "2026-12-15T12:22:09.910673-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-15T08:58:32.106782-03:00",
+   "ultima_tentativa": "2026-12-15T12:22:13.368804-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-15T08:58:32.106788-03:00",
+   "ultimo_ok": "2026-12-15T12:22:13.368810-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-15T08:58:34.163568-03:00",
+   "ultima_tentativa": "2026-12-15T12:22:14.962657-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-15T08:58:34.163586-03:00",
+   "ultimo_ok": "2026-12-15T12:22:14.962673-03:00",
    "itens": 85,
    "erro": null
   },
   "CEFET-MG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-15T08:58:35.063444-03:00",
+   "ultima_tentativa": "2026-12-15T12:22:15.881298-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-15T08:58:35.063461-03:00",
+   "ultimo_ok": "2026-12-15T12:22:15.881314-03:00",
    "itens": 5,
    "erro": null
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-15T08:58:36.272485-03:00",
+   "ultima_tentativa": "2026-12-15T12:22:16.944571-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-15T08:58:36.272500-03:00",
+   "ultimo_ok": "2026-12-15T12:22:16.944587-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-15T08:58:37.299501-03:00",
+   "ultima_tentativa": "2026-12-15T12:22:17.966202-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-15T08:58:37.299519-03:00",
+   "ultimo_ok": "2026-12-15T12:22:17.966218-03:00",
    "itens": 15,
    "erro": null
   },
@@ -10589,16 +10605,16 @@
  },
  "ultimo_resumo_semanal": "2026-12-14T02:36:12.363314-03:00",
  "semana": {
-  "verificacoes": 3,
-  "novidades": 1
+  "verificacoes": 4,
+  "novidades": 3
  },
  "ultima_execucao": {
-  "quando": "2026-12-15T08:58:37.301163-03:00",
+  "quando": "2026-12-15T12:22:20.200629-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
-  "notificados": 0,
-  "duracao_s": 22
+  "notificados": 2,
+  "duracao_s": 25
  }
 }
