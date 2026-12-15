@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 43,
+ "execucoes": 44,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -1240,9 +1240,89 @@
   "8015044b05306917": "2026-12-15T04:29:03.131031-03:00",
   "6dd4a7df898fd90a": "2026-12-15T04:29:03.131031-03:00",
   "c4525ec0aa014c52": "2026-12-15T04:29:06.439250-03:00",
-  "d98617c770121ab4": "2026-12-15T04:29:06.439250-03:00"
+  "d98617c770121ab4": "2026-12-15T04:29:06.439250-03:00",
+  "5dad0d3c670c3234": "2026-12-15T08:58:27.913078-03:00",
+  "9a7de6023e39309f": "2026-12-15T08:58:27.913078-03:00",
+  "2275ed8849ced754": "2026-12-15T08:58:27.918059-03:00",
+  "62914a239ea6bf07": "2026-12-15T08:58:27.918059-03:00",
+  "7f98e95fdcdf714a": "2026-12-15T08:58:29.589267-03:00",
+  "94d610af22e2e531": "2026-12-15T08:58:29.589267-03:00",
+  "da8b588b728d7d28": "2026-12-15T08:58:32.109245-03:00",
+  "819d578b593cb427": "2026-12-15T08:58:32.109245-03:00",
+  "b4c7205deeae12a1": "2026-12-15T08:58:32.110335-03:00",
+  "caed3a1b4a62836b": "2026-12-15T08:58:32.110335-03:00"
  },
  "historico": [
+  {
+   "id": "da8b588b728d7d28",
+   "titulo": "Concurso ANP: 158 vagas solicitadas ao MGI. Confira!",
+   "resumo": "O concurso ANP está em fase de solicitação. Em 2026, a Agência Nacional do Petróleo, Gás Natural e Biocombustíveis encaminhou ao Ministério da Gestão e da Inovação em Serviços Públicos (MGI) um pedido para preencher 158 vagas e aguarda o posicionamento do órgão. Atualmente, a ANP possui 82 cargos ef",
+   "url": "https://blog.grancursosonline.com.br/concurso-anp/",
+   "data": "2026-12-15T08:56:07-03:00",
+   "encontrado_em": "2026-12-15T08:58:32.107228-03:00",
+   "fonte": "Gran Concursos (blog)",
+   "tipo_fonte": "rss",
+   "veiculo": "",
+   "orgao": "Ministérios (federal)",
+   "orgaos": [
+    "Ministérios (federal)",
+    "Agências reguladoras"
+   ],
+   "local": "nacional",
+   "fase": "previsto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "ministerio da gestao",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "7f98e95fdcdf714a",
+   "titulo": "Concurso Transpetro 2026: confira já os gabaritos da prova!",
+   "resumo": "Concurso Transpetro 2026 oferta vagas imediatas e CR com lotações em todo o país; iniciais de até R$ 15 mil Com provas objetivas realizadas no dia 6 de dezembro, os candidatos do Concurso Transpetro já podem consultar os gabaritos preliminares da etapa. Confira nos links abaixo: MAR-2026.1 – provas ",
+   "url": "https://concursos.estrategia.com/portal/concurso-transpetro/",
+   "data": "2026-12-15T08:00:00-03:00",
+   "encontrado_em": "2026-12-15T08:58:29.587105-03:00",
+   "fonte": "Estratégia Concursos (blog)",
+   "tipo_fonte": "rss",
+   "veiculo": "",
+   "orgao": "Petrobras (REGAP Betim)",
+   "orgaos": [
+    "Petrobras (REGAP Betim)"
+   ],
+   "local": "nacional",
+   "fase": "andamento",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "2275ed8849ced754",
+   "titulo": "IFMG, em Minas Gerais, lança processo seletivo",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRFJMX0h1VW5FeWczWV9lWVVSOC0xZjFHNDk4U2YtOVhFZzMyR0NOMWEwdmRGYkV2VmY4cW1yRjBEbGRZcGNrcDFjRHh2NmFEVUJqNUprZnBkTWFIUUJDRkI5dmRkdWJoLU83cWZKZ1pTOUJXaUpIUlhaekVrSGhDcldjdkh5NnozOXRYQi0tM211SzF2WkQtWFRaREh1T1d6?oc=5",
+   "data": "2026-12-15T08:06:40-03:00",
+   "encontrado_em": "2026-12-15T08:58:27.916190-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Concursos no Brasil",
+   "orgao": "IFMG",
+   "orgaos": [
+    "IFMG"
+   ],
+   "local": "bh",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": "IFMG",
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "c4525ec0aa014c52",
    "titulo": "Concurso UFERSA: 190 novos cargos são anunciados",
@@ -10396,75 +10476,6 @@
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte",
    "favorito": null
-  },
-  {
-   "id": "24e04d348e7aa6da",
-   "titulo": "Concurso CGU – Banca e edital",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE54RHBLbEtVeWw5Yk5TVWVka251VmFEbnlnMEJqSmd5UFduRzZNSGNlMUs1M1R3cUVXLW9LRGM2U1pnU3oydk1zWnZRcG1LaHlfempMb1JPcm0xTDVJWkRla2hDNVdpVm5xbDZRcWQzSG1aYTlG0gF6QVVfeXFMUGYxMDRWamhNS3JyZ0dCT1RROGZNbUJkNWtpOHBQWmR1YzVXVWtBOTNwejZNcU1LNVhjRF90MkQwZmwtOTdudVVvcXo2U0p0UWZjcDhrQmh6SDU0cW5XZGEyTkNuaTFiVldibERvdDlzT3ZZaXdjOGJvZkE?oc=5",
-   "data": "2026-11-17T05:00:00-03:00",
-   "encontrado_em": "2026-11-30T12:52:37.380869-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Estratégia Concursos",
-   "orgao": "CGU / TCU",
-   "orgaos": [
-    "CGU / TCU"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "cgu",
-   "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte",
-   "favorito": null
-  },
-  {
-   "id": "e689cf85d5aa50cd",
-   "titulo": "Concurso AGU: ENAP vem antes da inscrição? Entenda a regra",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OU2ZndXNMb0RUSllhRkVzTjFScTBLTUY0WDVQNUswM2tpY0JlQW9WTGh4bzl2bVFhVHdOTHNOWGhVOFRLbEJPOG9La0dObHBVUFdmODhqNERLZmt1U29ndWFuc0luaHlQTFBUa3E3RG5fby1hVTU1SzZ3?oc=5",
-   "data": "2026-11-19T05:00:00-03:00",
-   "encontrado_em": "2026-11-30T12:52:37.374715-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Estratégia Carreiras Jurídicas",
-   "orgao": "AGU / PGFN",
-   "orgaos": [
-    "AGU / PGFN"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "agu",
-   "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte",
-   "favorito": null
-  },
-  {
-   "id": "13b749286847d9af",
-   "titulo": "Concurso AGU Advogado ofertará 50 vagas; ENAP instituído!",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tb3hIdmZrVDVuZmpTWEF3YXJtQ1RCQlJDSmNrbmRlTFRWdjRGX1hBTmVueURkamc3bEdmUmVWaWxoRnlNLU1ycktWN1BobVJNOFl5WG5jc0VacnR6OTZzbmlsTTNtRHZkbHlF?oc=5",
-   "data": "2026-11-25T18:00:08-03:00",
-   "encontrado_em": "2026-11-30T12:52:37.368888-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Blog Gran Cursos Online",
-   "orgao": "AGU / PGFN",
-   "orgaos": [
-    "AGU / PGFN"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "agu",
-   "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte",
-   "favorito": null
   }
  ],
  "avisos_recentes": {
@@ -10494,81 +10505,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-15T04:29:02.113595-03:00",
+   "ultima_tentativa": "2026-12-15T08:58:27.908990-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-15T04:29:02.113622-03:00",
-   "itens": 450,
+   "ultimo_ok": "2026-12-15T08:58:27.909018-03:00",
+   "itens": 445,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-15T04:29:03.098787-03:00",
+   "ultima_tentativa": "2026-12-15T08:58:28.828531-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-15T04:29:03.098810-03:00",
+   "ultimo_ok": "2026-12-15T08:58:28.828553-03:00",
    "itens": 392,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-15T04:29:03.184224-03:00",
+   "ultima_tentativa": "2026-12-15T08:58:28.918679-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-15T04:29:03.184243-03:00",
+   "ultimo_ok": "2026-12-15T08:58:28.918695-03:00",
    "itens": 28,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-15T04:29:03.691545-03:00",
+   "ultima_tentativa": "2026-12-15T08:58:29.585455-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-15T04:29:03.691550-03:00",
+   "ultimo_ok": "2026-12-15T08:58:29.585460-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-15T04:29:06.433463-03:00",
+   "ultima_tentativa": "2026-12-15T08:58:32.106782-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-15T04:29:06.433469-03:00",
+   "ultimo_ok": "2026-12-15T08:58:32.106788-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-15T04:29:08.027930-03:00",
+   "ultima_tentativa": "2026-12-15T08:58:34.163568-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-15T04:29:08.027949-03:00",
+   "ultimo_ok": "2026-12-15T08:58:34.163586-03:00",
    "itens": 85,
    "erro": null
   },
   "CEFET-MG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-15T04:29:08.966031-03:00",
+   "ultima_tentativa": "2026-12-15T08:58:35.063444-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-15T04:29:08.966049-03:00",
+   "ultimo_ok": "2026-12-15T08:58:35.063461-03:00",
    "itens": 5,
    "erro": null
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-15T04:29:09.967363-03:00",
+   "ultima_tentativa": "2026-12-15T08:58:36.272485-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-15T04:29:09.967381-03:00",
+   "ultimo_ok": "2026-12-15T08:58:36.272500-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-15T04:29:11.769887-03:00",
+   "ultima_tentativa": "2026-12-15T08:58:37.299501-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-15T04:29:11.769907-03:00",
+   "ultimo_ok": "2026-12-15T08:58:37.299519-03:00",
    "itens": 15,
    "erro": null
   },
@@ -10578,16 +10589,16 @@
  },
  "ultimo_resumo_semanal": "2026-12-14T02:36:12.363314-03:00",
  "semana": {
-  "verificacoes": 2,
+  "verificacoes": 3,
   "novidades": 1
  },
  "ultima_execucao": {
-  "quando": "2026-12-15T04:29:12.953720-03:00",
+  "quando": "2026-12-15T08:58:37.301163-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
-  "notificados": 1,
-  "duracao_s": 23
+  "notificados": 0,
+  "duracao_s": 22
  }
 }

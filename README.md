@@ -14,7 +14,7 @@ mesmo sem créditos.
 ## Últimos concursos encontrados
 
 <!-- LISTA:INICIO -->
-**Última verificação:** 15/12/2026 às 04:29 · fontes OK: 9/9
+**Última verificação:** 15/12/2026 às 08:58 · fontes OK: 9/9
 
 _Favoritos primeiro, depois abertos e previstos; BH antes do resto; até 2 notícias por órgão. Lista completa no painel._
 
@@ -43,13 +43,13 @@ _Favoritos primeiro, depois abertos e previstos; BH antes do resto; até 2 notí
 | 🟢 | Correios | [Correios abre concurso para Atendente Comercial](https://news.google.com/rss/articles/CBMicEFVX3lxTE15SmFCUm14MFVKaFNUOU5tdURRQ0dOLWZ0S0tlV2xNb3o0MnJORDBJak9FMTFhNE1TX1lhWFVYYV9RaFdETGNtWF9uN1ZMU3F3dHNKN3QtU0I5TnZuT0x5OERFeTlUQTBPMlRDYW1Ybzk?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 04/12 |
 | 🟢 | CGU / TCU | [Concurso CGU: edital publicado com 60 vagas](https://news.google.com/rss/articles/CBMic0FVX3lxTE5EYlFlaWR3RVZncVV5RWVlRWg4VG55eVJJZFk1NGpGU19QM2JscUxidUJZRURsZVZBd3djazE0TmlXLUFQdWRqMHhqU2JwaTRzZ1BlbGplT2xod3k4V3drdlltY2hHNUZBbVNfRWxMQ0M0ZkU?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 04/12 |
 | 🟢 | IBGE | [Concurso IBGE 2026 inscrições abertas, veja o passo a passo](https://news.google.com/rss/articles/CBMijwFBVV95cUxNTExUQVRIU0x3dWJ1TkNjVkNwSnFSMXdWbkV1dzhQc3YySXI5QlVQd2N2X29aSmd3UFVnNmhrcVVuVXRBRE53N3hVWjBDeWpuWnl3MUNweGZvQ1FkUng2WGRuQm5zdUtQVnVxWFZCV3ZueTZQMnlfM3NZTER6TWR0VFJlYlJxYlRvWjUzdDJkMA?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 04/12 |
+| 🟡 | Ministérios (federal) | [Concurso ANP: 158 vagas solicitadas ao MGI. Confira!](https://blog.grancursosonline.com.br/concurso-anp/) | 🇧🇷 Nacional (pode ter vaga em BH) | 15/12 |
 | 🟡 | Ministérios (federal) | [Concurso UFERSA: 190 novos cargos são anunciados](https://blog.grancursosonline.com.br/concurso-ufersa-190-novos-cargos/) | 🇧🇷 Nacional (pode ter vaga em BH) | 15/12 |
 | 🟡 | Receita Federal | [Receita Federal: banca contratada, vagas e cargos definidos](https://news.google.com/rss/articles/CBMigwFBVV95cUxOeWJETmJsTnVlR2NDMU5Bem5fRWZ6QVAxVVdSUjN6UGNyc1RpcWN3QzdhcWZzY2dZeGxRd2NVNElEZ0lBZVcyUlVyb2lfU00tMHhLVi1vX1JGaktFZHFldmVOazlubnFZeTMwSlhyWFpRRTloUDFpaXpNREVZOUFRLWJTcw?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 15/12 |
 | 🟡 | Receita Federal | [Concurso Receita Federal: banca contratada](https://news.google.com/rss/articles/CBMic0FVX3lxTE1oTnpzaU5DZEs3My1tdDBQdmR2d0NZOHVvREpMREVweWhjUVJiOGN4TzNPZXZGSTRtNy1jcjZBTDZ0ZWlQTFRlMWNhTE9DTHAyNUJtbnI2WlQxS3o4Vl9LOGVLcWwweXNUSEhVS1cwZnJEMXM?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 15/12 |
 | 🟡 | Agências reguladoras | [Concurso ANEEL 2027: solicitadas 165 vagas para novo edital](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Kalk3WW9VZTh2LVFCdUpvVWVjS1RLd0NqU3RhN2NoNTh4SFB3SmJwNVdlWFNQS2N2UzE4YUZaX3hfUFNVVWRscGpWTUlPbk9QcUdmYUpkM2JLTFFwUXZLRkdvdlFqQdIBa0FVX3lxTE00b3lFZzE4NHZBeHhHcUUwVGpiRnR4Z2JGcldHQm00OUFzWmQyU2djTGhZSXN4aVoyd291Q3NmbFd2MXUtaE5oWGRCM1NUdENFNUE1MUx2SDJua3JMeENwOThGOTNnMkkyVmJv?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 15/12 |
 | 🟡 | PRF | [Concurso PRF: Esther Dweck prevê novo edital para 2027](https://news.google.com/rss/articles/CBMigAFBVV95cUxNdWJtbkpHTkVEV0EzcjNIbk5EcEd6eVZtLWlkVDB5c2NLY3hFd2FPd0M3X1JBWUlNaHFyYTYtREN5amJueGZua1NmbUplcFlMWXgwSEFkNkJTdEU5NVBmSHc4eUU5cEZoeGF6cXY1aU83RWhvUFB4TW1obmJ3OFVHQtIBhgFBVV95cUxNZms0WndfclIwX1Z4U0xHeW43d1F0M29nLWZYRUVzNzUzZFFkb1BST3Y4R1JsbkFDdkplSFZSaEczZWZxMzdmc3FYemhET3lubWRQSGxPVmZrc2VsWElTeGVSN2ozb3hwbV9wR3FibExHUk9uVGx1eXM4MUtkd1lYQ1BNaEZCZw?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 12/12 |
 | 🟡 | INSS | [Concurso INSS: ministra do MGI prevê novo edital em 2027](https://news.google.com/rss/articles/CBMif0FVX3lxTE9VUFI2ZFlKaV9GVXhXLW0zanF1dTdHcC1CM0xHQU14M0FIMGg2V3RGVW4tcENxUU1Yb2t4TnJiXzhsMmxERENwRzdWYUxGek9XbUdhb01JQ1BUYjBHbnRwUWQwZ1BhVEo0ZVJZcm1pSVJ1SFh2WUp6VkRsX19la3PSAYQBQVVfeXFMT09fcE9PRHRmT0M3LS1Hd3dyVFR0dnFaM1pDYjB1TXgtNDBpWGZEWFJ6MHAxMnRabnBNTzJieXB6T3Atb1FCS0lsM2tQMUh4U1EyaUduNVNRalQ4ajVLX3FmazJzcG45Yjd1UVZyTF9fNGI2bUpuSDVuMU1sMDhYOG1pSWhf?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 12/12 |
-| 🟡 | Pesquisa federal (Embrapa, Fiocruz, CDTN...) | [Concurso Fundacentro: órgão define prazo para novo pedido em 2027](https://blog.grancursosonline.com.br/concurso-fundacentro/) | 🇧🇷 Nacional (pode ter vaga em BH) | 12/12 |
 
 🟢 edital/inscrições · 🟡 previsto/autorizado · ⭐ favorito · 🎯 sua área
 <!-- LISTA:FIM -->
