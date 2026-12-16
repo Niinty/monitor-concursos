@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 47,
+ "execucoes": 48,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -1292,9 +1292,61 @@
   "77120fadaffcc41c": "2026-12-16T04:21:25.432012-03:00",
   "87349a69568ca988": "2026-12-16T04:21:25.432012-03:00",
   "e87a1c926243a44f": "2026-12-16T04:21:25.440941-03:00",
-  "53aede4747a46940": "2026-12-16T04:21:25.440941-03:00"
+  "53aede4747a46940": "2026-12-16T04:21:25.440941-03:00",
+  "7558fb052e82d131": "2026-12-16T06:29:16.576321-03:00",
+  "af2a854d973d13b2": "2026-12-16T06:29:16.576321-03:00",
+  "1f1690266c36361b": "2026-12-16T06:29:16.578419-03:00",
+  "d0801ad9a6b2ee3f": "2026-12-16T06:29:16.578419-03:00",
+  "ce1a99319c919f2e": "2026-12-16T06:29:16.581975-03:00",
+  "326970360e4f016f": "2026-12-16T06:29:16.581975-03:00"
  },
  "historico": [
+  {
+   "id": "1f1690266c36361b",
+   "titulo": "Concurso PF: Medida Provisória cria 600 cargos",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaHR1YzVQSDk1YUg5OTlIV041MVdkMm5sb3BvaTZ4a2w2UlU3ekh5Q2NGbGRzeFExT2JfZUNfcmUwQWJYLWM4ZVdFRmF0MHJMZHJleFFsTDZrNjlLS0dpaERuTmR1em9ZTmFXc3otWHNxRk5oenlWMDRIMS0teWt4bWpCQzZxZ29zWEl6UTJGQklBak9jUnFCZkN1REpFTHhkamc?oc=5",
+   "data": "2026-12-04T05:00:00-03:00",
+   "encontrado_em": "2026-12-16T06:29:16.576431-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Concursos no Brasil",
+   "orgao": "Polícia Federal",
+   "orgaos": [
+    "Polícia Federal"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "7558fb052e82d131",
+   "titulo": "Concurso PRF: quadro de policiais terá 1.000 novos cargos",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS1RfN2d5SE5RWmd4WUdzNGppUEdZd0oyZVJqZ2dUTFZLSzdJajYyR2pSaEtRWlI2ajhYa1NlYlh4dDh0c1o3NmV4bGhlRTl4NGJqN1ZCNEtZQTNwLWYyUl9kZXNtNlo1QjM4ZHZYaEQydHpQYTEweC1IRC1oRUlIQkJkNlJkclVKbkNfb2JKTmNsT0szRnRyMlJCU1FmWXlaRG1qdnlNRnFmRUM1?oc=5",
+   "data": "2026-12-04T05:00:00-03:00",
+   "encontrado_em": "2026-12-16T06:29:16.574083-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Concursos no Brasil",
+   "orgao": "PRF",
+   "orgaos": [
+    "PRF"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "e87a1c926243a44f",
    "titulo": "Concurso PGFN: Cebraspe é a banca; 50 vagas!",
@@ -10469,52 +10521,6 @@
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte",
    "favorito": null
-  },
-  {
-   "id": "b6c59efba8a7cc75",
-   "titulo": "Ministério da Saúde",
-   "resumo": "Ministério da Saúde 300 vagas até R$ 10.354,29 Vários Cargos Superior 14/12/2026 apostila específica",
-   "url": "https://www.pciconcursos.com.br/noticias/saa-ms-abre-processo-seletivo-com-salarios-de-ate-10354",
-   "data": null,
-   "encontrado_em": "2026-11-30T12:52:38.124372-03:00",
-   "fonte": "PCI Concursos — Nacional",
-   "tipo_fonte": "pagina",
-   "veiculo": "",
-   "orgao": "Ministérios (federal)",
-   "orgaos": [
-    "Ministérios (federal)"
-   ],
-   "local": "nacional",
-   "fase": "aberto",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "ministerio da saude",
-   "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte",
-   "favorito": null
-  },
-  {
-   "id": "5eba3f17643d0bba",
-   "titulo": "IBGE - Fundação Instituto Brasileiro de Geografia e Estatística",
-   "resumo": "IBGE - Fundação Instituto Brasileiro de Geografia e Estatística 27279 vagas até R$ 4.370,00 Recenseador Fundamental Prorrogado até 30/11/2026 apostila específica",
-   "url": "https://www.pciconcursos.com.br/noticias/ibge-abre-processo-seletivo-com-27279-vagas-para-recenseador",
-   "data": null,
-   "encontrado_em": "2026-11-30T12:52:38.117143-03:00",
-   "fonte": "PCI Concursos — Nacional",
-   "tipo_fonte": "pagina",
-   "veiculo": "",
-   "orgao": "IBGE",
-   "orgaos": [
-    "IBGE"
-   ],
-   "local": "nacional",
-   "fase": "aberto",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte",
-   "favorito": null
   }
  ],
  "avisos_recentes": {
@@ -10546,81 +10552,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-16T04:21:25.391543-03:00",
+   "ultima_tentativa": "2026-12-16T06:29:16.556299-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-16T04:21:25.391569-03:00",
-   "itens": 464,
+   "ultimo_ok": "2026-12-16T06:29:16.556326-03:00",
+   "itens": 454,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-16T04:21:26.132509-03:00",
+   "ultima_tentativa": "2026-12-16T06:29:17.235962-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-16T04:21:26.132525-03:00",
+   "ultimo_ok": "2026-12-16T06:29:17.235978-03:00",
    "itens": 404,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-16T04:21:26.190532-03:00",
+   "ultima_tentativa": "2026-12-16T06:29:17.298594-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-16T04:21:26.190546-03:00",
+   "ultimo_ok": "2026-12-16T06:29:17.298603-03:00",
    "itens": 25,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-16T04:21:26.537429-03:00",
+   "ultima_tentativa": "2026-12-16T06:29:17.742848-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-16T04:21:26.537435-03:00",
+   "ultimo_ok": "2026-12-16T06:29:17.742852-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-16T04:21:29.174100-03:00",
+   "ultima_tentativa": "2026-12-16T06:29:20.486142-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-16T04:21:29.174106-03:00",
+   "ultimo_ok": "2026-12-16T06:29:20.486146-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-16T04:21:30.855543-03:00",
+   "ultima_tentativa": "2026-12-16T06:29:22.385307-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-16T04:21:30.855558-03:00",
+   "ultimo_ok": "2026-12-16T06:29:22.385323-03:00",
    "itens": 85,
    "erro": null
   },
   "CEFET-MG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-16T04:21:31.688332-03:00",
+   "ultima_tentativa": "2026-12-16T06:29:23.359180-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-16T04:21:31.688346-03:00",
+   "ultimo_ok": "2026-12-16T06:29:23.359194-03:00",
    "itens": 5,
    "erro": null
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-16T04:21:32.613313-03:00",
+   "ultima_tentativa": "2026-12-16T06:29:24.499049-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-16T04:21:32.613326-03:00",
+   "ultimo_ok": "2026-12-16T06:29:24.499063-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-16T04:21:33.640978-03:00",
+   "ultima_tentativa": "2026-12-16T06:29:25.517640-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-16T04:21:33.640994-03:00",
+   "ultimo_ok": "2026-12-16T06:29:25.517657-03:00",
    "itens": 15,
    "erro": null
   },
@@ -10630,11 +10636,11 @@
  },
  "ultimo_resumo_semanal": "2026-12-14T02:36:12.363314-03:00",
  "semana": {
-  "verificacoes": 6,
+  "verificacoes": 7,
   "novidades": 3
  },
  "ultima_execucao": {
-  "quando": "2026-12-16T04:21:33.643671-03:00",
+  "quando": "2026-12-16T06:29:25.519638-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
