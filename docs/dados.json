@@ -1,15 +1,15 @@
 {
  "versao": "1.0",
- "gerado_em": "2026-12-16T01:42:07.721217-03:00",
- "execucoes": 46,
+ "gerado_em": "2026-12-16T04:21:33.663743-03:00",
+ "execucoes": 47,
  "ultima_execucao": {
-  "quando": "2026-12-16T01:42:07.700677-03:00",
+  "quando": "2026-12-16T04:21:33.643671-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
   "notificados": 0,
-  "duracao_s": 24
+  "duracao_s": 21
  },
  "fontes": [
   {
@@ -25,16 +25,16 @@
    "nome": "Google Notícias",
    "tipo": "google_news",
    "status": "ok",
-   "ultimo_ok": "2026-12-16T01:41:56.910726-03:00",
+   "ultimo_ok": "2026-12-16T04:21:25.391569-03:00",
    "erro": null,
-   "itens": 459,
+   "itens": 464,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Sudeste (MG)",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-16T01:41:58.150530-03:00",
+   "ultimo_ok": "2026-12-16T04:21:26.132525-03:00",
    "erro": null,
    "itens": 404,
    "falhas_seguidas": 0
@@ -43,7 +43,7 @@
    "nome": "PCI Concursos — Nacional",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-16T01:41:58.271672-03:00",
+   "ultimo_ok": "2026-12-16T04:21:26.190546-03:00",
    "erro": null,
    "itens": 25,
    "falhas_seguidas": 0
@@ -52,7 +52,7 @@
    "nome": "Estratégia Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-16T01:41:58.666257-03:00",
+   "ultimo_ok": "2026-12-16T04:21:26.537435-03:00",
    "erro": null,
    "itens": 10,
    "falhas_seguidas": 0
@@ -61,7 +61,7 @@
    "nome": "Gran Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-16T01:42:01.867297-03:00",
+   "ultimo_ok": "2026-12-16T04:21:29.174106-03:00",
    "erro": null,
    "itens": 30,
    "falhas_seguidas": 0
@@ -70,7 +70,7 @@
    "nome": "UFMG — página de concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-16T01:42:04.167113-03:00",
+   "ultimo_ok": "2026-12-16T04:21:30.855558-03:00",
    "erro": null,
    "itens": 85,
    "falhas_seguidas": 0
@@ -79,7 +79,7 @@
    "nome": "CEFET-MG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-16T01:42:05.125574-03:00",
+   "ultimo_ok": "2026-12-16T04:21:31.688346-03:00",
    "erro": null,
    "itens": 5,
    "falhas_seguidas": 0
@@ -88,7 +88,7 @@
    "nome": "IFMG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-16T01:42:06.412535-03:00",
+   "ultimo_ok": "2026-12-16T04:21:32.613326-03:00",
    "erro": null,
    "itens": 6,
    "falhas_seguidas": 0
@@ -97,7 +97,7 @@
    "nome": "TRT-3 — concursos de servidores",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-16T01:42:07.698087-03:00",
+   "ultimo_ok": "2026-12-16T04:21:33.640994-03:00",
    "erro": null,
    "itens": 15,
    "falhas_seguidas": 0
@@ -113,6 +113,40 @@
   }
  ],
  "itens": [
+  {
+   "id": "e87a1c926243a44f",
+   "titulo": "Concurso PGFN: Cebraspe é a banca; 50 vagas!",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tTWEzU3Q2Sm82bnhjNDJWUWtLYTRUYm1mS1pFYmlEYm9uUmNuOGJpSmNMbU1WWV9mN1RsbjF5ek01TFQxSUF4THAzR2FzMUI5bXpHbTBYV2Q5aWxpRWF3?oc=5",
+   "data": "2026-12-03T05:00:00-03:00",
+   "encontrado_em": "2026-12-16T04:21:25.437751-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Magistrar",
+   "orgao": "AGU / PGFN",
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "13f75e8d1821541d",
+   "titulo": "Processo seletivo Ministério da Saúde: inscrições até 21/12",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM3hxSFB2OWdvYjFReTBjQ3l0VXJJYVRPVnhROEt5bjduUnE0XzdWOUIxT3JCeFBiTWIxMjlrdnc4WFVqUGRud3ZOd0hqdkJ0X0dqRlB5X0RQTnFPWWVKeVcxOGl0X2dkQktrQmJ0Y0RwNldNZTZaQXZFd0Q2NzlZdHZfOFlfWjRSbjE2ZzdOS3VSendzS2I4NXVHMlRIb3M?oc=5",
+   "data": "2026-12-10T11:14:46-03:00",
+   "encontrado_em": "2026-12-16T04:21:25.396236-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Nova Concursos",
+   "orgao": "Ministérios (federal)",
+   "local": "nacional",
+   "fase": "aberto",
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "notícia não é de agora"
+  },
   {
    "id": "28a20e71a25253db",
    "titulo": "Concurso ANPD 2026: edital sai até 23 de dezembro!",
@@ -5174,40 +5208,6 @@
    "orgao": "CGU / TCU",
    "local": "nacional",
    "fase": null,
-   "minha_area": false,
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "1ea8e667b4f2d514",
-   "titulo": "Concurso CVM: 119 vagas solicitadas para Agente Executivo",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAxOVZvUDlQai13N2VfbFM4UExBNzUzb2dpekNtUnRpVFN5V1hNdm16TlBLTFRkUE5wR1VXb3JEZUV5OUhYakRkWWFNR0hGY0x2ZlhsWlpPWXRxQVdDWWk2ci1MUdIBaEFVX3lxTFBqeGtaN1IyblM4dE44OExEYi1QcVVRN0hBMlo0M0VwanN3MU9ReEpPM01BaXF4MW1jSjBiaXhtc0tEUHNnZ0YxQzJad0FiZHVadGEtTHVqcjJybnNJTW1nZkQ4V3VjMlIy?oc=5",
-   "data": "2026-11-28T05:27:00-03:00",
-   "encontrado_em": "2026-12-02T13:45:01.640909-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "Estratégia Concursos",
-   "orgao": "Agências reguladoras",
-   "local": "nacional",
-   "fase": "previsto",
-   "minha_area": false,
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "963a4247083099d4",
-   "titulo": "Concurso SUSEP: novo edital solicitado para nível médio!",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zOHRzSEdKUXZ5RXp6RnJteHdlVV9qNmdSemhwTDYyMFIwZFppOTlLc3IyWi1fZkJGVGc1ZlRsUm9CbGR2UEdqQ0FSQkpxcWZ0clN6QlJOX3dLSlBXd2lra2x0NEV4d9IBa0FVX3lxTE0zc0hFSmhtUjFxR2V6ZzdsMTktWDdVb3hTQURQb0N3M3RRV1pvYmdEV2IzX2hwRHJVQTFJV092Q0lreDQtZFRxZ3IwaHZKbGkxYkMyN1JUYnJQeGFNZWFwQWlLaFNGd0FXZHM0?oc=5",
-   "data": "2026-11-28T05:21:00-03:00",
-   "encontrado_em": "2026-12-02T13:45:01.637590-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "Estratégia Concursos",
-   "orgao": "Agências reguladoras",
-   "local": "nacional",
-   "fase": "previsto",
    "minha_area": false,
    "favorito": null,
    "notificado": false,

@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 46,
+ "execucoes": 47,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -1286,9 +1286,61 @@
   "bff06b7aca5d782b": "2026-12-16T01:41:56.984280-03:00",
   "6481289387f4de54": "2026-12-16T01:41:56.984280-03:00",
   "28a20e71a25253db": "2026-12-16T01:42:01.876835-03:00",
-  "d0614faec2950b96": "2026-12-16T01:42:01.876835-03:00"
+  "d0614faec2950b96": "2026-12-16T01:42:01.876835-03:00",
+  "13f75e8d1821541d": "2026-12-16T04:21:25.399659-03:00",
+  "6dc38859f4f16965": "2026-12-16T04:21:25.399659-03:00",
+  "77120fadaffcc41c": "2026-12-16T04:21:25.432012-03:00",
+  "87349a69568ca988": "2026-12-16T04:21:25.432012-03:00",
+  "e87a1c926243a44f": "2026-12-16T04:21:25.440941-03:00",
+  "53aede4747a46940": "2026-12-16T04:21:25.440941-03:00"
  },
  "historico": [
+  {
+   "id": "e87a1c926243a44f",
+   "titulo": "Concurso PGFN: Cebraspe é a banca; 50 vagas!",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tTWEzU3Q2Sm82bnhjNDJWUWtLYTRUYm1mS1pFYmlEYm9uUmNuOGJpSmNMbU1WWV9mN1RsbjF5ek01TFQxSUF4THAzR2FzMUI5bXpHbTBYV2Q5aWxpRWF3?oc=5",
+   "data": "2026-12-03T05:00:00-03:00",
+   "encontrado_em": "2026-12-16T04:21:25.437751-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Magistrar",
+   "orgao": "AGU / PGFN",
+   "orgaos": [
+    "AGU / PGFN"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "pgfn",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "13f75e8d1821541d",
+   "titulo": "Processo seletivo Ministério da Saúde: inscrições até 21/12",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM3hxSFB2OWdvYjFReTBjQ3l0VXJJYVRPVnhROEt5bjduUnE0XzdWOUIxT3JCeFBiTWIxMjlrdnc4WFVqUGRud3ZOd0hqdkJ0X0dqRlB5X0RQTnFPWWVKeVcxOGl0X2dkQktrQmJ0Y0RwNldNZTZaQXZFd0Q2NzlZdHZfOFlfWjRSbjE2ZzdOS3VSendzS2I4NXVHMlRIb3M?oc=5",
+   "data": "2026-12-10T11:14:46-03:00",
+   "encontrado_em": "2026-12-16T04:21:25.396236-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Nova Concursos",
+   "orgao": "Ministérios (federal)",
+   "orgaos": [
+    "Ministérios (federal)"
+   ],
+   "local": "nacional",
+   "fase": "aberto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "ministerio da saude",
+   "favorito": null,
+   "notificado": false,
+   "obs": "notícia não é de agora"
+  },
   {
    "id": "28a20e71a25253db",
    "titulo": "Concurso ANPD 2026: edital sai até 23 de dezembro!",
@@ -10463,52 +10515,6 @@
    "notificado": false,
    "obs": "encontrado na 1ª verificação desta fonte",
    "favorito": null
-  },
-  {
-   "id": "eabf47d75c29c698",
-   "titulo": "Novo edital do Concurso TCU pode reservar vagas exclusivas para mulheres",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NWFp3V211QzBlWWlDM3JfZWJ3TlRNY0lyOXRac1JXakNHbk1XeExyU0UyZ3U4UDVaWmdLby0zWFVXck9ncFE0VTF6MkVuYjdrTVZ1TmI5UHBia1llY0JkSWNvbEthUkFDcm9ieTZZWUJ5VldC?oc=5",
-   "data": "2026-11-19T17:13:21-03:00",
-   "encontrado_em": "2026-11-30T12:52:37.498747-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Imprensa 24h",
-   "orgao": "CGU / TCU",
-   "orgaos": [
-    "CGU / TCU"
-   ],
-   "local": "nacional",
-   "fase": "previsto",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "tcu",
-   "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte",
-   "favorito": null
-  },
-  {
-   "id": "cb8271c93a364ad2",
-   "titulo": "Concurso AGU: escolha da banca avança para edital com 170 vagas e salários de até R$ 35,4 mil",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU19FeHRBeUFsTE0tYVI3MUE0eER4cEVzUFhiUFhmT1hQNVhHbkVpS2RlaDRxV0UzWTRPRG9sNGZkOUhtUVB1Ni1ueFBDR3pyNDBZeFMzY1pacE1aMG9KTEFRMjBna01PZ01BZmVlYkZaNjFkaGJhU3VUWUZMR3pRNXNpaUMtOHgxNkpaSTFpNWY5anhCZjlBT3BsakVSMnpXbmtJSXN3QWY4S2lGUlFNYnlXTllIUDMtVWc?oc=5",
-   "data": "2026-11-27T13:54:00-03:00",
-   "encontrado_em": "2026-11-30T12:52:37.486950-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Portal de Prefeitura",
-   "orgao": "AGU / PGFN",
-   "orgaos": [
-    "AGU / PGFN"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "agu",
-   "notificado": false,
-   "obs": "encontrado na 1ª verificação desta fonte",
-   "favorito": null
   }
  ],
  "avisos_recentes": {
@@ -10540,81 +10546,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-16T01:41:56.910702-03:00",
+   "ultima_tentativa": "2026-12-16T04:21:25.391543-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-16T01:41:56.910726-03:00",
-   "itens": 459,
+   "ultimo_ok": "2026-12-16T04:21:25.391569-03:00",
+   "itens": 464,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-16T01:41:58.150513-03:00",
+   "ultima_tentativa": "2026-12-16T04:21:26.132509-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-16T01:41:58.150530-03:00",
+   "ultimo_ok": "2026-12-16T04:21:26.132525-03:00",
    "itens": 404,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-16T01:41:58.271660-03:00",
+   "ultima_tentativa": "2026-12-16T04:21:26.190532-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-16T01:41:58.271672-03:00",
+   "ultimo_ok": "2026-12-16T04:21:26.190546-03:00",
    "itens": 25,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-16T01:41:58.666251-03:00",
+   "ultima_tentativa": "2026-12-16T04:21:26.537429-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-16T01:41:58.666257-03:00",
+   "ultimo_ok": "2026-12-16T04:21:26.537435-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-16T01:42:01.867291-03:00",
+   "ultima_tentativa": "2026-12-16T04:21:29.174100-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-16T01:42:01.867297-03:00",
+   "ultimo_ok": "2026-12-16T04:21:29.174106-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-16T01:42:04.167099-03:00",
+   "ultima_tentativa": "2026-12-16T04:21:30.855543-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-16T01:42:04.167113-03:00",
+   "ultimo_ok": "2026-12-16T04:21:30.855558-03:00",
    "itens": 85,
    "erro": null
   },
   "CEFET-MG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-16T01:42:05.125560-03:00",
+   "ultima_tentativa": "2026-12-16T04:21:31.688332-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-16T01:42:05.125574-03:00",
+   "ultimo_ok": "2026-12-16T04:21:31.688346-03:00",
    "itens": 5,
    "erro": null
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-16T01:42:06.412523-03:00",
+   "ultima_tentativa": "2026-12-16T04:21:32.613313-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-16T01:42:06.412535-03:00",
+   "ultimo_ok": "2026-12-16T04:21:32.613326-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-16T01:42:07.698072-03:00",
+   "ultima_tentativa": "2026-12-16T04:21:33.640978-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-16T01:42:07.698087-03:00",
+   "ultimo_ok": "2026-12-16T04:21:33.640994-03:00",
    "itens": 15,
    "erro": null
   },
@@ -10624,16 +10630,16 @@
  },
  "ultimo_resumo_semanal": "2026-12-14T02:36:12.363314-03:00",
  "semana": {
-  "verificacoes": 5,
+  "verificacoes": 6,
   "novidades": 3
  },
  "ultima_execucao": {
-  "quando": "2026-12-16T01:42:07.700677-03:00",
+  "quando": "2026-12-16T04:21:33.643671-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
   "notificados": 0,
-  "duracao_s": 24
+  "duracao_s": 21
  }
 }
