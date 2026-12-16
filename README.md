@@ -14,7 +14,7 @@ mesmo sem créditos.
 ## Últimos concursos encontrados
 
 <!-- LISTA:INICIO -->
-**Última verificação:** 16/12/2026 às 06:29 · fontes OK: 9/9
+**Última verificação:** 16/12/2026 às 16:50 · fontes OK: 9/9
 
 _Favoritos primeiro, depois abertos e previstos; BH antes do resto; até 2 notícias por órgão. Lista completa no painel._
 
@@ -33,6 +33,7 @@ _Favoritos primeiro, depois abertos e previstos; BH antes do resto; até 2 notí
 | 🟢 | Conselho profissional (autarquia federal) | [Conselho Regional de Farmácia em Minas Gerais abre concurso público com salários de até R$ 8,8 mil](https://news.google.com/rss/articles/CBMibkFVX3lxTFBkN1AyWUZBM3pQTlp3S0ctREN1NnZ3bXIwNUI4M0t2VjV5dE5Qai1idUpHNkV1TWNma3YwMEZfYTFTRTQzRFdEM0ZOeE0zeEZ1eTBlVmRGQlFiczRmY2ZYUUJuYXRrOHVYTUhzcmFR?oc=5) | 📍 MG (confira a lotação) | 02/12 |
 | 🟢 | Conselho profissional (autarquia federal) | [Concurso CRF MG: 6 vagas e 204 em CR, até R$ 8,8 mil; inscrição até 21/12](https://news.google.com/rss/articles/CBMizAFBVV95cUxQYlNsNXEtYl8zdVVSQzlXcVRZdGR4SWNObk5COUVxMkRheXdUajhLS29NajVqX0p5a3ZUdnNqVmF1NkJNWkFKOENZMW5SMGVHUGgzclVpOGJ0MWtCRTJXUEJWS2pZS3ZNdGhLWlNSQTk0T3NIemZ3VElRV1NjNmpWWnRDTHBucTFTMmJ2WTRKdlhQc2NDREgxMVdWZ1Fla1MxU3NQWDMyamFIZXBFaEs1RUhBYkpNZXRXVkFYNWEwN2l4NHF6LTBGR2pPTkQ?oc=5) | 📍 MG (confira a lotação) | 01/12 |
 | 🟢 | 🎯 Marinha | [De psicologia à informática: Marinha abre 18 vagas em Ladário](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMXhjNldPUGg2VUN6NE93S0luOTQzOVlmc3p3MFlHblJRY1plMk42OFVMQ1hlUlZkMEZTcGVtT3dPemRpSUx4aDlQc3FGdVRnRzVZMHYyLW9QVkVWcGxsdnBydC1IbnlDS0lhaHo3Q2NnTmhlWUlyR05XTTNQSGRWbkYzSUM4TVlFUTNmRkM2QklNdjE1amlZVlc0WUNhSElVM2RteFg0X0R6Rnk0YlE?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 12/12 |
+| 🟢 | Banco do Brasil | [Concurso Banco do Brasil: saiba tudo sobre o edital!](https://blog.grancursosonline.com.br/concurso-banco-do-brasil/) | 🇧🇷 Nacional (pode ter vaga em BH) | 16/12 |
 | 🟢 | Ministérios (federal) | [Processo seletivo Ministério da Saúde: inscrições até 21/12](https://news.google.com/rss/articles/CBMinwFBVV95cUxNM3hxSFB2OWdvYjFReTBjQ3l0VXJJYVRPVnhROEt5bjduUnE0XzdWOUIxT3JCeFBiTWIxMjlrdnc4WFVqUGRud3ZOd0hqdkJ0X0dqRlB5X0RQTnFPWWVKeVcxOGl0X2dkQktrQmJ0Y0RwNldNZTZaQXZFd0Q2NzlZdHZfOFlfWjRSbjE2ZzdOS3VSendzS2I4NXVHMlRIb3M?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 16/12 |
 | 🟢 | Aeronáutica / CIAAR (Lagoa Santa) | [Concurso Aeronáutica: edital publicado com 173 vagas para EAGS](https://news.google.com/rss/articles/CBMioAFBVV95cUxON1ZzNXo5Ymx5M1FaYzZUQVp0TllQcm1xajFFUWUyMUsySTRVRzE5MXNheDlXNzVUdE5uUl8ySFRja0haQUZjeGNaSTFHT3pkQnY3VjJOR3AyR0pXTHJrQnlmeGZQWXR1SFB4WnZmdm1GVW00bDdVWXdJVU5od0VwT0ZNZWlLQXdhNXZuRmV0RHFoOXcwYktKdG91S1NmMlVN?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 16/12 |
 | 🟢 | Caixa Econômica Federal | [Quando sai o edital do concurso Caixa 2026?](https://news.google.com/rss/articles/CBMifkFVX3lxTE8xLW9ZaENSc2ZHcjQtZ0trOEw2NUdCbTE0dnJmWWVSbzlxVDB1WlpBejdhYkRrTHJ6YTI5cTFuazZiTmQyNFI1QlJ5R2o1dzhJS3RvazA4ZHZHYlR4SHhjNmpsd2EyWGpDU1hrcnpfSDNwWkpiXzdrb2VGR3EzZw?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 16/12 |
@@ -47,9 +48,8 @@ _Favoritos primeiro, depois abertos e previstos; BH antes do resto; até 2 notí
 | 🟢 | CGU / TCU | [Concurso CGU: edital publicado com 60 vagas](https://news.google.com/rss/articles/CBMic0FVX3lxTE5EYlFlaWR3RVZncVV5RWVlRWg4VG55eVJJZFk1NGpGU19QM2JscUxidUJZRURsZVZBd3djazE0TmlXLUFQdWRqMHhqU2JwaTRzZ1BlbGplT2xod3k4V3drdlltY2hHNUZBbVNfRWxMQ0M0ZkU?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 04/12 |
 | 🟢 | IBGE | [Concurso IBGE 2026 inscrições abertas, veja o passo a passo](https://news.google.com/rss/articles/CBMijwFBVV95cUxNTExUQVRIU0x3dWJ1TkNjVkNwSnFSMXdWbkV1dzhQc3YySXI5QlVQd2N2X29aSmd3UFVnNmhrcVVuVXRBRE53N3hVWjBDeWpuWnl3MUNweGZvQ1FkUng2WGRuQm5zdUtQVnVxWFZCV3ZueTZQMnlfM3NZTER6TWR0VFJlYlJxYlRvWjUzdDJkMA?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 04/12 |
 | 🟡 | 🎯 Ministérios (federal) | [Concurso ANPD 2026: edital sai até 23 de dezembro!](https://blog.grancursosonline.com.br/concurso-anpd-edital-ate-23-de-dezembro/) | 🇧🇷 Nacional (pode ter vaga em BH) | 16/12 |
-| 🟡 | AGU / PGFN | [Concurso AGU Unificado: editais serão divulgados em breve!](https://news.google.com/rss/articles/CBMiigFBVV95cUxOaXVlWkY5dmhCRE13NDRyTEJKcVlqcGU0ZEpIa1JJZW9wS05hSlpkMHlHbnM4N0xDX2FnVmJMMm5vRWlQaHN2SkhrY1RkTlZnRnYyM2xBQi1qZHBQSWk3N3pWaG5JMml4LXRWU0NVQXA0OUVNcXVZejB6am9vMzJHdVZrOEVfQ0trYXc?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 15/12 |
-| 🟡 | Ministérios (federal) | [Concurso ANP: 158 vagas solicitadas ao MGI. Confira!](https://blog.grancursosonline.com.br/concurso-anp/) | 🇧🇷 Nacional (pode ter vaga em BH) | 15/12 |
-| 🟡 | Ministérios (federal) | [Concurso UFERSA: 190 novos cargos são anunciados](https://blog.grancursosonline.com.br/concurso-ufersa-190-novos-cargos/) | 🇧🇷 Nacional (pode ter vaga em BH) | 15/12 |
+| 🟡 | Receita Federal | [Concurso Receita Federal: edital deve sair antes do Natal!](https://blog.grancursosonline.com.br/concurso-receita-federal-edital-antes-do-natal/) | 🇧🇷 Nacional (pode ter vaga em BH) | 16/12 |
+| 🟡 | Banco Central | [LC 179/2021 e a autonomia do Banco Central](https://concursos.estrategia.com/portal/lc-autonomia-banco-central/) | 🇧🇷 Nacional (pode ter vaga em BH) | 16/12 |
 
 🟢 edital/inscrições · 🟡 previsto/autorizado · ⭐ favorito · 🎯 sua área
 <!-- LISTA:FIM -->
