@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 50,
+ "execucoes": 51,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -1356,9 +1356,85 @@
   "1341049046a6fd99": "2026-12-16T19:35:54.264102-03:00",
   "f1cc6591a1f8df89": "2026-12-16T19:35:54.264102-03:00",
   "ddf8435832995b48": "2026-12-16T19:35:54.266601-03:00",
-  "6cfe6d6bbddb17af": "2026-12-16T19:35:54.266601-03:00"
+  "6cfe6d6bbddb17af": "2026-12-16T19:35:54.266601-03:00",
+  "cb5ff47206bcbf47": "2026-12-16T22:45:29.940325-03:00",
+  "b7e58969da483922": "2026-12-16T22:45:29.940325-03:00",
+  "f21beae4707519b0": "2026-12-16T22:45:29.945731-03:00",
+  "2e3ef9f3c0ec4f9a": "2026-12-16T22:45:29.945731-03:00",
+  "20664d058e73245f": "2026-12-16T22:45:29.952435-03:00",
+  "f41e152c2e078662": "2026-12-16T22:45:29.952435-03:00"
  },
  "historico": [
+  {
+   "id": "20664d058e73245f",
+   "titulo": "Concurso Caixa divulga resultado da objetiva e discursiva; confira!",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTEFNTE0wV2lyZm1PWWJqZl9RZ3pibXJnb0xuSlZKVTUtUGoydTR0M292RHBZYldHb3ZTWF9BMVA2ZkNhaVhEWGhfbGczdzBKb2xNa29NOEFLZFNLbnk2cm8yUkQzQTR4a09hYmZPRi1pNjNndDNZakpqeG4tUndRWA?oc=5",
+   "data": "2026-12-03T05:00:00-03:00",
+   "encontrado_em": "2026-12-16T22:45:29.950632-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Blog Gran Cursos Online",
+   "orgao": "Caixa Econômica Federal",
+   "orgaos": [
+    "Caixa Econômica Federal"
+   ],
+   "local": "nacional",
+   "fase": "andamento",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "f21beae4707519b0",
+   "titulo": "Concurso PRF: novo edital projetado para 2027",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WRHRiLTY2U1l5TkxRMU40SGs4Vng3MkRyczAwWFJ2MTNTOU9PN3RMUGV0Tmc4VDlMRjRmbERudFd0bXdUVEsycVNkdTZkbXhGMnVkLVhFUEN4YThVWTdCOWZZaXlUMEJrMWJPRU4xY0NlVW8?oc=5",
+   "data": "2026-12-16T19:27:52-03:00",
+   "encontrado_em": "2026-12-16T22:45:29.944100-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Monster Concursos",
+   "orgao": "PRF",
+   "orgaos": [
+    "PRF"
+   ],
+   "local": "nacional",
+   "fase": "previsto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "cb5ff47206bcbf47",
+   "titulo": "Concurso Fiocruz: instituição quer aderir à próxima edição do CNU",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CNlJWVk44QjFzanBNTmZLbHFVWjV5WlJ0U1FmS2NnZzlzOGVVX2tnNnhiMmQ3bk1kVjVybC01U2dic1Q1T0s5Q1B3aFJfX1BYdi1SU3NJSEZfWWZheU50Yllrc3ZQZ1NzS19xWWR1aUE3MTZJazVB?oc=5",
+   "data": "2026-12-11T15:46:31-03:00",
+   "encontrado_em": "2026-12-16T22:45:29.938382-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Qconcursos Folha Dirigida",
+   "orgao": "CNU (Concurso Nacional Unificado)",
+   "orgaos": [
+    "CNU (Concurso Nacional Unificado)",
+    "Pesquisa federal (Embrapa, Fiocruz, CDTN...)"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": "CNU",
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "ddf8435832995b48",
    "titulo": "Concurso INSS 2027: relatório confirma 10 mil vagas",
@@ -10509,75 +10585,6 @@
    "favorito": null,
    "notificado": false,
    "obs": "notícia não é de agora"
-  },
-  {
-   "id": "585000ead10d5d33",
-   "titulo": "Local de prova do concurso CGU 2026: veja como consultar",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdFZOWnVadHdfalRjT2VKWFpGdkRiMllkWHE2NndraFN3MTdBb0dqQkFKaWtjaEtNT0ZSV3RxLTdIZWNIQ2dCM3k0ZFRyVzhOcy1USUUwV3ZGREM5RG9Hb2dFN0k4SFZDTzZuWDRUNm9QN0Fwc3VYR0RhalgtUW9zY3BxUVZOSjJt?oc=5",
-   "data": "2026-11-26T14:42:17-03:00",
-   "encontrado_em": "2026-11-30T12:53:56.636289-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Quero Bolsa",
-   "orgao": "CGU / TCU",
-   "orgaos": [
-    "CGU / TCU"
-   ],
-   "local": "nacional",
-   "fase": "andamento",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "cgu",
-   "notificado": false,
-   "obs": "fase não avisada",
-   "favorito": null
-  },
-  {
-   "id": "0e46aad7c6c720b4",
-   "titulo": "RFB: conteúdos programáticos e edital em dezembro",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KM1cxVGIwaXIzdWZjR0d2eXNLdXdSd1Awb0xydmV2RUtMcDRUM3RtcHpYX2FnZmNLNlBPdFNWYjZWa3cweWZDcEdnbUdfMS00blFfTGZGR3Q0RXkySE4tc1U5R1Z3QVgzNFdWVnJ2WFFGRWc?oc=5",
-   "data": "2026-11-28T10:13:57-03:00",
-   "encontrado_em": "2026-11-30T12:53:56.624428-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Monster Concursos",
-   "orgao": "Receita Federal",
-   "orgaos": [
-    "Receita Federal"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "notificado": false,
-   "obs": "fase não avisada",
-   "favorito": null
-  },
-  {
-   "id": "da97f1c6f34c7c63",
-   "titulo": "Concurso Receita Federal: Urgente! Definida banca para 146 vagas de auditores e analistas",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcU4zV2ZWNFY0SFc5MExvc3VJelNWTHY4TlNkaFVGZlFCRGx5RGV4SXE0aE80QzREYnNPOVV6d296VWdKMkZLNk1hc09ZTktrNDN5M2Y5SzFNX1RUMVdWSFFMT1JDZjlnU2hwajdhYWNkWHM5RWFIeks1YlJ3amJJRGI5cmNVaW15b0daQ0l6THBreUN4TkphZ2xMaGZGa1JzVDAtVHlOSUI3NkNvMnc0VXRUaWFfcFBuWmlFSHliV1FVUmdHcTF5SDVmZGQ1ajJKUmV1QUNB0gHbAUFVX3lxTFBhcFk4d1d5N2NWX25OSGF4d19Vbkdva0VHODhtVFlSZ3UwVjNMTmdSdWtubnk2MXFodktXTE9oZm1pQmVDU0E0TTdZcFdqSGZ3bTNjenU3aEFJZ2cxU0t4LWh4MEd3amdmMnZLVk5PR282Z3Brc1NTd1J5Z3ZUTEtmNm85eTFpR1RGS3F2Wm1yZ05saHprUWxYUmNqV1IwSk1lc1BXTjhDSHg1MzJUZG9BdHVmdmVfUFhEQXZyZEVnQXA1enNpejdJSV8ybC1JVGN5eXBFemg5Y3RCWQ?oc=5",
-   "data": "2026-11-23T18:36:55-03:00",
-   "encontrado_em": "2026-11-30T12:53:56.620099-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "JC Concursos",
-   "orgao": "Receita Federal",
-   "orgaos": [
-    "Receita Federal"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "notificado": false,
-   "obs": "fase não avisada",
-   "favorito": null
   }
  ],
  "avisos_recentes": {
@@ -10610,81 +10617,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-16T19:35:54.231074-03:00",
+   "ultima_tentativa": "2026-12-16T22:45:29.931013-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-16T19:35:54.231102-03:00",
-   "itens": 471,
+   "ultimo_ok": "2026-12-16T22:45:29.931037-03:00",
+   "itens": 472,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-16T19:35:54.772294-03:00",
+   "ultima_tentativa": "2026-12-16T22:45:30.820274-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-16T19:35:54.772313-03:00",
-   "itens": 431,
+   "ultimo_ok": "2026-12-16T22:45:30.820290-03:00",
+   "itens": 433,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-16T19:35:54.818371-03:00",
+   "ultima_tentativa": "2026-12-16T22:45:30.920604-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-16T19:35:54.818385-03:00",
+   "ultimo_ok": "2026-12-16T22:45:30.920617-03:00",
    "itens": 25,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-16T19:35:55.095242-03:00",
+   "ultima_tentativa": "2026-12-16T22:45:31.260488-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-16T19:35:55.095246-03:00",
+   "ultimo_ok": "2026-12-16T22:45:31.260492-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-16T19:35:58.486329-03:00",
+   "ultima_tentativa": "2026-12-16T22:45:34.763474-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-16T19:35:58.486358-03:00",
+   "ultimo_ok": "2026-12-16T22:45:34.763479-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
-   "falhas_seguidas": 0,
+   "falhas_seguidas": 1,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-16T19:35:59.872720-03:00",
-   "ok": true,
+   "ultima_tentativa": "2026-12-16T22:46:47.171308-03:00",
+   "ok": false,
    "ultimo_ok": "2026-12-16T19:35:59.872739-03:00",
    "itens": 85,
-   "erro": null
+   "erro": "o site não respondeu (fora do ar, ou bloqueia acessos de fora do Brasil)"
   },
   "CEFET-MG — concursos": {
-   "falhas_seguidas": 0,
+   "falhas_seguidas": 1,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-16T19:36:00.739185-03:00",
-   "ok": true,
+   "ultima_tentativa": "2026-12-16T22:48:00.622154-03:00",
+   "ok": false,
    "ultimo_ok": "2026-12-16T19:36:00.739204-03:00",
    "itens": 5,
-   "erro": null
+   "erro": "o site não respondeu (fora do ar, ou bloqueia acessos de fora do Brasil)"
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-16T19:36:01.657400-03:00",
+   "ultima_tentativa": "2026-12-16T22:48:04.710395-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-16T19:36:01.657419-03:00",
+   "ultimo_ok": "2026-12-16T22:48:04.710409-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-16T19:36:01.994532-03:00",
+   "ultima_tentativa": "2026-12-16T22:48:05.816156-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-16T19:36:01.994552-03:00",
+   "ultimo_ok": "2026-12-16T22:48:05.816173-03:00",
    "itens": 15,
    "erro": null
   },
@@ -10694,16 +10701,16 @@
  },
  "ultimo_resumo_semanal": "2026-12-14T02:36:12.363314-03:00",
  "semana": {
-  "verificacoes": 9,
+  "verificacoes": 10,
   "novidades": 4
  },
  "ultima_execucao": {
-  "quando": "2026-12-16T19:36:01.996513-03:00",
+  "quando": "2026-12-16T22:48:05.817735-03:00",
   "gatilho": "schedule",
   "modo": "normal",
-  "fontes_ok": 9,
+  "fontes_ok": 7,
   "fontes_ativas": 9,
   "notificados": 0,
-  "duracao_s": 20
+  "duracao_s": 168
  }
 }

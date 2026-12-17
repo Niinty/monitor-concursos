@@ -1,15 +1,15 @@
 {
  "versao": "1.0",
- "gerado_em": "2026-12-16T19:36:02.010503-03:00",
- "execucoes": 50,
+ "gerado_em": "2026-12-16T22:48:05.829179-03:00",
+ "execucoes": 51,
  "ultima_execucao": {
-  "quando": "2026-12-16T19:36:01.996513-03:00",
+  "quando": "2026-12-16T22:48:05.817735-03:00",
   "gatilho": "schedule",
   "modo": "normal",
-  "fontes_ok": 9,
+  "fontes_ok": 7,
   "fontes_ativas": 9,
   "notificados": 0,
-  "duracao_s": 20
+  "duracao_s": 168
  },
  "fontes": [
   {
@@ -25,25 +25,25 @@
    "nome": "Google Notícias",
    "tipo": "google_news",
    "status": "ok",
-   "ultimo_ok": "2026-12-16T19:35:54.231102-03:00",
+   "ultimo_ok": "2026-12-16T22:45:29.931037-03:00",
    "erro": null,
-   "itens": 471,
+   "itens": 472,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Sudeste (MG)",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-16T19:35:54.772313-03:00",
+   "ultimo_ok": "2026-12-16T22:45:30.820290-03:00",
    "erro": null,
-   "itens": 431,
+   "itens": 433,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Nacional",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-16T19:35:54.818385-03:00",
+   "ultimo_ok": "2026-12-16T22:45:30.920617-03:00",
    "erro": null,
    "itens": 25,
    "falhas_seguidas": 0
@@ -52,7 +52,7 @@
    "nome": "Estratégia Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-16T19:35:55.095246-03:00",
+   "ultimo_ok": "2026-12-16T22:45:31.260492-03:00",
    "erro": null,
    "itens": 10,
    "falhas_seguidas": 0
@@ -61,7 +61,7 @@
    "nome": "Gran Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-16T19:35:58.486358-03:00",
+   "ultimo_ok": "2026-12-16T22:45:34.763479-03:00",
    "erro": null,
    "itens": 30,
    "falhas_seguidas": 0
@@ -69,26 +69,26 @@
   {
    "nome": "UFMG — página de concursos",
    "tipo": "pagina",
-   "status": "ok",
+   "status": "erro",
    "ultimo_ok": "2026-12-16T19:35:59.872739-03:00",
-   "erro": null,
+   "erro": "o site não respondeu (fora do ar, ou bloqueia acessos de fora do Brasil)",
    "itens": 85,
-   "falhas_seguidas": 0
+   "falhas_seguidas": 1
   },
   {
    "nome": "CEFET-MG — concursos",
    "tipo": "pagina",
-   "status": "ok",
+   "status": "erro",
    "ultimo_ok": "2026-12-16T19:36:00.739204-03:00",
-   "erro": null,
+   "erro": "o site não respondeu (fora do ar, ou bloqueia acessos de fora do Brasil)",
    "itens": 5,
-   "falhas_seguidas": 0
+   "falhas_seguidas": 1
   },
   {
    "nome": "IFMG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-16T19:36:01.657419-03:00",
+   "ultimo_ok": "2026-12-16T22:48:04.710409-03:00",
    "erro": null,
    "itens": 6,
    "falhas_seguidas": 0
@@ -97,7 +97,7 @@
    "nome": "TRT-3 — concursos de servidores",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-16T19:36:01.994552-03:00",
+   "ultimo_ok": "2026-12-16T22:48:05.816173-03:00",
    "erro": null,
    "itens": 15,
    "falhas_seguidas": 0
@@ -113,6 +113,57 @@
   }
  ],
  "itens": [
+  {
+   "id": "20664d058e73245f",
+   "titulo": "Concurso Caixa divulga resultado da objetiva e discursiva; confira!",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTEFNTE0wV2lyZm1PWWJqZl9RZ3pibXJnb0xuSlZKVTUtUGoydTR0M292RHBZYldHb3ZTWF9BMVA2ZkNhaVhEWGhfbGczdzBKb2xNa29NOEFLZFNLbnk2cm8yUkQzQTR4a09hYmZPRi1pNjNndDNZakpqeG4tUndRWA?oc=5",
+   "data": "2026-12-03T05:00:00-03:00",
+   "encontrado_em": "2026-12-16T22:45:29.950632-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Blog Gran Cursos Online",
+   "orgao": "Caixa Econômica Federal",
+   "local": "nacional",
+   "fase": "andamento",
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "f21beae4707519b0",
+   "titulo": "Concurso PRF: novo edital projetado para 2027",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WRHRiLTY2U1l5TkxRMU40SGs4Vng3MkRyczAwWFJ2MTNTOU9PN3RMUGV0Tmc4VDlMRjRmbERudFd0bXdUVEsycVNkdTZkbXhGMnVkLVhFUEN4YThVWTdCOWZZaXlUMEJrMWJPRU4xY0NlVW8?oc=5",
+   "data": "2026-12-16T19:27:52-03:00",
+   "encontrado_em": "2026-12-16T22:45:29.944100-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Monster Concursos",
+   "orgao": "PRF",
+   "local": "nacional",
+   "fase": "previsto",
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "cb5ff47206bcbf47",
+   "titulo": "Concurso Fiocruz: instituição quer aderir à próxima edição do CNU",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CNlJWVk44QjFzanBNTmZLbHFVWjV5WlJ0U1FmS2NnZzlzOGVVX2tnNnhiMmQ3bk1kVjVybC01U2dic1Q1T0s5Q1B3aFJfX1BYdi1SU3NJSEZfWWZheU50Yllrc3ZQZ1NzS19xWWR1aUE3MTZJazVB?oc=5",
+   "data": "2026-12-11T15:46:31-03:00",
+   "encontrado_em": "2026-12-16T22:45:29.938382-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Qconcursos Folha Dirigida",
+   "orgao": "CNU (Concurso Nacional Unificado)",
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "favorito": "CNU",
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "ddf8435832995b48",
    "titulo": "Concurso INSS 2027: relatório confirma 10 mil vagas",
@@ -5161,57 +5212,6 @@
    "favorito": null,
    "notificado": false,
    "obs": "fase não avisada"
-  },
-  {
-   "id": "1bc9dfe7396d98c1",
-   "titulo": "Concurso Receita Federal: coordenadora reforça edital este mês",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQX05XVEpzVEVyMjhidVNpOEhJb0xyMVFXRnZNV0loVzgyb3hSamIwS1NDcGZVRUJUWnp2NGlMX3VsRjg3bjZ5TjFuX3V4UHAxRjNxSFpYaVZVLWdpejlMU1Zpd3dfakJnZHpqVTZKRWJaNHpmUTRqQ094bENwTVk0RXdhNzR4dw?oc=5",
-   "data": "2026-12-03T10:53:45-03:00",
-   "encontrado_em": "2026-12-03T14:12:24.337403-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "Qconcursos Folha Dirigida",
-   "orgao": "Receita Federal",
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "b9f42b5ca266bfcf",
-   "titulo": "Concurso PRF: seleção e banca previstas em 2027? 533 vagas solicitadas!",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93NmZvNjF3SGJlTG9ITll0S0dlaHF1ZVZyMk5kLTMtZFZtVFZBVmh0enA2c2x4NDFOWG5pckhyVnA1aFZVb0tSTENjLWpEaG51YWNvaDJWd2FqM2JyS01DREZMdVFQY0FhY2szRzBhY2Y?oc=5",
-   "data": "2026-12-01T05:00:00-03:00",
-   "encontrado_em": "2026-12-03T14:12:24.333718-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "Nova Concursos",
-   "orgao": "PRF",
-   "local": "nacional",
-   "fase": "previsto",
-   "minha_area": false,
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "94e65b63be6cc202",
-   "titulo": "UFMG abre 274 vagas em Artes Visuais, Cinema de Animação, Design de Moda e Música",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNnlORFpsVjd1TDJKMGpsN0pBVll5aEpmOFhhQjRoNDF1a0VoNFpIUlRvWHluNzd2d3Z1bEkzek5nS2dpdDhVWVJOTHZUWlRGQXBZRHloSUpySXVaNjh4cF9WQTRSbVlkNERrbXFlMXVaMFhTX0ljY0ZZXzI4WVFSWlI1NUxBeENQQXQyU3B0NnN1X1FzQkZuc3JncTFMQmZ6dkk1S3JJd29wZw?oc=5",
-   "data": "2026-12-03T12:27:17-03:00",
-   "encontrado_em": "2026-12-03T14:12:24.328794-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "PEBSP",
-   "orgao": "UFMG",
-   "local": "bh",
-   "fase": "aberto",
-   "minha_area": false,
-   "favorito": "UFMG",
-   "notificado": true,
-   "obs": ""
   }
  ]
 }

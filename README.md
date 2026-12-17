@@ -14,7 +14,7 @@ mesmo sem créditos.
 ## Últimos concursos encontrados
 
 <!-- LISTA:INICIO -->
-**Última verificação:** 16/12/2026 às 19:36 · fontes OK: 9/9
+**Última verificação:** 16/12/2026 às 22:48 · fontes OK: 7/9
 
 _Favoritos primeiro, depois abertos e previstos; BH antes do resto; até 2 notícias por órgão. Lista completa no painel._
 
@@ -48,8 +48,8 @@ _Favoritos primeiro, depois abertos e previstos; BH antes do resto; até 2 notí
 | 🟢 | CGU / TCU | [Concurso CGU: edital publicado com 60 vagas](https://news.google.com/rss/articles/CBMic0FVX3lxTE5EYlFlaWR3RVZncVV5RWVlRWg4VG55eVJJZFk1NGpGU19QM2JscUxidUJZRURsZVZBd3djazE0TmlXLUFQdWRqMHhqU2JwaTRzZ1BlbGplT2xod3k4V3drdlltY2hHNUZBbVNfRWxMQ0M0ZkU?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 04/12 |
 | 🟢 | IBGE | [Concurso IBGE 2026 inscrições abertas, veja o passo a passo](https://news.google.com/rss/articles/CBMijwFBVV95cUxNTExUQVRIU0x3dWJ1TkNjVkNwSnFSMXdWbkV1dzhQc3YySXI5QlVQd2N2X29aSmd3UFVnNmhrcVVuVXRBRE53N3hVWjBDeWpuWnl3MUNweGZvQ1FkUng2WGRuQm5zdUtQVnVxWFZCV3ZueTZQMnlfM3NZTER6TWR0VFJlYlJxYlRvWjUzdDJkMA?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 04/12 |
 | 🟡 | 🎯 Ministérios (federal) | [Concurso ANPD 2026: edital sai até 23 de dezembro!](https://blog.grancursosonline.com.br/concurso-anpd-edital-ate-23-de-dezembro/) | 🇧🇷 Nacional (pode ter vaga em BH) | 16/12 |
+| 🟡 | PRF | [Concurso PRF: novo edital projetado para 2027](https://news.google.com/rss/articles/CBMic0FVX3lxTE1WRHRiLTY2U1l5TkxRMU40SGs4Vng3MkRyczAwWFJ2MTNTOU9PN3RMUGV0Tmc4VDlMRjRmbERudFd0bXdUVEsycVNkdTZkbXhGMnVkLVhFUEN4YThVWTdCOWZZaXlUMEJrMWJPRU4xY0NlVW8?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 16/12 |
 | 🟡 | Receita Federal | [Concurso Receita Federal: edital para 146 vagas deve sair até a próxima semana](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUW9qQVVhR2lBU2RrWG9jTDhWODhYMndveGlUX2pxOHpnSzBHOE41amJ1ZXh5N2ZXVng4QTdjODZHME5YYVk0YjZGTEsyYnNvdzVocXJxcUZnZ3M5Y3RDTkJEQm9qM1RCd3BLZTM0QWE0bnJxaExTamgzSXlXYkdPNVo2MklvWGVBTDdzbGtrdDJGN1dJcm9kQlE0Ym1XV2g0QzQwWDl3MUFzQTBHbDh0aWoxdTRZVTJFcXFzSWJvZmxmZlA3bFlGTtIBzgFBVV95cUxOWHRzS1M5ZkdGN0IyR1FlblRyQWJyU01uZzVfcDdZMEI1bmtRRWcwOUpCV2tjYkxLVlE1N2FsbUF1UEJUdmZSOFVxNE1iYUF5SDdoZVlGcjdqUng4aTgyZ1ZZelFXNk5vak1PTkRQbnduajk3MDcydVk5cml6OFFGTHBkTzlHRWZFTkc3YVA4RE1UYXA4QUtZVFhpdm1ISmR3aEREb0h2bC1mWDdUOVZfWHVJYWRickJDZU9PTjVSTl8ybFJnYnhqTGduY3RsZw?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 16/12 |
-| 🟡 | Receita Federal | [Receita Federal: edital previsto para antes do Natal](https://news.google.com/rss/articles/CBMigwFBVV95cUxPM2lVMVhES1hDcGFvQ0JBdFJvNXc5YU9TVXMyZEtOSl8zbzN3N3ZWcHFyUmx2RmZjODBqeGlRQ2RNNnFJVmR2NG5LYmZHVnk3cFh2YnJVNV85OTlsRjVoVVpsNDN6SlBwa3F1MHpESGRVUmZuOVhJaUU4NTRpTFc0ZkJxdw?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 16/12 |
 
 🟢 edital/inscrições · 🟡 previsto/autorizado · ⭐ favorito · 🎯 sua área
 <!-- LISTA:FIM -->
