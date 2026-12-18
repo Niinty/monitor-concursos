@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 53,
+ "execucoes": 54,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -1412,9 +1412,86 @@
   "e1527df499216255": "2026-12-17T16:40:37.477451-03:00",
   "a26cdf477cc25409": "2026-12-17T16:40:37.477451-03:00",
   "ed29937dd15175e2": "2026-12-17T16:40:37.480370-03:00",
-  "b22f70edd3d69cf4": "2026-12-17T16:40:37.480370-03:00"
+  "b22f70edd3d69cf4": "2026-12-17T16:40:37.480370-03:00",
+  "5b816b7bfc09913d": "2026-12-17T21:25:27.186756-03:00",
+  "57c96129f3167606": "2026-12-17T21:25:27.186756-03:00",
+  "36a15acd24d10853": "2026-12-17T21:25:27.190738-03:00",
+  "f737fc395769bfc9": "2026-12-17T21:25:27.190738-03:00",
+  "3e832b0f3be37ef9": "2026-12-17T21:25:27.908518-03:00",
+  "4cfeb32b0c5de5cb": "2026-12-17T21:25:27.908518-03:00",
+  "f0d077e4b2ac4e36": "2026-12-17T21:25:32.217144-03:00",
+  "8e6bf27a9807da19": "2026-12-17T21:25:32.217144-03:00"
  },
  "historico": [
+  {
+   "id": "f0d077e4b2ac4e36",
+   "titulo": "ENAP terá o edital disponibilizado em breve!",
+   "resumo": "Acompanhando o ENAP? Saiba que o Exame Nacional da Advocacia Pública (ENAP) foi instituído pela Portaria Normativa AGU nº 243, de 11 de novembro de 2026. A habilitação obtida no exame será exigida previamente à inscrição preliminar nos concursos da carreira jurídica da Advocacia-Geral da União. De a",
+   "url": "https://blog.grancursosonline.com.br/exame-nacional-da-advocacia-publica/",
+   "data": "2026-12-17T16:42:05-03:00",
+   "encontrado_em": "2026-12-17T21:25:32.214960-03:00",
+   "fonte": "Gran Concursos (blog)",
+   "tipo_fonte": "rss",
+   "veiculo": "",
+   "orgao": "AGU / PGFN",
+   "orgaos": [
+    "AGU / PGFN"
+   ],
+   "local": "nacional",
+   "fase": "previsto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "agu",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "3e832b0f3be37ef9",
+   "titulo": "Marinha do Brasil",
+   "resumo": "Marinha do Brasil 1000 vagas até R$ 2.505,10 Militar da ativa Ensino Médio 25/01 a 24/02/2027",
+   "url": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-sspm-abre-concurso-com-1000-vagas-para-escolas-de-aprendizes-marinheiros",
+   "data": null,
+   "encontrado_em": "2026-12-17T21:25:27.906738-03:00",
+   "fonte": "PCI Concursos — Nacional",
+   "tipo_fonte": "pagina",
+   "veiculo": "",
+   "orgao": "Marinha",
+   "orgaos": [
+    "Marinha"
+   ],
+   "local": "nacional",
+   "fase": "aberto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": true,
+   "obs": ""
+  },
+  {
+   "id": "5b816b7bfc09913d",
+   "titulo": "Marinha do Brasil - SSPM abre concurso com 1.000 vagas para Escolas de Aprendizes-Marinheiros",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTzk0Wk9iSzNsZUVyTjVjejhhUlZySVE1cERfTU9pS09SRjBBcTAteDZTZ3l3RmpNWl9wUDhpSEZvaU1rUlNBMUdBZ1dvTW1PNHotbGF0WTJUdzV5a1JLU2piMVhzNllUd2ItY3BIMzRVakkyVEx5NTA4Ny16dXRGRV9Pek1CcHpSUjd4anVOOHFBU1NGTE5wZDNibHdKT3dTYk4wTGJqMFRhNjhaRTJLTElIVWRNQXJXWjZub0c3ckl5VG9ZSWY5eFJBMA?oc=5",
+   "data": "2026-12-17T21:18:34-03:00",
+   "encontrado_em": "2026-12-17T21:25:27.184131-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "PCI Concursos",
+   "orgao": "Marinha",
+   "orgaos": [
+    "Marinha"
+   ],
+   "local": "nacional",
+   "fase": "aberto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": true,
+   "obs": ""
+  },
   {
    "id": "ed29937dd15175e2",
    "titulo": "Recursos CGU 2026: prazo até 17/12. Confira!",
@@ -10569,75 +10646,6 @@
    "favorito": "CNU",
    "notificado": false,
    "obs": "fase não avisada"
-  },
-  {
-   "id": "795921e3b4c568e8",
-   "titulo": "Concurso AGU Unificado 2026: guia completo das 170 vagas",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQLXZsSE9FSFZtTkYwSU5mb1ljQ3JfaHVuSDUtU1RaM2dfWDNobXc3NVNjZUN1aC13cFV0cHRNRnhiUHBGaWZHdWJZZW1tYjlJWDFZRzNsV3VKUmNZN1VoVXVSelVVVDQ?oc=5",
-   "data": "2026-11-30T05:00:00-03:00",
-   "encontrado_em": "2026-12-02T04:45:42.478634-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Estratégia Carreiras Jurídicas",
-   "orgao": "AGU / PGFN",
-   "orgaos": [
-    "AGU / PGFN"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "agu",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "4b49028e5cc84240",
-   "titulo": "Inscrições prorrogadas para o 1º Prêmio Elas na Ciência do IFMG",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSVZWeUh5M0dkcUh3LXdiNXBubW5Ua3l1bGt1bUEtdzNmYmJnMWctb1N6bmxpZ2FFLUNWSFplZEdURm9hSzB4Nk9DSmc2Rm4tSDhUcXlqUzBnTGpaQno4cGk3ZzNhRHJLamZtRzJWeVVYbEZya0RQcTYwYVZJN0gxRHBTamphcUhRUFBFS1pGUnBQLWRrSk5rZUpUQWZibHlqcUJqbkVB?oc=5",
-   "data": "2026-12-01T13:50:00-03:00",
-   "encontrado_em": "2026-12-02T04:45:42.473786-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "IFMG",
-   "orgao": "IFMG",
-   "orgaos": [
-    "IFMG"
-   ],
-   "local": "bh",
-   "fase": "aberto",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": "IFMG",
-   "notificado": true,
-   "obs": ""
-  },
-  {
-   "id": "a4d8c19af2e6c377",
-   "titulo": "Vem Ser IFMG - Edital oferta 107 vagas remanescentes para cursos superiores",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeHVOaThnNVVHVzRvaEl4eEZKWmpWU1d4UTRXR3BHNDhFeEs1U3YybzducHdZOGxjb1k4NnA0LU5aQnJOT1lXMEdBb0g1MTBPbmszNmVPZExoOHVkdnlGMjloeFZaM1Z5anVPUzZuX1dYc0cycllEQW1xeXpxWU8zdElKcW90VXlqUFhoT01la0lVM3RSU1JtNFkyYnp5UXZmQXFXMjBUd0ZNbDNPT1VfX21Haw?oc=5",
-   "data": "2026-11-23T15:02:00-03:00",
-   "encontrado_em": "2026-12-02T04:45:42.469989-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "IFMG",
-   "orgao": "IFMG",
-   "orgaos": [
-    "IFMG"
-   ],
-   "local": "bh",
-   "fase": "aberto",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": "IFMG",
-   "notificado": false,
-   "obs": "notícia não é de agora"
   }
  ],
  "avisos_recentes": {
@@ -10652,7 +10660,7 @@
   "CNU (Concurso Nacional Unificado)|previsto": "2026-12-17T16:40:43.182121-03:00",
   "CGU / TCU|cgu|aberto": "2026-12-02T13:45:12.509905-03:00",
   "CNU (Concurso Nacional Unificado)|andamento": "2026-12-17T13:22:49.724236-03:00",
-  "Marinha|aberto": "2026-12-03T09:25:52.160101-03:00",
+  "Marinha|aberto": "2026-12-17T21:25:39.283286-03:00",
   "UFMG|aberto": "2026-12-11T00:09:50.087968-03:00",
   "Correios|aberto": "2026-12-04T23:51:54.454097-03:00",
   "Meio ambiente e terras|funai|aberto": "2026-12-08T18:50:47.732916-03:00",
@@ -10672,81 +10680,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-17T16:40:32.158013-03:00",
+   "ultima_tentativa": "2026-12-17T21:25:27.160286-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-17T16:40:32.158039-03:00",
+   "ultimo_ok": "2026-12-17T21:25:27.160313-03:00",
    "itens": 470,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-17T16:40:32.921600-03:00",
+   "ultima_tentativa": "2026-12-17T21:25:27.791720-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-17T16:40:32.921622-03:00",
-   "itens": 430,
+   "ultimo_ok": "2026-12-17T21:25:27.791740-03:00",
+   "itens": 432,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-17T16:40:32.987360-03:00",
+   "ultima_tentativa": "2026-12-17T21:25:27.906254-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-17T16:40:32.987377-03:00",
-   "itens": 29,
+   "ultimo_ok": "2026-12-17T21:25:27.906268-03:00",
+   "itens": 30,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-17T16:40:33.391412-03:00",
+   "ultima_tentativa": "2026-12-17T21:25:28.151793-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-17T16:40:33.391417-03:00",
+   "ultimo_ok": "2026-12-17T21:25:28.151798-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-17T16:40:37.475124-03:00",
+   "ultima_tentativa": "2026-12-17T21:25:32.212657-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-17T16:40:37.475130-03:00",
+   "ultimo_ok": "2026-12-17T21:25:32.212662-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-17T16:40:39.015215-03:00",
+   "ultima_tentativa": "2026-12-17T21:25:34.094794-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-17T16:40:39.015235-03:00",
+   "ultimo_ok": "2026-12-17T21:25:34.094813-03:00",
    "itens": 85,
    "erro": null
   },
   "CEFET-MG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-17T16:40:40.060893-03:00",
+   "ultima_tentativa": "2026-12-17T21:25:35.208405-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-17T16:40:40.060910-03:00",
+   "ultimo_ok": "2026-12-17T21:25:35.208422-03:00",
    "itens": 5,
    "erro": null
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-17T16:40:41.486224-03:00",
+   "ultima_tentativa": "2026-12-17T21:25:36.424912-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-17T16:40:41.486240-03:00",
+   "ultimo_ok": "2026-12-17T21:25:36.424939-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-17T16:40:42.984229-03:00",
+   "ultima_tentativa": "2026-12-17T21:25:37.754696-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-17T16:40:42.984248-03:00",
+   "ultimo_ok": "2026-12-17T21:25:37.754713-03:00",
    "itens": 15,
    "erro": null
   },
@@ -10756,16 +10764,16 @@
  },
  "ultimo_resumo_semanal": "2026-12-14T02:36:12.363314-03:00",
  "semana": {
-  "verificacoes": 12,
-  "novidades": 8
+  "verificacoes": 13,
+  "novidades": 10
  },
  "ultima_execucao": {
-  "quando": "2026-12-17T16:40:44.182902-03:00",
+  "quando": "2026-12-17T21:25:40.284265-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
-  "notificados": 1,
-  "duracao_s": 25
+  "notificados": 2,
+  "duracao_s": 26
  }
 }

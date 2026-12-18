@@ -1,15 +1,15 @@
 {
  "versao": "1.0",
- "gerado_em": "2026-12-17T16:40:44.194299-03:00",
- "execucoes": 53,
+ "gerado_em": "2026-12-17T21:25:40.297758-03:00",
+ "execucoes": 54,
  "ultima_execucao": {
-  "quando": "2026-12-17T16:40:44.182902-03:00",
+  "quando": "2026-12-17T21:25:40.284265-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
-  "notificados": 1,
-  "duracao_s": 25
+  "notificados": 2,
+  "duracao_s": 26
  },
  "fontes": [
   {
@@ -25,7 +25,7 @@
    "nome": "Google Notícias",
    "tipo": "google_news",
    "status": "ok",
-   "ultimo_ok": "2026-12-17T16:40:32.158039-03:00",
+   "ultimo_ok": "2026-12-17T21:25:27.160313-03:00",
    "erro": null,
    "itens": 470,
    "falhas_seguidas": 0
@@ -34,25 +34,25 @@
    "nome": "PCI Concursos — Sudeste (MG)",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-17T16:40:32.921622-03:00",
+   "ultimo_ok": "2026-12-17T21:25:27.791740-03:00",
    "erro": null,
-   "itens": 430,
+   "itens": 432,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Nacional",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-17T16:40:32.987377-03:00",
+   "ultimo_ok": "2026-12-17T21:25:27.906268-03:00",
    "erro": null,
-   "itens": 29,
+   "itens": 30,
    "falhas_seguidas": 0
   },
   {
    "nome": "Estratégia Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-17T16:40:33.391417-03:00",
+   "ultimo_ok": "2026-12-17T21:25:28.151798-03:00",
    "erro": null,
    "itens": 10,
    "falhas_seguidas": 0
@@ -61,7 +61,7 @@
    "nome": "Gran Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-17T16:40:37.475130-03:00",
+   "ultimo_ok": "2026-12-17T21:25:32.212662-03:00",
    "erro": null,
    "itens": 30,
    "falhas_seguidas": 0
@@ -70,7 +70,7 @@
    "nome": "UFMG — página de concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-17T16:40:39.015235-03:00",
+   "ultimo_ok": "2026-12-17T21:25:34.094813-03:00",
    "erro": null,
    "itens": 85,
    "falhas_seguidas": 0
@@ -79,7 +79,7 @@
    "nome": "CEFET-MG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-17T16:40:40.060910-03:00",
+   "ultimo_ok": "2026-12-17T21:25:35.208422-03:00",
    "erro": null,
    "itens": 5,
    "falhas_seguidas": 0
@@ -88,7 +88,7 @@
    "nome": "IFMG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-17T16:40:41.486240-03:00",
+   "ultimo_ok": "2026-12-17T21:25:36.424939-03:00",
    "erro": null,
    "itens": 6,
    "falhas_seguidas": 0
@@ -97,7 +97,7 @@
    "nome": "TRT-3 — concursos de servidores",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-17T16:40:42.984248-03:00",
+   "ultimo_ok": "2026-12-17T21:25:37.754713-03:00",
    "erro": null,
    "itens": 15,
    "falhas_seguidas": 0
@@ -113,6 +113,57 @@
   }
  ],
  "itens": [
+  {
+   "id": "f0d077e4b2ac4e36",
+   "titulo": "ENAP terá o edital disponibilizado em breve!",
+   "resumo": "Acompanhando o ENAP? Saiba que o Exame Nacional da Advocacia Pública (ENAP) foi instituído pela Portaria Normativa AGU nº 243, de 11 de novembro de 2026. A habilitação obtida no exame será exigida previamente à inscrição preliminar nos concursos da carreira jurídica da Advocacia-Geral da União. De a",
+   "url": "https://blog.grancursosonline.com.br/exame-nacional-da-advocacia-publica/",
+   "data": "2026-12-17T16:42:05-03:00",
+   "encontrado_em": "2026-12-17T21:25:32.214960-03:00",
+   "fonte": "Gran Concursos (blog)",
+   "veiculo": "",
+   "orgao": "AGU / PGFN",
+   "local": "nacional",
+   "fase": "previsto",
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "3e832b0f3be37ef9",
+   "titulo": "Marinha do Brasil",
+   "resumo": "Marinha do Brasil 1000 vagas até R$ 2.505,10 Militar da ativa Ensino Médio 25/01 a 24/02/2027",
+   "url": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-sspm-abre-concurso-com-1000-vagas-para-escolas-de-aprendizes-marinheiros",
+   "data": null,
+   "encontrado_em": "2026-12-17T21:25:27.906738-03:00",
+   "fonte": "PCI Concursos — Nacional",
+   "veiculo": "",
+   "orgao": "Marinha",
+   "local": "nacional",
+   "fase": "aberto",
+   "minha_area": false,
+   "favorito": null,
+   "notificado": true,
+   "obs": ""
+  },
+  {
+   "id": "5b816b7bfc09913d",
+   "titulo": "Marinha do Brasil - SSPM abre concurso com 1.000 vagas para Escolas de Aprendizes-Marinheiros",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTzk0Wk9iSzNsZUVyTjVjejhhUlZySVE1cERfTU9pS09SRjBBcTAteDZTZ3l3RmpNWl9wUDhpSEZvaU1rUlNBMUdBZ1dvTW1PNHotbGF0WTJUdzV5a1JLU2piMVhzNllUd2ItY3BIMzRVakkyVEx5NTA4Ny16dXRGRV9Pek1CcHpSUjd4anVOOHFBU1NGTE5wZDNibHdKT3dTYk4wTGJqMFRhNjhaRTJLTElIVWRNQXJXWjZub0c3ckl5VG9ZSWY5eFJBMA?oc=5",
+   "data": "2026-12-17T21:18:34-03:00",
+   "encontrado_em": "2026-12-17T21:25:27.184131-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "PCI Concursos",
+   "orgao": "Marinha",
+   "local": "nacional",
+   "fase": "aberto",
+   "minha_area": false,
+   "favorito": null,
+   "notificado": true,
+   "obs": ""
+  },
   {
    "id": "ed29937dd15175e2",
    "titulo": "Recursos CGU 2026: prazo até 17/12. Confira!",
@@ -5161,57 +5212,6 @@
    "favorito": "TRT-3",
    "notificado": false,
    "obs": "notícia não é de agora"
-  },
-  {
-   "id": "5bb51fa7c7e13506",
-   "titulo": "CNU: prova pode ser marcada antes de vagas autorizadas",
-   "resumo": "O CNU pode começar a ser organizado antes mesmo da autorização oficial das vagas. A possibilidade foi mencionada por Cilair Rodrigues, secretário de Serviços Compartilhados do Ministério da Gestão e da Inovação em Serviços Públicos (MGI), em entrevista a Victor Gammaro. De acordo com a declaração, o",
-   "url": "https://blog.grancursosonline.com.br/cnu-prova-pode-ser-marcada-antes-de-vagas-autorizadas/",
-   "data": "2026-12-03T14:21:54-03:00",
-   "encontrado_em": "2026-12-03T17:58:29.636897-03:00",
-   "fonte": "Gran Concursos (blog)",
-   "veiculo": "",
-   "orgao": "CNU (Concurso Nacional Unificado)",
-   "local": "nacional",
-   "fase": "previsto",
-   "minha_area": false,
-   "favorito": "CNU",
-   "notificado": false,
-   "obs": "mesmo órgão já avisado há pouco"
-  },
-  {
-   "id": "62f58bca7e8eb8d6",
-   "titulo": "CNU 3 pode ser organizado antes da autorização! Entenda",
-   "resumo": "O CNU poderá ter o planejamento iniciado antes da autorização formal das vagas. A possibilidade foi mencionada pelo secretário de Serviços Compartilhados do Ministério da Gestão e da Inovação em Serviços Públicos (MGI), Cilair Rodrigues, durante entrevista sobre a preparação de um novo ciclo do conc",
-   "url": "https://blog.grancursosonline.com.br/cnu-pode-ser-organizado-antes-de-vagas-autorizadas/",
-   "data": "2026-12-03T15:15:23-03:00",
-   "encontrado_em": "2026-12-03T17:58:29.632215-03:00",
-   "fonte": "Gran Concursos (blog)",
-   "veiculo": "",
-   "orgao": "CNU (Concurso Nacional Unificado)",
-   "local": "nacional",
-   "fase": "previsto",
-   "minha_area": false,
-   "favorito": "CNU",
-   "notificado": false,
-   "obs": "mesmo órgão já avisado há pouco"
-  },
-  {
-   "id": "826137fed4dc77ae",
-   "titulo": "Concurso CGU: estude com as provas anteriores!",
-   "resumo": "Concurso CGU 2027: encontre aqui as provas anteriores; prepare-se para o novo edital! Acontecem, em 13 de dezembro, as provas do Concurso Concurso Controladoria-Geral da União (CGU)de 2027. Nesta reta final, a melhor forma de preparação é a partir das provas anteriores do concurso CGU, garantindo ai",
-   "url": "https://concursos.estrategia.com/portal/concurso-cgu-2027-estude-com-as-provas-anteriores/",
-   "data": "2026-12-03T14:44:41-03:00",
-   "encontrado_em": "2026-12-03T17:58:26.412264-03:00",
-   "fonte": "Estratégia Concursos (blog)",
-   "veiculo": "",
-   "orgao": "CGU / TCU",
-   "local": "nacional",
-   "fase": "previsto",
-   "minha_area": false,
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
   }
  ]
 }
