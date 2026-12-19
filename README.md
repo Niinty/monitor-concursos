@@ -14,7 +14,7 @@ mesmo sem créditos.
 ## Últimos concursos encontrados
 
 <!-- LISTA:INICIO -->
-**Última verificação:** 18/12/2026 às 16:40 · fontes OK: 9/9
+**Última verificação:** 18/12/2026 às 21:20 · fontes OK: 9/9
 
 _Favoritos primeiro, depois abertos e previstos; BH antes do resto; até 2 notícias por órgão. Lista completa no painel._
 
@@ -30,9 +30,9 @@ _Favoritos primeiro, depois abertos e previstos; BH antes do resto; até 2 notí
 | 🟢 | Órgão federal | [Instituto Federal do Sudeste de Minas Gerais abre edital com 28 vagas](https://news.google.com/rss/articles/CBMidEFVX3lxTE9UOUhvbTVReHVFaHMzbTlndWM1WXJkLTlxcUgxUzMxVXZWSmFlVzUtZEtZb3Q2VTMxWnpma2wtRTBSZno0VFM5aGU3V2liOHcxZVJ5ZnhRd1hTUkxFanZVVE5IS3hRRzZnT0RJMG91RThfWHY0?oc=5) | 📍 MG (confira a lotação) | 09/12 |
 | 🟢 | Conselho profissional (autarquia federal) | [Concurso CRF MG 2026: Edital publicado! Até R$ 8,8 mil](https://news.google.com/rss/articles/CBMidEFVX3lxTE93RldJdGZOd2dsNjIzUWJET1BTNlk4MGd0aklfaDQtUDNDZUJWZDcwZGx0WWF3YzhKV3plQ052WXRxTTFtSjRGWUpKSzhKWG5fVGMwaWRwd0M1eVpIeFBxcUV5TUZRVnBtdlYzWHdfYWNFUGtp?oc=5) | 📍 MG (confira a lotação) | 09/12 |
 | 🟢 | 🎯 Marinha | [De psicologia à informática: Marinha abre 18 vagas em Ladário](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMXhjNldPUGg2VUN6NE93S0luOTQzOVlmc3p3MFlHblJRY1plMk42OFVMQ1hlUlZkMEZTcGVtT3dPemRpSUx4aDlQc3FGdVRnRzVZMHYyLW9QVkVWcGxsdnBydC1IbnlDS0lhaHo3Q2NnTmhlWUlyR05XTTNQSGRWbkYzSUM4TVlFUTNmRkM2QklNdjE1amlZVlc0WUNhSElVM2RteFg0X0R6Rnk0YlE?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 12/12 |
+| 🟢 | Marinha | [Marinha abre concurso com mil vagas; ES terá 207 oportunidades](https://news.google.com/rss/articles/CBMivAFBVV95cUxOMy1pMXBLSjFXUXdoYS0xdlpjMWwyYlRWQnVHZnNmODBiN0g5WWZqUlZ4T3hKVW9aZ2JpdGZ2QlBBS1NyNWxPNzczbXJHZUNGdnhBa0JWRzNFektWWEZzTUh4YVMyMDhISlV1UFNESWhlYkxnenVzMk9TaDZYZFZRSWFac1hrTm5WdFVRaFAwX0NzVS1nOHdMS0haUmgxbUFQNDFvT3hHZ3ZTTldQajJfZDVCMG5JYmd5ZTZwcA?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 18/12 |
 | 🟢 | Receita Federal | [Concurso público Receita Federal: publicado edital com 146 vagas, salário de até R$ 22.921,71.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZW5MZDNXVW5yNlZxN1doVDVIU2FlQXA3SlRiY3RtUWRjdG53WGc4WkpqZnktSmJXd0dpWWpCUy1laUxQQW9IQTlKbEVLeXB4ZS1tT3lxMXdmY291NWdHZy1rOG03QWNYOS04R3NPa0puNnBhYlpRQVhUTExkUWFVRDZpSW9RMnlKMjRQLXBoamFaeWFESjZrTlg3X1BPa2p4RzRXSzBuV21GOE5qNy1qMzBXNEtGekFn?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 18/12 |
 | 🟢 | Receita Federal | [Edital Publicado: Auditor-Fiscal e Analista-Tributário – Receita Federal](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSElsaUIyOW43aVBvcTNqTUdibXJrbURXaUxsVXlzaXQySmt4WUsxLWJKWjdXZGo0Nmw3MmdEdkx1emlnc1FTbUxUVzhlNE5ua01QS0RiMVFDd3gwMm1pM2FZOFpMMC1tTjVncjQ0cC14U3ctMlhJaUgyRUN2RnJiLUgyb2R3amNBcDdhaHV1TDEwZ2Z2LWlRVUJzNEUxOXdWNTFEX2VTTXNGRWdlaHlfd2kyWVZacDJvRW1OeGRvRHA3TzZ0TmVXcw?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 18/12 |
-| 🟢 | Marinha | [Edital EAM 2028 oferta 1000 vagas; confira](https://blog.grancursosonline.com.br/concurso-eam-edital-publicado-2028/) | 🇧🇷 Nacional (pode ter vaga em BH) | 18/12 |
 | 🟢 | Ministérios (federal) | [Concurso Ministério da Saúde: edital oferta 300 vagas](https://news.google.com/rss/articles/CBMitAFBVV95cUxNRzdnSU5zRU9yVHZLNTc5TVZfb0E4QkJfTmJTTkIzRGFVclpCZDE2aWlfVUhJNlVRZzBoT2lYRFhGeVprNFdiQ1BBNHFMU2FrRTlxdXFDQjR2Z3hKZnlvdExxS3F0bng2NF9VblIwcVFTamNRMWFlUGtwdDFEcVFxeWlFZExzNVJqVy1oZlQ4eGd4eDZydGRCeHBJaW0zM29raW1GdWpvcllRRXV2aUJjZmpFdTE?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 18/12 |
 | 🟢 | Banco do Brasil | [Concurso Banco do Brasil: saiba tudo sobre o edital!](https://blog.grancursosonline.com.br/concurso-banco-do-brasil/) | 🇧🇷 Nacional (pode ter vaga em BH) | 16/12 |
 | 🟢 | Ministérios (federal) | [Processo seletivo Ministério da Saúde: inscrições até 21/12](https://news.google.com/rss/articles/CBMinwFBVV95cUxNM3hxSFB2OWdvYjFReTBjQ3l0VXJJYVRPVnhROEt5bjduUnE0XzdWOUIxT3JCeFBiTWIxMjlrdnc4WFVqUGRud3ZOd0hqdkJ0X0dqRlB5X0RQTnFPWWVKeVcxOGl0X2dkQktrQmJ0Y0RwNldNZTZaQXZFd0Q2NzlZdHZfOFlfWjRSbjE2ZzdOS3VSendzS2I4NXVHMlRIb3M?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 16/12 |
@@ -49,7 +49,7 @@ _Favoritos primeiro, depois abertos e previstos; BH antes do resto; até 2 notí
 | 🟢 | IBGE | [Concurso IBGE 2026 inscrições abertas, veja o passo a passo](https://news.google.com/rss/articles/CBMijwFBVV95cUxNTExUQVRIU0x3dWJ1TkNjVkNwSnFSMXdWbkV1dzhQc3YySXI5QlVQd2N2X29aSmd3UFVnNmhrcVVuVXRBRE53N3hVWjBDeWpuWnl3MUNweGZvQ1FkUng2WGRuQm5zdUtQVnVxWFZCV3ZueTZQMnlfM3NZTER6TWR0VFJlYlJxYlRvWjUzdDJkMA?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 04/12 |
 | 🟡 | 🎯 AGU / PGFN | [Concurso AGU 403 vagas solicitadas! Inicial de R$ 8,7 mil](https://blog.grancursosonline.com.br/concurso-agu/) | 🇧🇷 Nacional (pode ter vaga em BH) | 18/12 |
 | 🟡 | 🎯 Ministérios (federal) | [Concurso ANPD 2026: edital sai até 23 de dezembro!](https://blog.grancursosonline.com.br/concurso-anpd-edital-ate-23-de-dezembro/) | 🇧🇷 Nacional (pode ter vaga em BH) | 16/12 |
-| 🟡 | DPU (Defensoria da União) | [Concurso DPU: expansão prevê novas contratações!](https://blog.grancursosonline.com.br/concurso-dpu-expansao-preve-contratacoes-2026/) | 🇧🇷 Nacional (pode ter vaga em BH) | 18/12 |
+| 🟡 | AGU / PGFN | [AGU: 403 vagas aguardam autorização](https://news.google.com/rss/articles/CBMic0FVX3lxTE9XblVERGo1ZE5ndDNBeTljQk9vWFM0d3FSak43N1E3TnEwMVpvQVdpeGpQZVhCcHNzaEc1c25PSzJlSzNUQmFpeXR4d1hMeGFkYjJ6Qi1mckUzdHJvZENNMXVGb3V3b0QtU3ZIQlV5cC16TEU?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 18/12 |
 
 🟢 edital/inscrições · 🟡 previsto/autorizado · ⭐ favorito · 🎯 sua área
 <!-- LISTA:FIM -->
