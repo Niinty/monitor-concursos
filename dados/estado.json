@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 58,
+ "execucoes": 59,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -1590,9 +1590,109 @@
   "0176278cc73eea71": "2026-12-19T12:25:30.470113-03:00",
   "5d7c79deff346afc": "2026-12-19T12:25:30.470113-03:00",
   "bf67aa0173f51fa9": "2026-12-19T12:25:30.473452-03:00",
-  "57337a139ab2c6e9": "2026-12-19T12:25:30.473452-03:00"
+  "57337a139ab2c6e9": "2026-12-19T12:25:30.473452-03:00",
+  "767d05fa4c5de195": "2026-12-19T16:04:28.528905-03:00",
+  "f4ba6bf08b9eb00d": "2026-12-19T16:04:28.528905-03:00",
+  "2db2c836ce72e6bc": "2026-12-19T16:04:28.539141-03:00",
+  "67e52cd4499882a6": "2026-12-19T16:04:28.539141-03:00",
+  "37570d55a520c9b6": "2026-12-19T16:04:29.934611-03:00",
+  "d4dd2b1076509e96": "2026-12-19T16:04:29.934611-03:00",
+  "8b80fcb9c36f5d6d": "2026-12-19T16:04:29.937469-03:00",
+  "14d1cdf11e5588e3": "2026-12-19T16:04:29.937469-03:00"
  },
  "historico": [
+  {
+   "id": "8b80fcb9c36f5d6d",
+   "titulo": "PND 2026: mais de 2 mil municípios aderentes",
+   "resumo": "MEC disponibiliza painel com editais de seleção para professores, reúne oportunidades em estados e municípios e permite consultar vagas, prazos de inscrição e edições da PND aceitas O Ministério da Educação (MEC) lançou o Painel de Editais de Seleção de Professores, uma plataforma que reúne informaç",
+   "url": "https://concursos.estrategia.com/portal/pnd-2026-mais-de-2-mil-municipios-aderentes/",
+   "data": "2026-12-19T14:09:32-03:00",
+   "encontrado_em": "2026-12-19T16:04:29.934988-03:00",
+   "fonte": "Estratégia Concursos (blog)",
+   "tipo_fonte": "rss",
+   "veiculo": "",
+   "orgao": "Ministérios (federal)",
+   "orgaos": [
+    "Ministérios (federal)"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "ministerio da educacao",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "37570d55a520c9b6",
+   "titulo": "Receita Federal: Regime Especial de Aquisição de Bens de Capital – RECAP",
+   "resumo": "Olá, meus amigos. Dando continuidade ao estudos, o Regime Especial de Aquisição de Bens de Capital para Empresas Exportadoras (RECAP) constitui um importante tema de Legislação Aduaneira para os candidatos aos concursos da Receita Federal. Esse regime estabelece benefícios tributários relacionados à",
+   "url": "https://concursos.estrategia.com/portal/recap-regime-especial-bens/",
+   "data": "2026-12-19T14:44:00-03:00",
+   "encontrado_em": "2026-12-19T16:04:29.931640-03:00",
+   "fonte": "Estratégia Concursos (blog)",
+   "tipo_fonte": "rss",
+   "veiculo": "",
+   "orgao": "Receita Federal",
+   "orgaos": [
+    "Receita Federal"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "2db2c836ce72e6bc",
+   "titulo": "Concurso Receita Federal 2026: o que mudou em relação a 2022?",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYmx1cGlrRUlvenhKYXZJYkE3cUM4aTMyWTI2WmhRV0pQVnI4R1g2NmI4Q05fXzVmVXBuQnZyRWdOdGtiV2VHUEVXejVtTVVad1FGV3RnZEdxVkxpZzBaSWx2b05RblVZTDBiX2FCSlJFRUN4QmMxcFVCZFZCUzNwcG1xVzJ0R1ZF?oc=5",
+   "data": "2026-12-19T13:30:26-03:00",
+   "encontrado_em": "2026-12-19T16:04:28.536413-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Blog Gran Cursos Online",
+   "orgao": "Receita Federal",
+   "orgaos": [
+    "Receita Federal"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "767d05fa4c5de195",
+   "titulo": "Concurso ANEEL: 165 vagas solicitadas. Confira!",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1WjRubEtFTEI2Y3cyQTVjM2ZwcHZSa1FDYWRjZWd0Uk05RGhtUFhRTXlvd1pxRlZmUU83VXU5UXFLRXVCd1RkUy1YbGFFQjFWLUlOTTFfcjgwYW5vRndNT2xB?oc=5",
+   "data": "2026-12-15T07:28:08-03:00",
+   "encontrado_em": "2026-12-19T16:04:28.526505-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Blog Gran Cursos Online",
+   "orgao": "Agências reguladoras",
+   "orgaos": [
+    "Agências reguladoras"
+   ],
+   "local": "nacional",
+   "fase": "previsto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "aneel",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "bf67aa0173f51fa9",
    "titulo": "Edital Receita Federal 2026 saiu! 146 vagas, inscrições em 21/12!",
@@ -10727,98 +10827,6 @@
    "favorito": null,
    "notificado": false,
    "obs": "fase não avisada"
-  },
-  {
-   "id": "cd800e784f926d21",
-   "titulo": "Concurso AGU: publicadas portarias que definem critérios para nova seleção com 170 vagas",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMzY2TmtPdEhQbDRaVkdud3o5OHdSdGJGTmR5b0RkMVZXaklSX2xsNGl3cEE4ZHF4RnFuYWtWV3VQa2R5QnAtbnl0QTVCZGNHSHZHZUYzNWw1MmMzS054QnFISGtTTXlOdmtWUGpwemlCV3pBSUNKeUdXc0VZVUFMRzFiY3lob0lBeDhlZzdOM0FtOWRDZVE0WklsX1d3a1JPMDVFS3VQRnczOTk4MWN1bnlaWl9MZUtLdkFMc2syOUVPS0Y5UUZESjdGS2JuTUk4SXfSAdcBQVVfeXFMTzNldGNqYmhVenZXMkFJWWdWTzJ1eXBCQUJTRWdHYXEyT3Q1VWZxRU9tWXBHSDZwNTZFTjJjZXFCdE5VZ1JjWUVzLU9qdmVYSzd5QmNuZHVDNmJxN3c1d3ZVNFdDeUZHajkyblFQLWtHRU4tTDRsWVRxWGNlOHUzam9vUGRkNFVoZlBZN3V2MGJPZWQtVFo4eWx0cU14MG9iMjNwRHJIRkhwRERlSTN6dXdqSGpQVE1RMjF3N1g3cEs2TlJ6a0o5bVpaOVdvTEN5bW5CSXJOSWM?oc=5",
-   "data": "2026-12-02T06:38:23-03:00",
-   "encontrado_em": "2026-12-03T09:25:41.897175-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "JC Concursos",
-   "orgao": "AGU / PGFN",
-   "orgaos": [
-    "AGU / PGFN"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "agu",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "56fc83e0621dc97d",
-   "titulo": "Concurso AGU: Cebraspe é a banca organizadora das carreiras",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdUpJdU1OclBuVHJJVmV3MEtWY0VHWkw4NnVuTnF6UVpWdl83Mmg5d0gzU0VxczFNc25zVWxIdnFzenRzRExRdkVTSE1SRkZVako2MkpUSVRVbXpFV21lbkNjRmlVUWh1WUFWWGdKM0lLRE1DckFJbmZmRHhGLTFsYXlmcGFXQQ?oc=5",
-   "data": "2026-12-02T17:32:13-03:00",
-   "encontrado_em": "2026-12-03T09:25:41.894598-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Estratégia Carreiras Jurídicas",
-   "orgao": "AGU / PGFN",
-   "orgaos": [
-    "AGU / PGFN"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "agu",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "921b6a6ba77654bf",
-   "titulo": "AGU publica normas para concursos públicos das carreiras jurídicas da instituição — Advocacia-Geral da União",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZFdYMkt4aHpRdi1tTzk3aFJkRGJUZmNvQVlOY19UNXluY2ZzMkpxUkVYWHREcllJS3hLX2x1RGFOS0hfeVctV2xjU0NGR0M5dDA3MjhvOElSNk9fdG5lS3dqd2Z0RVRZM0hFVk80RVNaLW5RU3Y0eHBmSUFZS01NaDV6M2h3cjBjYWpRSkRQS0Fsb1VPb2pGUnpzajNZUXVXbC1DWDFnaG1CTUM1UW91X012OC1TZ1BtWjNfU3F3?oc=5",
-   "data": "2026-12-02T16:07:29-03:00",
-   "encontrado_em": "2026-12-03T09:25:41.891033-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Governo Federal",
-   "orgao": "AGU / PGFN",
-   "orgaos": [
-    "AGU / PGFN"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "agu",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "39cb0fccc017c4f9",
-   "titulo": "Concursos federais de dezembro: CGU faz prova dia 13",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81dW9qMWQ4aDVxVW5jQlF2TW5YV0RzVUtMek1LLTFoV1o3bkZSZEZfdEhIRFNXdmN4NTJ3dG01V2taVUFRNU10ZVVudXEteU5KSmpSRFpkZGh4WEdhY3A0RTZmUUJhbWIyNks4bW9kRTN2X19pVlFfUDhB?oc=5",
-   "data": "2026-12-02T15:40:50-03:00",
-   "encontrado_em": "2026-12-03T09:25:41.888249-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "folhadepatrocinio.com",
-   "orgao": "CGU / TCU",
-   "orgaos": [
-    "CGU / TCU"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "cgu",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
   }
  ],
  "avisos_recentes": {
@@ -10853,81 +10861,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-19T12:25:25.617568-03:00",
+   "ultima_tentativa": "2026-12-19T16:04:28.514009-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-19T12:25:25.617653-03:00",
+   "ultimo_ok": "2026-12-19T16:04:28.514033-03:00",
    "itens": 479,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-19T12:25:26.579437-03:00",
+   "ultima_tentativa": "2026-12-19T16:04:29.451556-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-19T12:25:26.579466-03:00",
-   "itens": 407,
+   "ultimo_ok": "2026-12-19T16:04:29.451576-03:00",
+   "itens": 410,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-19T12:25:26.662749-03:00",
+   "ultima_tentativa": "2026-12-19T16:04:29.562264-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-19T12:25:26.662772-03:00",
+   "ultimo_ok": "2026-12-19T16:04:29.562279-03:00",
    "itens": 30,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-19T12:25:27.190547-03:00",
+   "ultima_tentativa": "2026-12-19T16:04:29.930954-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-19T12:25:27.190553-03:00",
+   "ultimo_ok": "2026-12-19T16:04:29.930959-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-19T12:25:30.466722-03:00",
+   "ultima_tentativa": "2026-12-19T16:04:34.765497-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-19T12:25:30.466729-03:00",
+   "ultimo_ok": "2026-12-19T16:04:34.765502-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-19T12:25:32.226088-03:00",
+   "ultima_tentativa": "2026-12-19T16:04:36.467249-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-19T12:25:32.226111-03:00",
+   "ultimo_ok": "2026-12-19T16:04:36.467265-03:00",
    "itens": 85,
    "erro": null
   },
   "CEFET-MG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-19T12:25:33.188789-03:00",
+   "ultima_tentativa": "2026-12-19T16:04:38.957011-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-19T12:25:33.188813-03:00",
+   "ultimo_ok": "2026-12-19T16:04:38.957027-03:00",
    "itens": 5,
    "erro": null
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-19T12:25:34.255340-03:00",
+   "ultima_tentativa": "2026-12-19T16:04:40.110322-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-19T12:25:34.255369-03:00",
+   "ultimo_ok": "2026-12-19T16:04:40.110338-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-19T12:25:35.243117-03:00",
+   "ultima_tentativa": "2026-12-19T16:04:42.074102-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-19T12:25:35.243142-03:00",
+   "ultimo_ok": "2026-12-19T16:04:42.074119-03:00",
    "itens": 15,
    "erro": null
   },
@@ -10937,16 +10945,16 @@
  },
  "ultimo_resumo_semanal": "2026-12-14T02:36:12.363314-03:00",
  "semana": {
-  "verificacoes": 17,
+  "verificacoes": 18,
   "novidades": 11
  },
  "ultima_execucao": {
-  "quando": "2026-12-19T12:25:35.245593-03:00",
+  "quando": "2026-12-19T16:04:42.076389-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
   "notificados": 0,
-  "duracao_s": 22
+  "duracao_s": 26
  }
 }

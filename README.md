@@ -14,7 +14,7 @@ mesmo sem créditos.
 ## Últimos concursos encontrados
 
 <!-- LISTA:INICIO -->
-**Última verificação:** 19/12/2026 às 12:25 · fontes OK: 9/9
+**Última verificação:** 19/12/2026 às 16:04 · fontes OK: 9/9
 
 _Favoritos primeiro, depois abertos e previstos; BH antes do resto; até 2 notícias por órgão. Lista completa no painel._
 
@@ -49,7 +49,7 @@ _Favoritos primeiro, depois abertos e previstos; BH antes do resto; até 2 notí
 | 🟢 | IBGE | [Concurso IBGE 2026 inscrições abertas, veja o passo a passo](https://news.google.com/rss/articles/CBMijwFBVV95cUxNTExUQVRIU0x3dWJ1TkNjVkNwSnFSMXdWbkV1dzhQc3YySXI5QlVQd2N2X29aSmd3UFVnNmhrcVVuVXRBRE53N3hVWjBDeWpuWnl3MUNweGZvQ1FkUng2WGRuQm5zdUtQVnVxWFZCV3ZueTZQMnlfM3NZTER6TWR0VFJlYlJxYlRvWjUzdDJkMA?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 04/12 |
 | 🟡 | 🎯 AGU / PGFN | [Concurso AGU 403 vagas solicitadas! Inicial de R$ 8,7 mil](https://blog.grancursosonline.com.br/concurso-agu/) | 🇧🇷 Nacional (pode ter vaga em BH) | 18/12 |
 | 🟡 | 🎯 Ministérios (federal) | [Concurso ANPD 2026: edital sai até 23 de dezembro!](https://blog.grancursosonline.com.br/concurso-anpd-edital-ate-23-de-dezembro/) | 🇧🇷 Nacional (pode ter vaga em BH) | 16/12 |
-| 🟡 | AGU / PGFN | [AGU: 403 vagas aguardam autorização](https://news.google.com/rss/articles/CBMic0FVX3lxTE9XblVERGo1ZE5ndDNBeTljQk9vWFM0d3FSak43N1E3TnEwMVpvQVdpeGpQZVhCcHNzaEc1c25PSzJlSzNUQmFpeXR4d1hMeGFkYjJ6Qi1mckUzdHJvZENNMXVGb3V3b0QtU3ZIQlV5cC16TEU?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 18/12 |
+| 🟡 | Agências reguladoras | [Concurso ANEEL: 165 vagas solicitadas. Confira!](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1WjRubEtFTEI2Y3cyQTVjM2ZwcHZSa1FDYWRjZWd0Uk05RGhtUFhRTXlvd1pxRlZmUU83VXU5UXFLRXVCd1RkUy1YbGFFQjFWLUlOTTFfcjgwYW5vRndNT2xB?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 19/12 |
 
 🟢 edital/inscrições · 🟡 previsto/autorizado · ⭐ favorito · 🎯 sua área
 <!-- LISTA:FIM -->
