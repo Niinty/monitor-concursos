@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 59,
+ "execucoes": 60,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -1598,9 +1598,84 @@
   "37570d55a520c9b6": "2026-12-19T16:04:29.934611-03:00",
   "d4dd2b1076509e96": "2026-12-19T16:04:29.934611-03:00",
   "8b80fcb9c36f5d6d": "2026-12-19T16:04:29.937469-03:00",
-  "14d1cdf11e5588e3": "2026-12-19T16:04:29.937469-03:00"
+  "14d1cdf11e5588e3": "2026-12-19T16:04:29.937469-03:00",
+  "e6afcfc7e11b0a90": "2026-12-19T20:49:45.597086-03:00",
+  "900f09c34898cba5": "2026-12-19T20:49:45.597086-03:00",
+  "d044907b7c8d4b74": "2026-12-19T20:49:45.607315-03:00",
+  "256d26622cb1138f": "2026-12-19T20:49:45.607315-03:00",
+  "7dbaeac4de688859": "2026-12-19T20:49:45.615240-03:00",
+  "8c6a9b840001594b": "2026-12-19T20:49:45.615240-03:00"
  },
  "historico": [
+  {
+   "id": "7dbaeac4de688859",
+   "titulo": "Marinha abre processo seletivo com 678 vagas em várias partes do Brasil",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVVpZT21vamdvc3V3SEpnY2VFRm9GWHQ4am1PUWpuTl9qeVZVLUpBMi05UVhOaFZxZWZDc1hTUkRQQkE0UmcwenV6OFdVZEpjS09DejExeDBONG80TTh4dWdZS3h3Ui1VWWZpUDhKc0RuVV9BUk10UGFId3pfVjF1TXpLdFZiUU8ySjEtQW43ZkNxQW1ncWFMZVRVSzZzbWJHbDVlT0pvQjBEcU5aMGd3bVNacXg2U1HSAb8BQVVfeXFMTmZnMW9Fci1vNTRTWG54MFBVZ1huR3AyVFZxMTZUakJpUXMzcGMwSkU0X0Nic21OUW1MbVU0MWUyWC1YQW1XbFhXblo2YjJIQXNyMFozbzk1R19DWjN3WWNWUkFKSllNdEw4MzNOMDBVV1dlSGJxZ3g4N29UblJFNktEWUlVeTZscUVzYjRwWG9rdEx4NkJfRHBKR0tTRWVLT3pLWUhCaTVod05lR3piYnBJem16UTZGQXJCNmJLMHM?oc=5",
+   "data": "2026-12-14T08:17:03-03:00",
+   "encontrado_em": "2026-12-19T20:49:45.613124-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "DOL",
+   "orgao": "Marinha",
+   "orgaos": [
+    "Marinha"
+   ],
+   "local": "nacional",
+   "fase": "aberto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "notícia não é de agora"
+  },
+  {
+   "id": "d044907b7c8d4b74",
+   "titulo": "Concurso Receita Federal: saiu o edital; inscrições abrem em 21/12",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OdGduYks4NmRsX25SbWhFMmlWZjdGMFZvWWN6U3lpOGRWWUNFcm5wVjM5RGU2VVdVazRhMVlBczFwWEpIeFFjZHMwUTBzRThUTkF6U2RNU1dGTU02TXZQSEhiWkp1NUlXaEl2eGMwOW82WnpIQzFZczZB?oc=5",
+   "data": "2026-12-19T15:32:05-03:00",
+   "encontrado_em": "2026-12-19T20:49:45.605281-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Monster Concursos",
+   "orgao": "Receita Federal",
+   "orgaos": [
+    "Receita Federal"
+   ],
+   "local": "nacional",
+   "fase": "aberto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "mesmo órgão já avisado há pouco"
+  },
+  {
+   "id": "e6afcfc7e11b0a90",
+   "titulo": "CNU e concursos federais: governo autoriza chamar mais 950 aprovados; veja quantas vagas cada órgão tem",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fT1lKWnEwYWxyTzdJUWFzZzE3ZXFTVFZ2cThKQkI5ZUJyT0U3RWE5Z3VJclVXLU9iV05nVnNkSjZhU2EwNHBYdXNraVViUER3ZWxOUURzXzBhM0w4YWZHYTByakpQenZQYzBBVU1JcDY2N1ZSRFdUWG52WQ?oc=5",
+   "data": "2026-12-17T12:56:14-03:00",
+   "encontrado_em": "2026-12-19T20:49:45.594624-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Quero Bolsa",
+   "orgao": "CNU (Concurso Nacional Unificado)",
+   "orgaos": [
+    "CNU (Concurso Nacional Unificado)"
+   ],
+   "local": "nacional",
+   "fase": "andamento",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": "CNU",
+   "notificado": false,
+   "obs": "notícia não é de agora"
+  },
   {
    "id": "8b80fcb9c36f5d6d",
    "titulo": "PND 2026: mais de 2 mil municípios aderentes",
@@ -10758,75 +10833,6 @@
    "favorito": "CNU",
    "notificado": false,
    "obs": "mesmo órgão já avisado há pouco"
-  },
-  {
-   "id": "4aafa1277d5155fe",
-   "titulo": "E-books Estratégicos para o Concurso Bacen 2027",
-   "resumo": "E-books Estratégicos para o Concurso Bacen 2027 com 100% de desconto por tempo limitado A publicação do novo edital do Concurso BACEN (Banco Central do Brasil) é iminente após a definição da Fundação Getúlio Vargas como a banca organizadora. Por se tratar de um certame extremamente visado, não será ",
-   "url": "https://concursos.estrategia.com/portal/e-books-estrategicos-concurso-bacen/",
-   "data": "2026-12-03T09:00:00-03:00",
-   "encontrado_em": "2026-12-03T09:25:42.922076-03:00",
-   "fonte": "Estratégia Concursos (blog)",
-   "tipo_fonte": "rss",
-   "veiculo": "",
-   "orgao": "Banco Central",
-   "orgaos": [
-    "Banco Central"
-   ],
-   "local": "nacional",
-   "fase": "previsto",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "c0e6953cfb26b15f",
-   "titulo": "Concurso AGU: Cebraspe é definido como banca das quatro carreiras jurídicas e do ENAP!",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPblZTWlgxQ3ZHOGh6WnFONGFjYjNUdkJBc185MnNRbHFUakFQc3lQMEZxMEEyUkFGSERwMDRJcVhsamRLN1hpYXRVOTdQNmZYcVFGNktiTVhrNFhRRG0weFJBdHh1cFVka0VCeDRJRnU4ZW9MbnNhVURnTlVGWS0yZmRQMWxGb1pWckFGUHdTWWJCd3BLNnhLM1F6NnA2RVhQTFI2T01LMFdyYlhUTFF1Nl9tZUlCa1NRaThYa3lB?oc=5",
-   "data": "2026-12-02T17:32:09-03:00",
-   "encontrado_em": "2026-12-03T09:25:41.902030-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Magistrar",
-   "orgao": "AGU / PGFN",
-   "orgaos": [
-    "AGU / PGFN"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "agu",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "d5a14f83f9a651f8",
-   "titulo": "Concurso CGU: sai convocação para as provas de auditor",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVWUwRUc0MzE1eWdWLWhwV3ZZTEFmSGZQTW9aSlJGTlIwYzRMVHQ3d3hVRDdtQm1SbHlMRzNXcVlmZnVQQ3NYWGt4amZMUWs0TERLa1FzTFpQVUYtM3R2ZkRsVGg5NlhIeEJoZk1nSUstNU80Sy1XZjhMd0pDSzFkbkJ4Ni1ReVZET1R3UGJKdXdReWczRWc?oc=5",
-   "data": "2026-12-02T08:56:00-03:00",
-   "encontrado_em": "2026-12-03T09:25:41.899759-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Degrau Cultural",
-   "orgao": "CGU / TCU",
-   "orgaos": [
-    "CGU / TCU"
-   ],
-   "local": "nacional",
-   "fase": "andamento",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "cgu",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
   }
  ],
  "avisos_recentes": {
@@ -10861,81 +10867,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-19T16:04:28.514009-03:00",
+   "ultima_tentativa": "2026-12-19T20:49:45.585840-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-19T16:04:28.514033-03:00",
-   "itens": 479,
+   "ultimo_ok": "2026-12-19T20:49:45.585868-03:00",
+   "itens": 484,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-19T16:04:29.451556-03:00",
+   "ultima_tentativa": "2026-12-19T20:49:46.229313-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-19T16:04:29.451576-03:00",
-   "itens": 410,
+   "ultimo_ok": "2026-12-19T20:49:46.229333-03:00",
+   "itens": 412,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-19T16:04:29.562264-03:00",
+   "ultima_tentativa": "2026-12-19T20:49:46.292747-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-19T16:04:29.562279-03:00",
+   "ultimo_ok": "2026-12-19T20:49:46.292762-03:00",
    "itens": 30,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-19T16:04:29.930954-03:00",
+   "ultima_tentativa": "2026-12-19T20:49:46.708008-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-19T16:04:29.930959-03:00",
+   "ultimo_ok": "2026-12-19T20:49:46.708014-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-19T16:04:34.765497-03:00",
+   "ultima_tentativa": "2026-12-19T20:49:49.919339-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-19T16:04:34.765502-03:00",
+   "ultimo_ok": "2026-12-19T20:49:49.919345-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-19T16:04:36.467249-03:00",
+   "ultima_tentativa": "2026-12-19T20:49:51.648847-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-19T16:04:36.467265-03:00",
+   "ultimo_ok": "2026-12-19T20:49:51.648864-03:00",
    "itens": 85,
    "erro": null
   },
   "CEFET-MG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-19T16:04:38.957011-03:00",
+   "ultima_tentativa": "2026-12-19T20:49:52.584916-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-19T16:04:38.957027-03:00",
+   "ultimo_ok": "2026-12-19T20:49:52.584933-03:00",
    "itens": 5,
    "erro": null
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-19T16:04:40.110322-03:00",
+   "ultima_tentativa": "2026-12-19T20:49:56.210690-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-19T16:04:40.110338-03:00",
+   "ultimo_ok": "2026-12-19T20:49:56.210708-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-19T16:04:42.074102-03:00",
+   "ultima_tentativa": "2026-12-19T20:49:56.474860-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-19T16:04:42.074119-03:00",
+   "ultimo_ok": "2026-12-19T20:49:56.474878-03:00",
    "itens": 15,
    "erro": null
   },
@@ -10945,16 +10951,16 @@
  },
  "ultimo_resumo_semanal": "2026-12-14T02:36:12.363314-03:00",
  "semana": {
-  "verificacoes": 18,
+  "verificacoes": 19,
   "novidades": 11
  },
  "ultima_execucao": {
-  "quando": "2026-12-19T16:04:42.076389-03:00",
+  "quando": "2026-12-19T20:49:56.476728-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
   "notificados": 0,
-  "duracao_s": 26
+  "duracao_s": 23
  }
 }
