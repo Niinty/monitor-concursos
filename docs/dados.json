@@ -1,15 +1,15 @@
 {
  "versao": "1.0",
- "gerado_em": "2026-12-20T12:39:15.078474-03:00",
- "execucoes": 61,
+ "gerado_em": "2026-12-20T16:16:24.335034-03:00",
+ "execucoes": 62,
  "ultima_execucao": {
-  "quando": "2026-12-20T12:39:15.059014-03:00",
+  "quando": "2026-12-20T16:16:24.320545-03:00",
   "gatilho": "schedule",
   "modo": "normal",
-  "fontes_ok": 7,
+  "fontes_ok": 8,
   "fontes_ativas": 9,
   "notificados": 0,
-  "duracao_s": 155
+  "duracao_s": 92
  },
  "fontes": [
   {
@@ -25,25 +25,25 @@
    "nome": "Google Notícias",
    "tipo": "google_news",
    "status": "ok",
-   "ultimo_ok": "2026-12-20T12:36:53.243739-03:00",
+   "ultimo_ok": "2026-12-20T16:15:04.580038-03:00",
    "erro": null,
-   "itens": 480,
+   "itens": 482,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Sudeste (MG)",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-20T12:36:54.327328-03:00",
+   "ultimo_ok": "2026-12-20T16:15:05.242713-03:00",
    "erro": null,
-   "itens": 411,
+   "itens": 413,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Nacional",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-20T12:36:54.434529-03:00",
+   "ultimo_ok": "2026-12-20T16:15:05.308815-03:00",
    "erro": null,
    "itens": 30,
    "falhas_seguidas": 0
@@ -52,7 +52,7 @@
    "nome": "Estratégia Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-20T12:36:55.095906-03:00",
+   "ultimo_ok": "2026-12-20T16:15:05.712533-03:00",
    "erro": null,
    "itens": 10,
    "falhas_seguidas": 0
@@ -61,7 +61,7 @@
    "nome": "Gran Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-20T12:36:58.054229-03:00",
+   "ultimo_ok": "2026-12-20T16:15:08.344573-03:00",
    "erro": null,
    "itens": 30,
    "falhas_seguidas": 0
@@ -69,11 +69,11 @@
   {
    "nome": "UFMG — página de concursos",
    "tipo": "pagina",
-   "status": "erro",
-   "ultimo_ok": "2026-12-19T20:49:51.648864-03:00",
-   "erro": "o site não respondeu (fora do ar, ou bloqueia acessos de fora do Brasil)",
+   "status": "ok",
+   "ultimo_ok": "2026-12-20T16:15:09.963111-03:00",
+   "erro": null,
    "itens": 85,
-   "falhas_seguidas": 1
+   "falhas_seguidas": 0
   },
   {
    "nome": "CEFET-MG — concursos",
@@ -82,13 +82,13 @@
    "ultimo_ok": "2026-12-19T20:49:52.584933-03:00",
    "erro": "o site não respondeu (fora do ar, ou bloqueia acessos de fora do Brasil)",
    "itens": 5,
-   "falhas_seguidas": 1
+   "falhas_seguidas": 2
   },
   {
    "nome": "IFMG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-20T12:39:13.634781-03:00",
+   "ultimo_ok": "2026-12-20T16:16:23.177415-03:00",
    "erro": null,
    "itens": 6,
    "falhas_seguidas": 0
@@ -97,7 +97,7 @@
    "nome": "TRT-3 — concursos de servidores",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-20T12:39:15.056254-03:00",
+   "ultimo_ok": "2026-12-20T16:16:24.318437-03:00",
    "erro": null,
    "itens": 15,
    "falhas_seguidas": 0
@@ -113,6 +113,57 @@
   }
  ],
  "itens": [
+  {
+   "id": "39ab526346520a10",
+   "titulo": "Concurso DPU 2027: 183 vagas previstas",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9INW9HQUFQRVR6b3BXakdXdmZlN05LRjd4SVlxU1FYQWFiLVRHNHA0OXYwRnZsV1VoeVZlc0ktR0ZLS09EUmJnQXBHSkJWRlJXdGJCbnNsSmRhQy1URXVVeGd3eUZObmZ0N3FNNTd2U0hJSjQ?oc=5",
+   "data": "2026-12-18T10:07:46-03:00",
+   "encontrado_em": "2026-12-20T16:15:04.616927-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Monster Concursos",
+   "orgao": "DPU (Defensoria da União)",
+   "local": "nacional",
+   "fase": "previsto",
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "592e3ced63c47cfb",
+   "titulo": "Concurso PF: novo edital é esperado para 2027",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMnRfUHJZZ0t2M2tQYWJWNEVJcnFQZlZ2TTBJVVZETkVtZFBySnc5TUpiRjhDa2FVY2ROWUExVlI0WVhpanEtcE5adGVodlluNFFRd05wSmRDWkF2MkdwelJSeDhKUDl2bzJDNXZGOWdEeDJIUTVudHZhbVNia0k1eVc0TUU0blZjTHdZ?oc=5",
+   "data": "2026-12-20T13:11:22-03:00",
+   "encontrado_em": "2026-12-20T16:15:04.600540-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Blog Gran Cursos Online",
+   "orgao": "Polícia Federal",
+   "local": "nacional",
+   "fase": "previsto",
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "9c08f2dab776dff4",
+   "titulo": "Concurso PF 2027: diretor-geral tem expectativa de novo edital",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SRlE2RUJ3UXZKUkNwWW12WFhkSndscHVMczQyelNuNm1FNkJ2UWNEblZ1MHc1dFVDQUFSdDNjcmZpVmdGZ2tFb2g3cGdYWmZaRVBZTWY2R1VPU1dRdGNGbTVRanJvd2g1MEI0ZjYtb3M1TWNaM1dHRDJjZFJaYTQ?oc=5",
+   "data": "2026-12-20T13:06:00-03:00",
+   "encontrado_em": "2026-12-20T16:15:04.597819-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Qconcursos Folha Dirigida",
+   "orgao": "Polícia Federal",
+   "local": "nacional",
+   "fase": "previsto",
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "9243b06fde454251",
    "titulo": "Receita Federal: IPI na Importação",
@@ -5154,57 +5205,6 @@
    "encontrado_em": "2026-12-07T20:42:11.195981-03:00",
    "fonte": "Google Notícias",
    "veiculo": "Acre Agora",
-   "orgao": "Receita Federal",
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "593e706242703469",
-   "titulo": "Concurso Receita Federal: saiu o extrato com a banca no DOU",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUTdPM3V4VTh1LUxORVVrVGVMWGVFczRqX2ZVcUt1RWxFakd5VTBuYkJfcVI3c1VSQlMzRE11V2MtUUhNSGV1S1J0SDFETHlaRE9rOUlzQW81ZUh3QkdJNzh5bUdQRXhwVFFsZGFUNFNNMmdMRHJPMFBMbC1ubTNhVDhOamZzUWhxcGZNNTlPeVZObHNodC13OVdKY2nSAZwBQVVfeXFMUFE3TzN1eFU4dS1MTkVVa1RlTFhlRXM0al9mVXFLdUVsRWpHeVUwbmJCX3FSN3NVUkJTM0RNdVdjLVFITUhldUtSdEgxREx5WkRPazlJc0FvNWVId0JHSTc4eW1HUEV4cFRRbGRhVDRTTTJnTERyTzBQTGwtbm0zYVQ4Tmpmc1FocXBmTTU5T3lWTmxzaHQtdzlXSmNp?oc=5",
-   "data": "2026-12-07T06:29:26-03:00",
-   "encontrado_em": "2026-12-07T20:42:11.191428-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "Estratégia Concursos",
-   "orgao": "Receita Federal",
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "b3281c5d3e036d8b",
-   "titulo": "Concurso Receita Federal: Urgente! Assinado contrato com banca para 146 vagas; edital iminente",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZkJPVmM2MWU2S18tazhlUnhqUTJtczl3RGJUejQzLVUxajJDUzR5OUluV0lNVGw0UTNXUEt1Tm05RVN0TDlDSEtnTUNnM1ROQzlTUEJnV2djaEd6VmFoS0lVX2VvRExHTjQyTjRrNnVHaGdINkhqQnNnS1IxQmw5NlhZWlU0RE5sd0FKb3ExMENDejlCcjJlbmRjTmNmNTVvZlgwWWFnNHV1d1g3U2xjMVU0R091Mll2d3A0dTY5SkJETnM4d1BNaXY1LVV5VWtlRUFR0gHYAUFVX3lxTFAySnozRmFzdGhYMEY0UkZuOG5uT042QkRVYUhsSm5xRjdDVHlsaGNEelk2QkZxRFhFM2VGanFJS0JNZUpEYWZQbU5vdlZTTFJ0dEpTQUlDUTRmOGtsOVpLbHJ3TUI1WDhtVWRmWjRDNTNFRnc0UHdkODRiaDdDRmJaZFdmMWRFQkRWdnVKa2hzTklzRHpsbUJjeGU0bzBJR1UwTHI3R25EaWpkVVNiYnE1UEFrS3dxME4wdTJQb1JmRUpVazNXR2dUZTNaLXp4SnFxN3duOFVTQg?oc=5",
-   "data": "2026-12-07T06:43:21-03:00",
-   "encontrado_em": "2026-12-07T20:42:11.186176-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "JC Concursos",
-   "orgao": "Receita Federal",
-   "local": "nacional",
-   "fase": "previsto",
-   "minha_area": false,
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "039f5e49856e687c",
-   "titulo": "Concurso Receita Federal: publicado extrato do contrato com a FGV",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUDdoZG5vNVYxeW56dkZKQ2RYVzJKcWo0UVl6b01KZl8waE1JN1lXZWJzS2dRUUhuRDg3ejA2dHRTeTM1LThuNml4UVVrNWdrbklNSnk3NDc1Z3B0Q2ZSV3VGUXFIbWtvMlEtbG43ZEhkWndJcjhSLUdaNnlieXd2UlhrN1VGOWVtTWU0ZTVwSXduODVXczBTeW9qdER3dWx5RThCdUY5YTAyZw?oc=5",
-   "data": "2026-12-07T06:34:00-03:00",
-   "encontrado_em": "2026-12-07T20:42:11.182255-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "Central de Concursos",
    "orgao": "Receita Federal",
    "local": "nacional",
    "fase": null,

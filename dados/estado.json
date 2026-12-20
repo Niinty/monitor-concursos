@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 61,
+ "execucoes": 62,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -1612,9 +1612,84 @@
   "165789d5f4933cf4": "2026-12-20T12:36:53.275560-03:00",
   "3f7bc78efa6933ef": "2026-12-20T12:36:53.275560-03:00",
   "9243b06fde454251": "2026-12-20T12:36:55.099197-03:00",
-  "b4c025ce631f5e17": "2026-12-20T12:36:55.099197-03:00"
+  "b4c025ce631f5e17": "2026-12-20T12:36:55.099197-03:00",
+  "9c08f2dab776dff4": "2026-12-20T16:15:04.600200-03:00",
+  "d4a7b45aa04fdbf7": "2026-12-20T16:15:04.600200-03:00",
+  "592e3ced63c47cfb": "2026-12-20T16:15:04.602676-03:00",
+  "0353bae1724cae75": "2026-12-20T16:15:04.602676-03:00",
+  "39ab526346520a10": "2026-12-20T16:15:04.618949-03:00",
+  "329df76d73a0da7f": "2026-12-20T16:15:04.618949-03:00"
  },
  "historico": [
+  {
+   "id": "39ab526346520a10",
+   "titulo": "Concurso DPU 2027: 183 vagas previstas",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9INW9HQUFQRVR6b3BXakdXdmZlN05LRjd4SVlxU1FYQWFiLVRHNHA0OXYwRnZsV1VoeVZlc0ktR0ZLS09EUmJnQXBHSkJWRlJXdGJCbnNsSmRhQy1URXVVeGd3eUZObmZ0N3FNNTd2U0hJSjQ?oc=5",
+   "data": "2026-12-18T10:07:46-03:00",
+   "encontrado_em": "2026-12-20T16:15:04.616927-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Monster Concursos",
+   "orgao": "DPU (Defensoria da União)",
+   "orgaos": [
+    "DPU (Defensoria da União)"
+   ],
+   "local": "nacional",
+   "fase": "previsto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "592e3ced63c47cfb",
+   "titulo": "Concurso PF: novo edital é esperado para 2027",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMnRfUHJZZ0t2M2tQYWJWNEVJcnFQZlZ2TTBJVVZETkVtZFBySnc5TUpiRjhDa2FVY2ROWUExVlI0WVhpanEtcE5adGVodlluNFFRd05wSmRDWkF2MkdwelJSeDhKUDl2bzJDNXZGOWdEeDJIUTVudHZhbVNia0k1eVc0TUU0blZjTHdZ?oc=5",
+   "data": "2026-12-20T13:11:22-03:00",
+   "encontrado_em": "2026-12-20T16:15:04.600540-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Blog Gran Cursos Online",
+   "orgao": "Polícia Federal",
+   "orgaos": [
+    "Polícia Federal"
+   ],
+   "local": "nacional",
+   "fase": "previsto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "9c08f2dab776dff4",
+   "titulo": "Concurso PF 2027: diretor-geral tem expectativa de novo edital",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SRlE2RUJ3UXZKUkNwWW12WFhkSndscHVMczQyelNuNm1FNkJ2UWNEblZ1MHc1dFVDQUFSdDNjcmZpVmdGZ2tFb2g3cGdYWmZaRVBZTWY2R1VPU1dRdGNGbTVRanJvd2g1MEI0ZjYtb3M1TWNaM1dHRDJjZFJaYTQ?oc=5",
+   "data": "2026-12-20T13:06:00-03:00",
+   "encontrado_em": "2026-12-20T16:15:04.597819-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Qconcursos Folha Dirigida",
+   "orgao": "Polícia Federal",
+   "orgaos": [
+    "Polícia Federal"
+   ],
+   "local": "nacional",
+   "fase": "previsto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "9243b06fde454251",
    "titulo": "Receita Federal: IPI na Importação",
@@ -10772,76 +10847,6 @@
    "favorito": "UFMG",
    "notificado": true,
    "obs": ""
-  },
-  {
-   "id": "7821be3384cc4c1c",
-   "titulo": "Concurso CEFET-MG 2026: Prepare-se com Cursos do Qconcursos",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLUJVOThLNGtuMC1Ra2VoRlpQQ3JrU2NNS1JReGtaVmx5aWJGRE4yYVM2RmZnY3BvSk56WlRWQ3o3VEZPZXptd0hJb0FkNlFmQmNnTFVJTjRNLS14NW1sTnpkeDdheGZqMFYyWjNRd1d0b3N5d29Oa01NdXV4SVUzQ2RsVjB4VkxXdjF3X3N5MG5LeUFaRmc?oc=5",
-   "data": "2026-11-27T05:00:00-03:00",
-   "encontrado_em": "2026-12-03T14:12:24.324430-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Qconcursos",
-   "orgao": "CEFET-MG",
-   "orgaos": [
-    "CEFET-MG"
-   ],
-   "local": "bh",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": "CEFET-MG",
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "989907d40b94741f",
-   "titulo": "Concurso Colégio Naval: provas aplicadas",
-   "resumo": "O Concurso Colégio Naval está com o ciclo de ingresso 2027 em andamento. O edital foi publicado em 1º de abril de 2026, com 156 vagas para formação de alunos da Marinha do Brasil. As provas objetivas foram previstas para 1º e 2 de agosto de 2026, e a situação mais recente é de provas…",
-   "url": "https://blog.grancursosonline.com.br/concurso-marinha-colegio-naval-cpacn/",
-   "data": "2026-12-02T15:09:57-03:00",
-   "encontrado_em": "2026-12-03T09:25:46.246740-03:00",
-   "fonte": "Gran Concursos (blog)",
-   "tipo_fonte": "rss",
-   "veiculo": "",
-   "orgao": "Marinha",
-   "orgaos": [
-    "Marinha"
-   ],
-   "local": "nacional",
-   "fase": "aberto",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": null,
-   "notificado": true,
-   "obs": ""
-  },
-  {
-   "id": "0f85ae2ec132a6b3",
-   "titulo": "Concurso MGI: autorizada a nomeação de 124 excedentes!",
-   "resumo": "O Concurso MGI, do Ministério da Gestão e da Inovação em Serviços Públicos, teve autorizada a nomeação de 124 candidatos excedentes aprovados no certame realizado por meio do Concurso Nacional Unificado (CNU) 2025. A Portaria MGI nº 9.776, de 30 de novembro de 2026, contempla os cargos de Analista T",
-   "url": "https://blog.grancursosonline.com.br/concurso-mgi/",
-   "data": "2026-12-02T16:36:27-03:00",
-   "encontrado_em": "2026-12-03T09:25:46.242073-03:00",
-   "fonte": "Gran Concursos (blog)",
-   "tipo_fonte": "rss",
-   "veiculo": "",
-   "orgao": "CNU (Concurso Nacional Unificado)",
-   "orgaos": [
-    "CNU (Concurso Nacional Unificado)",
-    "Ministérios (federal)"
-   ],
-   "local": "nacional",
-   "fase": "andamento",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": "CNU",
-   "notificado": false,
-   "obs": "mesmo órgão já avisado há pouco"
   }
  ],
  "avisos_recentes": {
@@ -10876,61 +10881,61 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-20T12:36:53.243717-03:00",
+   "ultima_tentativa": "2026-12-20T16:15:04.580007-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-20T12:36:53.243739-03:00",
-   "itens": 480,
+   "ultimo_ok": "2026-12-20T16:15:04.580038-03:00",
+   "itens": 482,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-20T12:36:54.327310-03:00",
+   "ultima_tentativa": "2026-12-20T16:15:05.242690-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-20T12:36:54.327328-03:00",
-   "itens": 411,
+   "ultimo_ok": "2026-12-20T16:15:05.242713-03:00",
+   "itens": 413,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-20T12:36:54.434513-03:00",
+   "ultima_tentativa": "2026-12-20T16:15:05.308796-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-20T12:36:54.434529-03:00",
+   "ultimo_ok": "2026-12-20T16:15:05.308815-03:00",
    "itens": 30,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-20T12:36:55.095901-03:00",
+   "ultima_tentativa": "2026-12-20T16:15:05.712526-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-20T12:36:55.095906-03:00",
+   "ultimo_ok": "2026-12-20T16:15:05.712533-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-20T12:36:58.054224-03:00",
+   "ultima_tentativa": "2026-12-20T16:15:08.344567-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-20T12:36:58.054229-03:00",
+   "ultimo_ok": "2026-12-20T16:15:08.344573-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
-   "falhas_seguidas": 1,
+   "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-20T12:38:10.404048-03:00",
-   "ok": false,
-   "ultimo_ok": "2026-12-19T20:49:51.648864-03:00",
+   "ultima_tentativa": "2026-12-20T16:15:09.963090-03:00",
+   "ok": true,
+   "ultimo_ok": "2026-12-20T16:15:09.963111-03:00",
    "itens": 85,
-   "erro": "o site não respondeu (fora do ar, ou bloqueia acessos de fora do Brasil)"
+   "erro": null
   },
   "CEFET-MG — concursos": {
-   "falhas_seguidas": 1,
+   "falhas_seguidas": 2,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-20T12:39:12.377305-03:00",
+   "ultima_tentativa": "2026-12-20T16:16:22.026482-03:00",
    "ok": false,
    "ultimo_ok": "2026-12-19T20:49:52.584933-03:00",
    "itens": 5,
@@ -10939,18 +10944,18 @@
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-20T12:39:13.634766-03:00",
+   "ultima_tentativa": "2026-12-20T16:16:23.177396-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-20T12:39:13.634781-03:00",
+   "ultimo_ok": "2026-12-20T16:16:23.177415-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-20T12:39:15.056239-03:00",
+   "ultima_tentativa": "2026-12-20T16:16:24.318418-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-20T12:39:15.056254-03:00",
+   "ultimo_ok": "2026-12-20T16:16:24.318437-03:00",
    "itens": 15,
    "erro": null
   },
@@ -10960,16 +10965,16 @@
  },
  "ultimo_resumo_semanal": "2026-12-14T02:36:12.363314-03:00",
  "semana": {
-  "verificacoes": 20,
+  "verificacoes": 21,
   "novidades": 11
  },
  "ultima_execucao": {
-  "quando": "2026-12-20T12:39:15.059014-03:00",
+  "quando": "2026-12-20T16:16:24.320545-03:00",
   "gatilho": "schedule",
   "modo": "normal",
-  "fontes_ok": 7,
+  "fontes_ok": 8,
   "fontes_ativas": 9,
   "notificados": 0,
-  "duracao_s": 155
+  "duracao_s": 92
  }
 }
