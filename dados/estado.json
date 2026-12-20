@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 60,
+ "execucoes": 61,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -1604,9 +1604,109 @@
   "d044907b7c8d4b74": "2026-12-19T20:49:45.607315-03:00",
   "256d26622cb1138f": "2026-12-19T20:49:45.607315-03:00",
   "7dbaeac4de688859": "2026-12-19T20:49:45.615240-03:00",
-  "8c6a9b840001594b": "2026-12-19T20:49:45.615240-03:00"
+  "8c6a9b840001594b": "2026-12-19T20:49:45.615240-03:00",
+  "f7a576d4c9948224": "2026-12-20T12:36:53.256670-03:00",
+  "70bfd00c0681812a": "2026-12-20T12:36:53.256670-03:00",
+  "5d33f4dc29dd45c2": "2026-12-20T12:36:53.261649-03:00",
+  "8b6d058723c36f73": "2026-12-20T12:36:53.261649-03:00",
+  "165789d5f4933cf4": "2026-12-20T12:36:53.275560-03:00",
+  "3f7bc78efa6933ef": "2026-12-20T12:36:53.275560-03:00",
+  "9243b06fde454251": "2026-12-20T12:36:55.099197-03:00",
+  "b4c025ce631f5e17": "2026-12-20T12:36:55.099197-03:00"
  },
  "historico": [
+  {
+   "id": "9243b06fde454251",
+   "titulo": "Receita Federal: IPI na Importação",
+   "resumo": "O IPI na importação é um dos temas relevantes de Legislação Aduaneira para os concursos da Receita Federal. O Imposto sobre Produtos Industrializados pode incidir sobre produtos de procedência estrangeira, seguindo regras específicas quanto ao fato gerador, à base de cálculo, às alíquotas e ao recol",
+   "url": "https://concursos.estrategia.com/portal/receita-federal-ipi-importacao/",
+   "data": "2026-12-20T11:35:00-03:00",
+   "encontrado_em": "2026-12-20T12:36:55.096365-03:00",
+   "fonte": "Estratégia Concursos (blog)",
+   "tipo_fonte": "rss",
+   "veiculo": "",
+   "orgao": "Receita Federal",
+   "orgaos": [
+    "Receita Federal"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "165789d5f4933cf4",
+   "titulo": "Concurso Receita Federal 2026: edital confirma disciplinas!",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNlN4U2RENE5JaVowbC1sRW5JUGR2OHVTVm0yUC1IVU8yZHlGTHJlbDM3ME9nMko0UURQN3ppUE8wemJ4OGNIRU40dDNCalRVM1NRWmV2ekpOU0wtajF0Z2QwSng3TkhmWEYxd1JzOEFVZDZRWERQQm9GdE9KNlNZNllkWjNzZ1pUYnJrLXhYZFRHcnc?oc=5",
+   "data": "2026-12-20T10:10:00-03:00",
+   "encontrado_em": "2026-12-20T12:36:53.272591-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Blog Gran Cursos Online",
+   "orgao": "Receita Federal",
+   "orgaos": [
+    "Receita Federal"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "5d33f4dc29dd45c2",
+   "titulo": "Concurso Ministério da Saúde: inscrições para 759 vagas terminam segunda (21) às 20h; salário até R$ 10.354,29",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYzhPZzFTZHJhWk9zUFVLNGlIelhwZmozZmdJLTJBT1dqd09IX0E4N0J5NkpWQzhBRGRuTW9UWVlzS21DNlZHWkpscEh1RlQ0NXk2eHQwNHpIVE5nQXFWWUxyRHlpUVczYzF0LUR6MTRxd0pfa0s1N1N3RnE4TXNQYmVnWXhNUDZBdm5ZVmpzTzFENmdQTWNwdA?oc=5",
+   "data": "2026-12-20T08:58:36-03:00",
+   "encontrado_em": "2026-12-20T12:36:53.256906-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Imprensa 24h",
+   "orgao": "Ministérios (federal)",
+   "orgaos": [
+    "Ministérios (federal)"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "ministerio da saude",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "f7a576d4c9948224",
+   "titulo": "Receita Federal abre concurso com 146 vagas de auditor e analista; inscrições começam na segunda (21)",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRHhZVXRSeUlIeklWZVdsWHMtOXF5V1FocmJsLXVjQzZRYklHajNLS2l0a09vMG4zVWtsTmpXRnI4LURxYWhyS2RwaW9MbDJjRkk4aWx0d1ZCRUttYWRCZ0NJVGZvcFRxdFA2T0ZESVltYjRwbld5ZVc4V0FlRnRqUVRHaFVnaGJYT3o5UnkwMlppLW9rcjFxZWY0dGVKRks2d2RXN3lWQlNhNDJkQVc5Q3FRTnBreGJqWG0xd2NIQnZoeG1ZMWYzaXFB?oc=5",
+   "data": "2026-12-20T12:20:00-03:00",
+   "encontrado_em": "2026-12-20T12:36:53.252838-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Por Dentro de Tudo",
+   "orgao": "Receita Federal",
+   "orgaos": [
+    "Receita Federal"
+   ],
+   "local": "nacional",
+   "fase": "aberto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "mesmo órgão já avisado há pouco"
+  },
   {
    "id": "7dbaeac4de688859",
    "titulo": "Marinha abre processo seletivo com 678 vagas em várias partes do Brasil",
@@ -10742,97 +10842,6 @@
    "favorito": "CNU",
    "notificado": false,
    "obs": "mesmo órgão já avisado há pouco"
-  },
-  {
-   "id": "81c3aed596227bfb",
-   "titulo": "Gran 14 anos: quais os 14 concursos para ficar de olho em 2027",
-   "resumo": "O Gran completa 14 anos e, para marcar a data, reunimos 14 concursos para ficar de olho em 2027! A lista inclui órgãos federais e seleções estaduais em áreas como administração, fiscalização, segurança pública, saúde, bancos, controle, advocacia pública e tribunais. A lista reúne seleções de abrangê",
-   "url": "https://blog.grancursosonline.com.br/gran-14-anos-concursos-para-ficar-de-olho-2027/",
-   "data": "2026-12-02T18:31:57-03:00",
-   "encontrado_em": "2026-12-03T09:25:46.238355-03:00",
-   "fonte": "Gran Concursos (blog)",
-   "tipo_fonte": "rss",
-   "veiculo": "",
-   "orgao": "Órgão federal",
-   "orgaos": [],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "f668c25a10cf92f4",
-   "titulo": "Concurso AGU Unificado: SAIU ato normativo; banca definida!",
-   "resumo": "Novidades sobre o concurso AGU Unificado! A Advocacia-Geral da União definiu o Cebraspe como a banca organizadora dos próximos editais de ingresso para a carreira jurídica da instituição. Anteriormente, a AGU publicou, no Diário Oficial da União, de 2 de dezembro, três atos normativos que estabelece",
-   "url": "https://blog.grancursosonline.com.br/concurso-agu-unificado/",
-   "data": "2026-12-02T18:32:43-03:00",
-   "encontrado_em": "2026-12-03T09:25:46.235961-03:00",
-   "fonte": "Gran Concursos (blog)",
-   "tipo_fonte": "rss",
-   "veiculo": "",
-   "orgao": "AGU / PGFN",
-   "orgaos": [
-    "AGU / PGFN"
-   ],
-   "local": "nacional",
-   "fase": "previsto",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "agu",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "e10b57f70d4912c7",
-   "titulo": "Concurso Bacen: veto mantém nível médio para Técnico!",
-   "resumo": "Reviravolta importante para quem acompanha o concurso Bacen: o cargo de Técnico do Banco Central do Brasil continuará exigindo apenas nível médio! A definição foi oficializada no Diário Oficial da União (DOU) desta quinta-feira, 3 de dezembro de 2026, por meio do veto presidencial ao artigo 6º da le",
-   "url": "https://blog.grancursosonline.com.br/concurso-bacen-veto-mantem-nivel-medio-2026/",
-   "data": "2026-12-03T08:45:39-03:00",
-   "encontrado_em": "2026-12-03T09:25:46.233292-03:00",
-   "fonte": "Gran Concursos (blog)",
-   "tipo_fonte": "rss",
-   "veiculo": "",
-   "orgao": "Banco Central",
-   "orgaos": [
-    "Banco Central"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "bea3680785f6fde1",
-   "titulo": "CNU 1: MGI convoca 1.388 aprovados em lista de espera",
-   "resumo": "A sexta chamada da lista de espera do CNU 1 contempla 1.388 candidatos do cadastro de reserva e amplia o preenchimento de vagas no Executivo federal O CNU (Concurso Nacional Unificado) teve uma nova convocação de candidatos da lista de espera da primeira edição (2024). Dessa vez, foram convocadas 1.",
-   "url": "https://concursos.estrategia.com/portal/cnu-1-mgi-convoca-1388-aprovados-lista-de-espera/",
-   "data": "2026-12-03T08:47:21-03:00",
-   "encontrado_em": "2026-12-03T09:25:42.924854-03:00",
-   "fonte": "Estratégia Concursos (blog)",
-   "tipo_fonte": "rss",
-   "veiculo": "",
-   "orgao": "CNU (Concurso Nacional Unificado)",
-   "orgaos": [
-    "CNU (Concurso Nacional Unificado)",
-    "Ministérios (federal)"
-   ],
-   "local": "nacional",
-   "fase": "andamento",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": "CNU",
-   "notificado": false,
-   "obs": "mesmo órgão já avisado há pouco"
   }
  ],
  "avisos_recentes": {
@@ -10867,81 +10876,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-19T20:49:45.585840-03:00",
+   "ultima_tentativa": "2026-12-20T12:36:53.243717-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-19T20:49:45.585868-03:00",
-   "itens": 484,
+   "ultimo_ok": "2026-12-20T12:36:53.243739-03:00",
+   "itens": 480,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-19T20:49:46.229313-03:00",
+   "ultima_tentativa": "2026-12-20T12:36:54.327310-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-19T20:49:46.229333-03:00",
-   "itens": 412,
+   "ultimo_ok": "2026-12-20T12:36:54.327328-03:00",
+   "itens": 411,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-19T20:49:46.292747-03:00",
+   "ultima_tentativa": "2026-12-20T12:36:54.434513-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-19T20:49:46.292762-03:00",
+   "ultimo_ok": "2026-12-20T12:36:54.434529-03:00",
    "itens": 30,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-19T20:49:46.708008-03:00",
+   "ultima_tentativa": "2026-12-20T12:36:55.095901-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-19T20:49:46.708014-03:00",
+   "ultimo_ok": "2026-12-20T12:36:55.095906-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-19T20:49:49.919339-03:00",
+   "ultima_tentativa": "2026-12-20T12:36:58.054224-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-19T20:49:49.919345-03:00",
+   "ultimo_ok": "2026-12-20T12:36:58.054229-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
-   "falhas_seguidas": 0,
+   "falhas_seguidas": 1,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-19T20:49:51.648847-03:00",
-   "ok": true,
+   "ultima_tentativa": "2026-12-20T12:38:10.404048-03:00",
+   "ok": false,
    "ultimo_ok": "2026-12-19T20:49:51.648864-03:00",
    "itens": 85,
-   "erro": null
+   "erro": "o site não respondeu (fora do ar, ou bloqueia acessos de fora do Brasil)"
   },
   "CEFET-MG — concursos": {
-   "falhas_seguidas": 0,
+   "falhas_seguidas": 1,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-19T20:49:52.584916-03:00",
-   "ok": true,
+   "ultima_tentativa": "2026-12-20T12:39:12.377305-03:00",
+   "ok": false,
    "ultimo_ok": "2026-12-19T20:49:52.584933-03:00",
    "itens": 5,
-   "erro": null
+   "erro": "o site não respondeu (fora do ar, ou bloqueia acessos de fora do Brasil)"
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-19T20:49:56.210690-03:00",
+   "ultima_tentativa": "2026-12-20T12:39:13.634766-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-19T20:49:56.210708-03:00",
+   "ultimo_ok": "2026-12-20T12:39:13.634781-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-19T20:49:56.474860-03:00",
+   "ultima_tentativa": "2026-12-20T12:39:15.056239-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-19T20:49:56.474878-03:00",
+   "ultimo_ok": "2026-12-20T12:39:15.056254-03:00",
    "itens": 15,
    "erro": null
   },
@@ -10951,16 +10960,16 @@
  },
  "ultimo_resumo_semanal": "2026-12-14T02:36:12.363314-03:00",
  "semana": {
-  "verificacoes": 19,
+  "verificacoes": 20,
   "novidades": 11
  },
  "ultima_execucao": {
-  "quando": "2026-12-19T20:49:56.476728-03:00",
+  "quando": "2026-12-20T12:39:15.059014-03:00",
   "gatilho": "schedule",
   "modo": "normal",
-  "fontes_ok": 9,
+  "fontes_ok": 7,
   "fontes_ativas": 9,
   "notificados": 0,
-  "duracao_s": 23
+  "duracao_s": 155
  }
 }
