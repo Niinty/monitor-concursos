@@ -14,7 +14,7 @@ mesmo sem créditos.
 ## Últimos concursos encontrados
 
 <!-- LISTA:INICIO -->
-**Última verificação:** 20/12/2026 às 16:16 · fontes OK: 8/9
+**Última verificação:** 20/12/2026 às 21:22 · fontes OK: 8/9
 
 _Favoritos primeiro, depois abertos e previstos; BH antes do resto; até 2 notícias por órgão. Lista completa no painel._
 
@@ -49,7 +49,7 @@ _Favoritos primeiro, depois abertos e previstos; BH antes do resto; até 2 notí
 | 🟢 | IBGE | [Concurso IBGE 2026 inscrições abertas, veja o passo a passo](https://news.google.com/rss/articles/CBMijwFBVV95cUxNTExUQVRIU0x3dWJ1TkNjVkNwSnFSMXdWbkV1dzhQc3YySXI5QlVQd2N2X29aSmd3UFVnNmhrcVVuVXRBRE53N3hVWjBDeWpuWnl3MUNweGZvQ1FkUng2WGRuQm5zdUtQVnVxWFZCV3ZueTZQMnlfM3NZTER6TWR0VFJlYlJxYlRvWjUzdDJkMA?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 04/12 |
 | 🟡 | 🎯 AGU / PGFN | [Concurso AGU 403 vagas solicitadas! Inicial de R$ 8,7 mil](https://blog.grancursosonline.com.br/concurso-agu/) | 🇧🇷 Nacional (pode ter vaga em BH) | 18/12 |
 | 🟡 | 🎯 Ministérios (federal) | [Concurso ANPD 2026: edital sai até 23 de dezembro!](https://blog.grancursosonline.com.br/concurso-anpd-edital-ate-23-de-dezembro/) | 🇧🇷 Nacional (pode ter vaga em BH) | 16/12 |
-| 🟡 | DPU (Defensoria da União) | [Concurso DPU 2027: 183 vagas previstas](https://news.google.com/rss/articles/CBMic0FVX3lxTE9INW9HQUFQRVR6b3BXakdXdmZlN05LRjd4SVlxU1FYQWFiLVRHNHA0OXYwRnZsV1VoeVZlc0ktR0ZLS09EUmJnQXBHSkJWRlJXdGJCbnNsSmRhQy1URXVVeGd3eUZObmZ0N3FNNTd2U0hJSjQ?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 20/12 |
+| 🟡 | DPU (Defensoria da União) | [Concurso DPU: acordo prevê novo edital; acompanhe!](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGQ1lnQm5BZ0x1Sll5ellSd0ZkZ1pZNzNDTU9tT1l4dVJOZDRYcGRoV2wtR05qdTJmSG9QRldDb0VYVDNqVkVQMTljcGozR1FndWVDRWdHQ0lRZFJmVXY4?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 20/12 |
 
 🟢 edital/inscrições · 🟡 previsto/autorizado · ⭐ favorito · 🎯 sua área
 <!-- LISTA:FIM -->

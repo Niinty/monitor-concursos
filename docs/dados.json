@@ -1,15 +1,15 @@
 {
  "versao": "1.0",
- "gerado_em": "2026-12-20T16:16:24.335034-03:00",
- "execucoes": 62,
+ "gerado_em": "2026-12-20T21:22:20.039042-03:00",
+ "execucoes": 63,
  "ultima_execucao": {
-  "quando": "2026-12-20T16:16:24.320545-03:00",
+  "quando": "2026-12-20T21:22:20.021677-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 8,
   "fontes_ativas": 9,
   "notificados": 0,
-  "duracao_s": 92
+  "duracao_s": 72
  },
  "fontes": [
   {
@@ -25,25 +25,25 @@
    "nome": "Google Notícias",
    "tipo": "google_news",
    "status": "ok",
-   "ultimo_ok": "2026-12-20T16:15:04.580038-03:00",
+   "ultimo_ok": "2026-12-20T21:21:20.685507-03:00",
    "erro": null,
-   "itens": 482,
+   "itens": 483,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Sudeste (MG)",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-20T16:15:05.242713-03:00",
+   "ultimo_ok": "2026-12-20T21:21:21.345070-03:00",
    "erro": null,
-   "itens": 413,
+   "itens": 419,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Nacional",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-20T16:15:05.308815-03:00",
+   "ultimo_ok": "2026-12-20T21:21:21.396064-03:00",
    "erro": null,
    "itens": 30,
    "falhas_seguidas": 0
@@ -52,7 +52,7 @@
    "nome": "Estratégia Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-20T16:15:05.712533-03:00",
+   "ultimo_ok": "2026-12-20T21:21:21.726434-03:00",
    "erro": null,
    "itens": 10,
    "falhas_seguidas": 0
@@ -61,7 +61,7 @@
    "nome": "Gran Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-20T16:15:08.344573-03:00",
+   "ultimo_ok": "2026-12-20T21:21:24.571043-03:00",
    "erro": null,
    "itens": 30,
    "falhas_seguidas": 0
@@ -70,7 +70,7 @@
    "nome": "UFMG — página de concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-20T16:15:09.963111-03:00",
+   "ultimo_ok": "2026-12-20T21:21:25.967519-03:00",
    "erro": null,
    "itens": 85,
    "falhas_seguidas": 0
@@ -82,13 +82,13 @@
    "ultimo_ok": "2026-12-19T20:49:52.584933-03:00",
    "erro": "o site não respondeu (fora do ar, ou bloqueia acessos de fora do Brasil)",
    "itens": 5,
-   "falhas_seguidas": 2
+   "falhas_seguidas": 3
   },
   {
    "nome": "IFMG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-20T16:16:23.177415-03:00",
+   "ultimo_ok": "2026-12-20T21:22:18.931650-03:00",
    "erro": null,
    "itens": 6,
    "falhas_seguidas": 0
@@ -97,7 +97,7 @@
    "nome": "TRT-3 — concursos de servidores",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-20T16:16:24.318437-03:00",
+   "ultimo_ok": "2026-12-20T21:22:19.835852-03:00",
    "erro": null,
    "itens": 15,
    "falhas_seguidas": 0
@@ -113,6 +113,57 @@
   }
  ],
  "itens": [
+  {
+   "id": "83ca0882c8e60d6b",
+   "titulo": "Concurso IBGE 2027: 27 mil vagas e provas em 21/01!",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tek11S25kbjdjb0NRYXItZVZoQTRRekpwUlhPLVNqS0Q1ZlVwVUtYUFlXYUtXYkUxNV9aZ21SS0tBdTQtajY4QUo2ZFJKQ1ZxMmlyNDlyVnZncVpUdlRZLUtIWUjSAaABQVVfeXFMUEYzdHIxYW95djIwa0laa1hJblJwOG5Zc1E5VkVBYlMzWTNnRl9BNUZmQTVpcFpQd0k4RWFwZEExVDhiSHVUU1J5a0xHNUpiTWhfOEVUaUxkOWJjNC1QZU5DeHI5RGdqV1BKTDRaS1U0Y0Z1NTA2X0Q4d2I1VTRJYmVYOUppMXFndVYzbVd4Yml5U0ptQnBFQi02bW9nMzFnQQ?oc=5",
+   "data": "2026-12-18T06:18:00-03:00",
+   "encontrado_em": "2026-12-20T21:21:20.703939-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Estratégia Concursos",
+   "orgao": "IBGE",
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "fd5617c827360b5e",
+   "titulo": "Concurso DPU: acordo prevê novo edital; acompanhe!",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGQ1lnQm5BZ0x1Sll5ellSd0ZkZ1pZNzNDTU9tT1l4dVJOZDRYcGRoV2wtR05qdTJmSG9QRldDb0VYVDNqVkVQMTljcGozR1FndWVDRWdHQ0lRZFJmVXY4?oc=5",
+   "data": "2026-12-18T11:00:00-03:00",
+   "encontrado_em": "2026-12-20T21:21:20.701233-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Blog Gran Cursos Online",
+   "orgao": "DPU (Defensoria da União)",
+   "local": "nacional",
+   "fase": "previsto",
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "b82a3851e9255b6f",
+   "titulo": "Concurso do CRF-MG com salário de R$ 8.889 encerra inscrições amanhã",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPekNYejFzZEdWT1BsWDN1d3l0UVlSZjB2T0VwNzh4LWNIT3pENFpKdFpYQU5GZVBOcGt0YzN6aDJhZVVKci0wV09hMTJzNjhBWkZ6UnczemVma0ozRXpXVFVweEV2T3dTOWNfQVNnSzVBMk9tWkpoaE5zaWpOTkI0MHlqSU9LOUJCSWxXdWh5SmFJN29tVV9LbG9VbUhKOF9WbDd4Q0pmYUU3bHM4eVJSYVFGSmNGeU5tdHBraWRQenpsQ0dYdzln?oc=5",
+   "data": "2026-12-20T19:31:37-03:00",
+   "encontrado_em": "2026-12-20T21:21:20.691101-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "TV Sim Brasil",
+   "orgao": "Conselho profissional (autarquia federal)",
+   "local": "mg",
+   "fase": null,
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "39ab526346520a10",
    "titulo": "Concurso DPU 2027: 183 vagas previstas",
@@ -5157,57 +5208,6 @@
    "orgao": "Conselho profissional (autarquia federal)",
    "local": "mg",
    "fase": "andamento",
-   "minha_area": false,
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "ee54c32ff0a6257d",
-   "titulo": "Concurso Transpetro: gabaritos preliminares divulgados",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQ1ktWEt1OHRwaGxncVMzVEJaY1k0SHJuZzJUTGJiZnoxUjctOHg3dk5vcFdzanEyOWlTRDhjeU5MdmpzU0FUT1NMYWFKWUNramgzTVdtajZRRXJnTWtOZjM0OTNtREU5Z2JoUWZTSDdmWXN1UE9nYmtTLV9VSlNxZ2NQczZBVHRObUE?oc=5",
-   "data": "2026-12-07T11:07:39-03:00",
-   "encontrado_em": "2026-12-07T20:42:11.205959-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "Blog Gran Cursos Online",
-   "orgao": "Petrobras (REGAP Betim)",
-   "local": "nacional",
-   "fase": "andamento",
-   "minha_area": false,
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "4f171069d7c7c257",
-   "titulo": "Concurso Transpetro: editais com 4.171 vagas são publicados",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Nc1BndEkwaG1ud1J6Y2o4WFNzakV6WDVreXBnTG5teExjdjhDVG4zVWxkZDdSTFFxellRVmdUN3l1RnVZN1dpN2VEZWE1SVNMVGlIQnRCM3hIZ0otY3F5aUFVUmpCS2dHUk5QWUpsTQ?oc=5",
-   "data": "2026-12-07T13:07:23-03:00",
-   "encontrado_em": "2026-12-07T20:42:11.200580-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "Qconcursos Folha Dirigida",
-   "orgao": "Petrobras (REGAP Betim)",
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "a1fe6e0eb6d86261",
-   "titulo": "Concurso da Receita Federal tem edital esperado para dezembro",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZWlyS1Bac1Joei0tekJoMXl3clZ5eGJOa0ZicEhtSHhJOVc3MlFEM2JSU09GOE10dlptWWhzSlRNU1AzNncxanZMRVZKX2g4Z0pSZjlMSHR0U2JCZmR4aXB0TkRSSUduLUdJQlpyVUZweGxjS25MR2pkMTUtVjI4ck45SkPSAYwBQVVfeXFMTlJXZ1VjaDdtLS11T19JcXJwdnRUTFZWa2ZwVkN3ZURvQ1oxZ200ODVyY1hhclNPOHVCZFB4QXZVR3JNNHpzU05wSTJ6bFZOdGRLbnFtaVdUNmFvWmhZVDZSNjJpMVZEV1NuSlR1NVc3aUJVTlRxZW5ucEJFNXo1TkdTYUlJVG5sdFFxLTQ?oc=5",
-   "data": "2026-12-07T14:07:09-03:00",
-   "encontrado_em": "2026-12-07T20:42:11.195981-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "Acre Agora",
-   "orgao": "Receita Federal",
-   "local": "nacional",
-   "fase": null,
    "minha_area": false,
    "favorito": null,
    "notificado": false,

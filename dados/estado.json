@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 62,
+ "execucoes": 63,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -1618,9 +1618,84 @@
   "592e3ced63c47cfb": "2026-12-20T16:15:04.602676-03:00",
   "0353bae1724cae75": "2026-12-20T16:15:04.602676-03:00",
   "39ab526346520a10": "2026-12-20T16:15:04.618949-03:00",
-  "329df76d73a0da7f": "2026-12-20T16:15:04.618949-03:00"
+  "329df76d73a0da7f": "2026-12-20T16:15:04.618949-03:00",
+  "b82a3851e9255b6f": "2026-12-20T21:21:20.693912-03:00",
+  "6134f9ed2edaf3d0": "2026-12-20T21:21:20.693912-03:00",
+  "fd5617c827360b5e": "2026-12-20T21:21:20.703711-03:00",
+  "7afe8f835983e339": "2026-12-20T21:21:20.703711-03:00",
+  "83ca0882c8e60d6b": "2026-12-20T21:21:20.706424-03:00",
+  "072268e5b135d0f3": "2026-12-20T21:21:20.706424-03:00"
  },
  "historico": [
+  {
+   "id": "83ca0882c8e60d6b",
+   "titulo": "Concurso IBGE 2027: 27 mil vagas e provas em 21/01!",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tek11S25kbjdjb0NRYXItZVZoQTRRekpwUlhPLVNqS0Q1ZlVwVUtYUFlXYUtXYkUxNV9aZ21SS0tBdTQtajY4QUo2ZFJKQ1ZxMmlyNDlyVnZncVpUdlRZLUtIWUjSAaABQVVfeXFMUEYzdHIxYW95djIwa0laa1hJblJwOG5Zc1E5VkVBYlMzWTNnRl9BNUZmQTVpcFpQd0k4RWFwZEExVDhiSHVUU1J5a0xHNUpiTWhfOEVUaUxkOWJjNC1QZU5DeHI5RGdqV1BKTDRaS1U0Y0Z1NTA2X0Q4d2I1VTRJYmVYOUppMXFndVYzbVd4Yml5U0ptQnBFQi02bW9nMzFnQQ?oc=5",
+   "data": "2026-12-18T06:18:00-03:00",
+   "encontrado_em": "2026-12-20T21:21:20.703939-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Estratégia Concursos",
+   "orgao": "IBGE",
+   "orgaos": [
+    "IBGE"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "fd5617c827360b5e",
+   "titulo": "Concurso DPU: acordo prevê novo edital; acompanhe!",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGQ1lnQm5BZ0x1Sll5ellSd0ZkZ1pZNzNDTU9tT1l4dVJOZDRYcGRoV2wtR05qdTJmSG9QRldDb0VYVDNqVkVQMTljcGozR1FndWVDRWdHQ0lRZFJmVXY4?oc=5",
+   "data": "2026-12-18T11:00:00-03:00",
+   "encontrado_em": "2026-12-20T21:21:20.701233-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Blog Gran Cursos Online",
+   "orgao": "DPU (Defensoria da União)",
+   "orgaos": [
+    "DPU (Defensoria da União)"
+   ],
+   "local": "nacional",
+   "fase": "previsto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "b82a3851e9255b6f",
+   "titulo": "Concurso do CRF-MG com salário de R$ 8.889 encerra inscrições amanhã",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPekNYejFzZEdWT1BsWDN1d3l0UVlSZjB2T0VwNzh4LWNIT3pENFpKdFpYQU5GZVBOcGt0YzN6aDJhZVVKci0wV09hMTJzNjhBWkZ6UnczemVma0ozRXpXVFVweEV2T3dTOWNfQVNnSzVBMk9tWkpoaE5zaWpOTkI0MHlqSU9LOUJCSWxXdWh5SmFJN29tVV9LbG9VbUhKOF9WbDd4Q0pmYUU3bHM4eVJSYVFGSmNGeU5tdHBraWRQenpsQ0dYdzln?oc=5",
+   "data": "2026-12-20T19:31:37-03:00",
+   "encontrado_em": "2026-12-20T21:21:20.691101-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "TV Sim Brasil",
+   "orgao": "Conselho profissional (autarquia federal)",
+   "orgaos": [
+    "Conselho profissional (autarquia federal)"
+   ],
+   "local": "mg",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "crf mg",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "39ab526346520a10",
    "titulo": "Concurso DPU 2027: 183 vagas previstas",
@@ -10778,75 +10853,6 @@
    "favorito": null,
    "notificado": false,
    "obs": "fase não avisada"
-  },
-  {
-   "id": "1bc9dfe7396d98c1",
-   "titulo": "Concurso Receita Federal: coordenadora reforça edital este mês",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQX05XVEpzVEVyMjhidVNpOEhJb0xyMVFXRnZNV0loVzgyb3hSamIwS1NDcGZVRUJUWnp2NGlMX3VsRjg3bjZ5TjFuX3V4UHAxRjNxSFpYaVZVLWdpejlMU1Zpd3dfakJnZHpqVTZKRWJaNHpmUTRqQ094bENwTVk0RXdhNzR4dw?oc=5",
-   "data": "2026-12-03T10:53:45-03:00",
-   "encontrado_em": "2026-12-03T14:12:24.337403-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Qconcursos Folha Dirigida",
-   "orgao": "Receita Federal",
-   "orgaos": [
-    "Receita Federal"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "b9f42b5ca266bfcf",
-   "titulo": "Concurso PRF: seleção e banca previstas em 2027? 533 vagas solicitadas!",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93NmZvNjF3SGJlTG9ITll0S0dlaHF1ZVZyMk5kLTMtZFZtVFZBVmh0enA2c2x4NDFOWG5pckhyVnA1aFZVb0tSTENjLWpEaG51YWNvaDJWd2FqM2JyS01DREZMdVFQY0FhY2szRzBhY2Y?oc=5",
-   "data": "2026-12-01T05:00:00-03:00",
-   "encontrado_em": "2026-12-03T14:12:24.333718-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Nova Concursos",
-   "orgao": "PRF",
-   "orgaos": [
-    "PRF"
-   ],
-   "local": "nacional",
-   "fase": "previsto",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "94e65b63be6cc202",
-   "titulo": "UFMG abre 274 vagas em Artes Visuais, Cinema de Animação, Design de Moda e Música",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNnlORFpsVjd1TDJKMGpsN0pBVll5aEpmOFhhQjRoNDF1a0VoNFpIUlRvWHluNzd2d3Z1bEkzek5nS2dpdDhVWVJOTHZUWlRGQXBZRHloSUpySXVaNjh4cF9WQTRSbVlkNERrbXFlMXVaMFhTX0ljY0ZZXzI4WVFSWlI1NUxBeENQQXQyU3B0NnN1X1FzQkZuc3JncTFMQmZ6dkk1S3JJd29wZw?oc=5",
-   "data": "2026-12-03T12:27:17-03:00",
-   "encontrado_em": "2026-12-03T14:12:24.328794-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "PEBSP",
-   "orgao": "UFMG",
-   "orgaos": [
-    "UFMG"
-   ],
-   "local": "bh",
-   "fase": "aberto",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": "UFMG",
-   "notificado": true,
-   "obs": ""
   }
  ],
  "avisos_recentes": {
@@ -10881,61 +10887,61 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-20T16:15:04.580007-03:00",
+   "ultima_tentativa": "2026-12-20T21:21:20.685486-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-20T16:15:04.580038-03:00",
-   "itens": 482,
+   "ultimo_ok": "2026-12-20T21:21:20.685507-03:00",
+   "itens": 483,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-20T16:15:05.242690-03:00",
+   "ultima_tentativa": "2026-12-20T21:21:21.345053-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-20T16:15:05.242713-03:00",
-   "itens": 413,
+   "ultimo_ok": "2026-12-20T21:21:21.345070-03:00",
+   "itens": 419,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-20T16:15:05.308796-03:00",
+   "ultima_tentativa": "2026-12-20T21:21:21.396051-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-20T16:15:05.308815-03:00",
+   "ultimo_ok": "2026-12-20T21:21:21.396064-03:00",
    "itens": 30,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-20T16:15:05.712526-03:00",
+   "ultima_tentativa": "2026-12-20T21:21:21.726429-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-20T16:15:05.712533-03:00",
+   "ultimo_ok": "2026-12-20T21:21:21.726434-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-20T16:15:08.344567-03:00",
+   "ultima_tentativa": "2026-12-20T21:21:24.571037-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-20T16:15:08.344573-03:00",
+   "ultimo_ok": "2026-12-20T21:21:24.571043-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-20T16:15:09.963090-03:00",
+   "ultima_tentativa": "2026-12-20T21:21:25.967500-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-20T16:15:09.963111-03:00",
+   "ultimo_ok": "2026-12-20T21:21:25.967519-03:00",
    "itens": 85,
    "erro": null
   },
   "CEFET-MG — concursos": {
-   "falhas_seguidas": 2,
-   "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-20T16:16:22.026482-03:00",
+   "falhas_seguidas": 3,
+   "alerta_enviado": true,
+   "ultima_tentativa": "2026-12-20T21:22:18.043319-03:00",
    "ok": false,
    "ultimo_ok": "2026-12-19T20:49:52.584933-03:00",
    "itens": 5,
@@ -10944,18 +10950,18 @@
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-20T16:16:23.177396-03:00",
+   "ultima_tentativa": "2026-12-20T21:22:18.931635-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-20T16:16:23.177415-03:00",
+   "ultimo_ok": "2026-12-20T21:22:18.931650-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-20T16:16:24.318418-03:00",
+   "ultima_tentativa": "2026-12-20T21:22:19.835833-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-20T16:16:24.318437-03:00",
+   "ultimo_ok": "2026-12-20T21:22:19.835852-03:00",
    "itens": 15,
    "erro": null
   },
@@ -10965,16 +10971,16 @@
  },
  "ultimo_resumo_semanal": "2026-12-14T02:36:12.363314-03:00",
  "semana": {
-  "verificacoes": 21,
+  "verificacoes": 22,
   "novidades": 11
  },
  "ultima_execucao": {
-  "quando": "2026-12-20T16:16:24.320545-03:00",
+  "quando": "2026-12-20T21:22:20.021677-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 8,
   "fontes_ativas": 9,
   "notificados": 0,
-  "duracao_s": 92
+  "duracao_s": 72
  }
 }
