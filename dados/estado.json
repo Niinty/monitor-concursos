@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 64,
+ "execucoes": 65,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -1672,9 +1672,63 @@
   "c7cf6397e3cbf634": "2026-12-21T16:44:11.764226-03:00",
   "bee87664564dca8e": "2026-12-21T16:44:11.764226-03:00",
   "07057f2558877dd3": "2026-12-21T16:44:11.767231-03:00",
-  "260847ae38a86967": "2026-12-21T16:44:11.767231-03:00"
+  "260847ae38a86967": "2026-12-21T16:44:11.767231-03:00",
+  "fdd59f6356398b10": "2026-12-21T19:30:21.101404-03:00",
+  "c8f55799227e2ad4": "2026-12-21T19:30:21.101404-03:00",
+  "c44172c48fd316db": "2026-12-21T19:30:21.104602-03:00",
+  "af25851ced820552": "2026-12-21T19:30:21.104602-03:00",
+  "0b3828e5f1aa9c0b": "2026-12-21T19:30:21.105814-03:00",
+  "3dec6b3c786eb6dc": "2026-12-21T19:30:21.105814-03:00",
+  "e0d47dc3b8d4b899": "2026-12-21T19:30:26.813863-03:00",
+  "4d569ccabe688231": "2026-12-21T19:30:26.813863-03:00"
  },
  "historico": [
+  {
+   "id": "e0d47dc3b8d4b899",
+   "titulo": "Prova Nacional Docente: MEC lança painel de editais",
+   "resumo": "O Ministério da Educação (MEC) lançou o Painel de Editais de Seleção de Professores, uma plataforma que reúne concursos públicos e processos seletivos simplificados que utilizam a nota da Prova Nacional Docente (PND). A ferramenta foi apresentada em 15 de dezembro, mesma data de divulgação dos resul",
+   "url": "https://blog.grancursosonline.com.br/prova-nacional-docente-mec-lanca-painel-de-editais/",
+   "data": "2026-12-21T16:54:43-03:00",
+   "encontrado_em": "2026-12-21T19:30:26.810830-03:00",
+   "fonte": "Gran Concursos (blog)",
+   "tipo_fonte": "rss",
+   "veiculo": "",
+   "orgao": "Ministérios (federal)",
+   "orgaos": [
+    "Ministérios (federal)"
+   ],
+   "local": "nacional",
+   "fase": "andamento",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "ministerio da educacao",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "c44172c48fd316db",
+   "titulo": "Concurso Receita Federal: como estuda quem mira cargo de auditor?",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR2ZfS3BVaFdvc1A5XzZTb1FrUjRJTGZfZDRzalhTa3U3SFNhZU1ZMFE4eUFIeUV3Uno1WDBJVFdjRFZGS3h0MnVNd2xNNWh6Xzg2d0xZTTJaMndFR2NzOWVMajluWC0tekJPc2kwRExMbUEway0wZXZTd2lzOFl4Tg?oc=5",
+   "data": "2026-12-19T10:00:00-03:00",
+   "encontrado_em": "2026-12-21T19:30:21.101573-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Qconcursos Folha Dirigida",
+   "orgao": "Receita Federal",
+   "orgaos": [
+    "Receita Federal"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "07057f2558877dd3",
    "titulo": "Concurso EAM: Saiba todos os detalhes!",
@@ -10854,52 +10908,6 @@
    "favorito": null,
    "notificado": false,
    "obs": "fase não avisada"
-  },
-  {
-   "id": "820ddec736450bb8",
-   "titulo": "Concurso AGU Unificado: termo de referência é publicado e novo edital é iminente",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ2V2R1NMYks1cjREbzRpWlBUTVl4b1ktaVJJbkJ0R1kwNjlQcmZfb0c3SHBRZWtKQ200UWJDLTRSR0hZbE02NWJPdy1QT2hXalpYemJvRVBPSk9YYU5oU1hRY1VNb2RBTmZkQWZIRENPbl95eGJhcU5oMmlONnRaS1dHT1dLTXRkSEV3dmFUcktXU1JjNmZneGhFazNRS2NKQ1JobVVwcVNfTGJ3MzJyT1NDRjNnWm1HX0lGaVNxWE0xUG12b1Z0aw?oc=5",
-   "data": "2026-12-03T17:40:25-03:00",
-   "encontrado_em": "2026-12-03T17:58:25.192443-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Ceisc",
-   "orgao": "AGU / PGFN",
-   "orgaos": [
-    "AGU / PGFN"
-   ],
-   "local": "nacional",
-   "fase": "previsto",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "agu",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "e553bbaa772a9064",
-   "titulo": "Concurso Advogado Transpetro: provas em 06/12; confira!",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xMzNXaTliZzlDamtvelZONUE3Z0luM2RTZnNMLXNuTkVPWHBrOU42b3FzcGRnd2dqVFVwallFVnFVbnl0NFYtcFh0UTV5Um1uWnBKUXVWUGxVZ3U4VkU4RThld1Y4ejJONG1EUWRCSQ?oc=5",
-   "data": "2026-12-01T05:00:00-03:00",
-   "encontrado_em": "2026-12-03T17:58:25.185354-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Estratégia Carreiras Jurídicas",
-   "orgao": "Petrobras (REGAP Betim)",
-   "orgaos": [
-    "Petrobras (REGAP Betim)"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
   }
  ],
  "avisos_recentes": {
@@ -10934,81 +10942,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-21T16:44:06.865039-03:00",
+   "ultima_tentativa": "2026-12-21T19:30:21.070966-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-21T16:44:06.865068-03:00",
-   "itens": 484,
+   "ultimo_ok": "2026-12-21T19:30:21.070991-03:00",
+   "itens": 480,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-21T16:44:07.415998-03:00",
+   "ultima_tentativa": "2026-12-21T19:30:21.886329-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-21T16:44:07.416021-03:00",
-   "itens": 417,
+   "ultimo_ok": "2026-12-21T19:30:21.886351-03:00",
+   "itens": 426,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-21T16:44:07.461162-03:00",
+   "ultima_tentativa": "2026-12-21T19:30:21.978436-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-21T16:44:07.461182-03:00",
+   "ultimo_ok": "2026-12-21T19:30:21.978454-03:00",
    "itens": 29,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-21T16:44:07.812782-03:00",
+   "ultima_tentativa": "2026-12-21T19:30:22.506239-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-21T16:44:07.812789-03:00",
+   "ultimo_ok": "2026-12-21T19:30:22.506245-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-21T16:44:11.762025-03:00",
+   "ultima_tentativa": "2026-12-21T19:30:26.808653-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-21T16:44:11.762031-03:00",
+   "ultimo_ok": "2026-12-21T19:30:26.808660-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
-   "falhas_seguidas": 1,
+   "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-21T16:45:25.552083-03:00",
-   "ok": false,
-   "ultimo_ok": "2026-12-20T21:21:25.967519-03:00",
+   "ultima_tentativa": "2026-12-21T19:30:28.312120-03:00",
+   "ok": true,
+   "ultimo_ok": "2026-12-21T19:30:28.312139-03:00",
    "itens": 85,
-   "erro": "o site não respondeu (fora do ar, ou bloqueia acessos de fora do Brasil)"
+   "erro": null
   },
   "CEFET-MG — concursos": {
-   "falhas_seguidas": 4,
-   "alerta_enviado": true,
-   "ultima_tentativa": "2026-12-21T16:46:38.538546-03:00",
-   "ok": false,
-   "ultimo_ok": "2026-12-19T20:49:52.584933-03:00",
+   "falhas_seguidas": 0,
+   "alerta_enviado": false,
+   "ultima_tentativa": "2026-12-21T19:30:29.218896-03:00",
+   "ok": true,
+   "ultimo_ok": "2026-12-21T19:30:29.218914-03:00",
    "itens": 5,
-   "erro": "o site não respondeu (fora do ar, ou bloqueia acessos de fora do Brasil)"
+   "erro": null
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-21T16:46:39.493966-03:00",
+   "ultima_tentativa": "2026-12-21T19:30:30.314094-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-21T16:46:39.493988-03:00",
+   "ultimo_ok": "2026-12-21T19:30:30.314112-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-21T16:46:39.697380-03:00",
+   "ultima_tentativa": "2026-12-21T19:30:30.636521-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-21T16:46:39.697401-03:00",
+   "ultimo_ok": "2026-12-21T19:30:30.636540-03:00",
    "itens": 15,
    "erro": null
   },
@@ -11018,16 +11026,16 @@
  },
  "ultimo_resumo_semanal": "2026-12-21T16:46:40.777278-03:00",
  "semana": {
-  "verificacoes": 0,
+  "verificacoes": 1,
   "novidades": 0
  },
  "ultima_execucao": {
-  "quando": "2026-12-21T16:46:40.830316-03:00",
+  "quando": "2026-12-21T19:30:30.907723-03:00",
   "gatilho": "schedule",
   "modo": "normal",
-  "fontes_ok": 7,
+  "fontes_ok": 9,
   "fontes_ativas": 9,
-  "notificados": 1,
-  "duracao_s": 166
+  "notificados": 0,
+  "duracao_s": 22
  }
 }

@@ -1,15 +1,15 @@
 {
  "versao": "1.0",
- "gerado_em": "2026-12-21T16:46:40.843408-03:00",
- "execucoes": 64,
+ "gerado_em": "2026-12-21T19:30:30.926498-03:00",
+ "execucoes": 65,
  "ultima_execucao": {
-  "quando": "2026-12-21T16:46:40.830316-03:00",
+  "quando": "2026-12-21T19:30:30.907723-03:00",
   "gatilho": "schedule",
   "modo": "normal",
-  "fontes_ok": 7,
+  "fontes_ok": 9,
   "fontes_ativas": 9,
-  "notificados": 1,
-  "duracao_s": 166
+  "notificados": 0,
+  "duracao_s": 22
  },
  "fontes": [
   {
@@ -25,25 +25,25 @@
    "nome": "Google Notícias",
    "tipo": "google_news",
    "status": "ok",
-   "ultimo_ok": "2026-12-21T16:44:06.865068-03:00",
+   "ultimo_ok": "2026-12-21T19:30:21.070991-03:00",
    "erro": null,
-   "itens": 484,
+   "itens": 480,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Sudeste (MG)",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-21T16:44:07.416021-03:00",
+   "ultimo_ok": "2026-12-21T19:30:21.886351-03:00",
    "erro": null,
-   "itens": 417,
+   "itens": 426,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Nacional",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-21T16:44:07.461182-03:00",
+   "ultimo_ok": "2026-12-21T19:30:21.978454-03:00",
    "erro": null,
    "itens": 29,
    "falhas_seguidas": 0
@@ -52,7 +52,7 @@
    "nome": "Estratégia Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-21T16:44:07.812789-03:00",
+   "ultimo_ok": "2026-12-21T19:30:22.506245-03:00",
    "erro": null,
    "itens": 10,
    "falhas_seguidas": 0
@@ -61,7 +61,7 @@
    "nome": "Gran Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-21T16:44:11.762031-03:00",
+   "ultimo_ok": "2026-12-21T19:30:26.808660-03:00",
    "erro": null,
    "itens": 30,
    "falhas_seguidas": 0
@@ -69,26 +69,26 @@
   {
    "nome": "UFMG — página de concursos",
    "tipo": "pagina",
-   "status": "erro",
-   "ultimo_ok": "2026-12-20T21:21:25.967519-03:00",
-   "erro": "o site não respondeu (fora do ar, ou bloqueia acessos de fora do Brasil)",
+   "status": "ok",
+   "ultimo_ok": "2026-12-21T19:30:28.312139-03:00",
+   "erro": null,
    "itens": 85,
-   "falhas_seguidas": 1
+   "falhas_seguidas": 0
   },
   {
    "nome": "CEFET-MG — concursos",
    "tipo": "pagina",
-   "status": "erro",
-   "ultimo_ok": "2026-12-19T20:49:52.584933-03:00",
-   "erro": "o site não respondeu (fora do ar, ou bloqueia acessos de fora do Brasil)",
+   "status": "ok",
+   "ultimo_ok": "2026-12-21T19:30:29.218914-03:00",
+   "erro": null,
    "itens": 5,
-   "falhas_seguidas": 4
+   "falhas_seguidas": 0
   },
   {
    "nome": "IFMG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-21T16:46:39.493988-03:00",
+   "ultimo_ok": "2026-12-21T19:30:30.314112-03:00",
    "erro": null,
    "itens": 6,
    "falhas_seguidas": 0
@@ -97,7 +97,7 @@
    "nome": "TRT-3 — concursos de servidores",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-21T16:46:39.697401-03:00",
+   "ultimo_ok": "2026-12-21T19:30:30.636540-03:00",
    "erro": null,
    "itens": 15,
    "falhas_seguidas": 0
@@ -113,6 +113,40 @@
   }
  ],
  "itens": [
+  {
+   "id": "e0d47dc3b8d4b899",
+   "titulo": "Prova Nacional Docente: MEC lança painel de editais",
+   "resumo": "O Ministério da Educação (MEC) lançou o Painel de Editais de Seleção de Professores, uma plataforma que reúne concursos públicos e processos seletivos simplificados que utilizam a nota da Prova Nacional Docente (PND). A ferramenta foi apresentada em 15 de dezembro, mesma data de divulgação dos resul",
+   "url": "https://blog.grancursosonline.com.br/prova-nacional-docente-mec-lanca-painel-de-editais/",
+   "data": "2026-12-21T16:54:43-03:00",
+   "encontrado_em": "2026-12-21T19:30:26.810830-03:00",
+   "fonte": "Gran Concursos (blog)",
+   "veiculo": "",
+   "orgao": "Ministérios (federal)",
+   "local": "nacional",
+   "fase": "andamento",
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "c44172c48fd316db",
+   "titulo": "Concurso Receita Federal: como estuda quem mira cargo de auditor?",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR2ZfS3BVaFdvc1A5XzZTb1FrUjRJTGZfZDRzalhTa3U3SFNhZU1ZMFE4eUFIeUV3Uno1WDBJVFdjRFZGS3h0MnVNd2xNNWh6Xzg2d0xZTTJaMndFR2NzOWVMajluWC0tekJPc2kwRExMbUEway0wZXZTd2lzOFl4Tg?oc=5",
+   "data": "2026-12-19T10:00:00-03:00",
+   "encontrado_em": "2026-12-21T19:30:21.101573-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Qconcursos Folha Dirigida",
+   "orgao": "Receita Federal",
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "07057f2558877dd3",
    "titulo": "Concurso EAM: Saiba todos os detalhes!",
@@ -5172,40 +5206,6 @@
    "fonte": "Google Notícias",
    "veiculo": "Blog Gran Cursos Online",
    "orgao": "CGU / TCU",
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "63a6f3c882ef33b8",
-   "titulo": "EFOMM: escola da Marinha forma oficiais mercantes em quatro anos e ofereceu 368 vagas",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWVZTTUhudG12b016d0Y0OURRM29sbkg0cWNwZlRNZ3FWTGs1eHE4MnpyM1ZENGZ1WUUySUNIQzVuMUdnWkNReEJ2NjdtYlJ4WUROT0JTNU5IMXZaNzBPODJkOFM1TzRIaEY3TWRuc1NUc3RlNUlCSzFOQU15Z2dwTWZIN1JSZFRGRjAzc2tHT2thdlUwYllJTlV3RGFSU1EwWlUtYlVRRFgxV0RIY2htNU1MNVp2OHVvYkZnRmU4bTd5UVc3eWNnbEZRckIyRUpLVnBDdVVMSWdjMmpxVmxDMkZiVDVxSmdtNmc?oc=5",
-   "data": "2026-12-08T10:00:00-03:00",
-   "encontrado_em": "2026-12-08T18:50:37.641218-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "Diário do Pará",
-   "orgao": "Marinha",
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "286b8e7d4418b2b1",
-   "titulo": "Quem tem ensino médio pode fazer concurso da Petrobras? Veja quando o cargo exige curso técnico",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX212MmtPeWJidnFUa0hMamppTm9wRjFleG8xQXZMZXJmaVlKb19NOTY4bGx2aUk4ZUJPcFZGck51Tmg4QmtJNjdfOEdmcnJSdlM0VkI2WTBGc3ZrMmlidUM0YU9ncnRpOW5xWHhtWW91Mk5ORXNSdUJLQ2VaM1lPako2NGZXek5MS1ZCQWkxVVQ0dno5VkF2eTA4Q19LQUM4VEVONzFrcGtTS09BVnlfNGhOMnB0X2oycmdnTmxGQkRXNWNQUGFpS2JJUmVDeEZt?oc=5",
-   "data": "2026-12-08T16:55:00-03:00",
-   "encontrado_em": "2026-12-08T18:50:37.636074-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "CPG Click Petróleo e Gás",
-   "orgao": "Petrobras (REGAP Betim)",
    "local": "nacional",
    "fase": null,
    "minha_area": false,
