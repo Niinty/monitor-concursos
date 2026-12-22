@@ -1,9 +1,9 @@
 {
  "versao": "1.0",
- "gerado_em": "2026-12-21T19:30:30.926498-03:00",
- "execucoes": 65,
+ "gerado_em": "2026-12-21T23:38:29.628236-03:00",
+ "execucoes": 66,
  "ultima_execucao": {
-  "quando": "2026-12-21T19:30:30.907723-03:00",
+  "quando": "2026-12-21T23:38:29.607034-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
@@ -25,25 +25,25 @@
    "nome": "Google Notícias",
    "tipo": "google_news",
    "status": "ok",
-   "ultimo_ok": "2026-12-21T19:30:21.070991-03:00",
+   "ultimo_ok": "2026-12-21T23:38:20.070462-03:00",
    "erro": null,
-   "itens": 480,
+   "itens": 484,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Sudeste (MG)",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-21T19:30:21.886351-03:00",
+   "ultimo_ok": "2026-12-21T23:38:20.844418-03:00",
    "erro": null,
-   "itens": 426,
+   "itens": 441,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Nacional",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-21T19:30:21.978454-03:00",
+   "ultimo_ok": "2026-12-21T23:38:20.907675-03:00",
    "erro": null,
    "itens": 29,
    "falhas_seguidas": 0
@@ -52,7 +52,7 @@
    "nome": "Estratégia Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-21T19:30:22.506245-03:00",
+   "ultimo_ok": "2026-12-21T23:38:21.473619-03:00",
    "erro": null,
    "itens": 10,
    "falhas_seguidas": 0
@@ -61,7 +61,7 @@
    "nome": "Gran Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-21T19:30:26.808660-03:00",
+   "ultimo_ok": "2026-12-21T23:38:25.532013-03:00",
    "erro": null,
    "itens": 30,
    "falhas_seguidas": 0
@@ -70,7 +70,7 @@
    "nome": "UFMG — página de concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-21T19:30:28.312139-03:00",
+   "ultimo_ok": "2026-12-21T23:38:26.898281-03:00",
    "erro": null,
    "itens": 85,
    "falhas_seguidas": 0
@@ -79,7 +79,7 @@
    "nome": "CEFET-MG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-21T19:30:29.218914-03:00",
+   "ultimo_ok": "2026-12-21T23:38:27.719533-03:00",
    "erro": null,
    "itens": 5,
    "falhas_seguidas": 0
@@ -88,7 +88,7 @@
    "nome": "IFMG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-21T19:30:30.314112-03:00",
+   "ultimo_ok": "2026-12-21T23:38:28.638735-03:00",
    "erro": null,
    "itens": 6,
    "falhas_seguidas": 0
@@ -97,7 +97,7 @@
    "nome": "TRT-3 — concursos de servidores",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-21T19:30:30.636540-03:00",
+   "ultimo_ok": "2026-12-21T23:38:29.604005-03:00",
    "erro": null,
    "itens": 15,
    "falhas_seguidas": 0
@@ -113,6 +113,23 @@
   }
  ],
  "itens": [
+  {
+   "id": "cee90c9f1c49e9ee",
+   "titulo": "Marinha do Brasil – CIAGA reúne 50 vagas para curso de Moço de Máquinas",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTTI1UlB2cnZxZmxuVTNkcGozTkgzamVaUkx0cW1lbWZGVkUyQzFwcWlDYTZLall0dVptSS1uTVVyZURRRDZ5Q2dnRm80MDlSZjN0OThsVjBIYnVCZVVSMHhzZzhmU2R5SEw4eXl4d1VXY3dtMm5GNzhlWERzb21vVHBuMFRnZjVFTHVpc3NZMHgzYzhKRWc?oc=5",
+   "data": "2026-12-21T21:08:04-03:00",
+   "encontrado_em": "2026-12-21T23:38:20.110898-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Agência Sertão",
+   "orgao": "Marinha",
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "e0d47dc3b8d4b899",
    "titulo": "Prova Nacional Docente: MEC lança painel de editais",
@@ -5191,23 +5208,6 @@
    "orgao": "CGU / TCU",
    "local": "nacional",
    "fase": "andamento",
-   "minha_area": false,
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "1737d59ae253be0e",
-   "titulo": "Concurso CGU 2026: participe da revisão de véspera!",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeVlZZzZwbnlXakJqT3NYZ19XbUJkdGZmRDJ2Smk1Z2pNdVdkMUs3NFhqN2Z0TzdhR2NfMEdJME9ZTU1feTlFLVBzS1p4SndaaW9NaTBCRXJpOHFSREhsNHdSU2d5bmtpWmxHbFNjcVNJVXJJcWk1MUxWMTZNSWRpZVdiMkc?oc=5",
-   "data": "2026-12-08T10:36:31-03:00",
-   "encontrado_em": "2026-12-08T18:50:37.647156-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "Blog Gran Cursos Online",
-   "orgao": "CGU / TCU",
-   "local": "nacional",
-   "fase": null,
    "minha_area": false,
    "favorito": null,
    "notificado": false,

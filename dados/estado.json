@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 65,
+ "execucoes": 66,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -1680,9 +1680,34 @@
   "0b3828e5f1aa9c0b": "2026-12-21T19:30:21.105814-03:00",
   "3dec6b3c786eb6dc": "2026-12-21T19:30:21.105814-03:00",
   "e0d47dc3b8d4b899": "2026-12-21T19:30:26.813863-03:00",
-  "4d569ccabe688231": "2026-12-21T19:30:26.813863-03:00"
+  "4d569ccabe688231": "2026-12-21T19:30:26.813863-03:00",
+  "cee90c9f1c49e9ee": "2026-12-21T23:38:20.114796-03:00",
+  "5c3e3f9191e06ce0": "2026-12-21T23:38:20.114796-03:00"
  },
  "historico": [
+  {
+   "id": "cee90c9f1c49e9ee",
+   "titulo": "Marinha do Brasil – CIAGA reúne 50 vagas para curso de Moço de Máquinas",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTTI1UlB2cnZxZmxuVTNkcGozTkgzamVaUkx0cW1lbWZGVkUyQzFwcWlDYTZLall0dVptSS1uTVVyZURRRDZ5Q2dnRm80MDlSZjN0OThsVjBIYnVCZVVSMHhzZzhmU2R5SEw4eXl4d1VXY3dtMm5GNzhlWERzb21vVHBuMFRnZjVFTHVpc3NZMHgzYzhKRWc?oc=5",
+   "data": "2026-12-21T21:08:04-03:00",
+   "encontrado_em": "2026-12-21T23:38:20.110898-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Agência Sertão",
+   "orgao": "Marinha",
+   "orgaos": [
+    "Marinha"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "e0d47dc3b8d4b899",
    "titulo": "Prova Nacional Docente: MEC lança painel de editais",
@@ -10885,29 +10910,6 @@
    "favorito": null,
    "notificado": false,
    "obs": "fase não avisada"
-  },
-  {
-   "id": "70583e4ff7820437",
-   "titulo": "Concurso AGU: Termo de Referência prevê edital em dezembro",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE81eHdrYjA5MWhUNE5sX1pGbUs0QUNhVDRrb05VdmVkYV9xNHBHNl9vZVFIaGpXN1lTUzczcG9tS1FCWEhaMHJZY1RJYWN2Z1MzS0d0d3BnZVBMQWNKU2FuV2RnR0R4T2tIa3J0RnRoeUFCYlNFOUg3Ng?oc=5",
-   "data": "2026-12-03T16:10:05-03:00",
-   "encontrado_em": "2026-12-03T17:58:25.198223-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Magistrar",
-   "orgao": "AGU / PGFN",
-   "orgaos": [
-    "AGU / PGFN"
-   ],
-   "local": "nacional",
-   "fase": "previsto",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "agu",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
   }
  ],
  "avisos_recentes": {
@@ -10942,81 +10944,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-21T19:30:21.070966-03:00",
+   "ultima_tentativa": "2026-12-21T23:38:20.070439-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-21T19:30:21.070991-03:00",
-   "itens": 480,
+   "ultimo_ok": "2026-12-21T23:38:20.070462-03:00",
+   "itens": 484,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-21T19:30:21.886329-03:00",
+   "ultima_tentativa": "2026-12-21T23:38:20.844401-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-21T19:30:21.886351-03:00",
-   "itens": 426,
+   "ultimo_ok": "2026-12-21T23:38:20.844418-03:00",
+   "itens": 441,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-21T19:30:21.978436-03:00",
+   "ultima_tentativa": "2026-12-21T23:38:20.907660-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-21T19:30:21.978454-03:00",
+   "ultimo_ok": "2026-12-21T23:38:20.907675-03:00",
    "itens": 29,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-21T19:30:22.506239-03:00",
+   "ultima_tentativa": "2026-12-21T23:38:21.473614-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-21T19:30:22.506245-03:00",
+   "ultimo_ok": "2026-12-21T23:38:21.473619-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-21T19:30:26.808653-03:00",
+   "ultima_tentativa": "2026-12-21T23:38:25.532005-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-21T19:30:26.808660-03:00",
+   "ultimo_ok": "2026-12-21T23:38:25.532013-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-21T19:30:28.312120-03:00",
+   "ultima_tentativa": "2026-12-21T23:38:26.898266-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-21T19:30:28.312139-03:00",
+   "ultimo_ok": "2026-12-21T23:38:26.898281-03:00",
    "itens": 85,
    "erro": null
   },
   "CEFET-MG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-21T19:30:29.218896-03:00",
+   "ultima_tentativa": "2026-12-21T23:38:27.719519-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-21T19:30:29.218914-03:00",
+   "ultimo_ok": "2026-12-21T23:38:27.719533-03:00",
    "itens": 5,
    "erro": null
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-21T19:30:30.314094-03:00",
+   "ultima_tentativa": "2026-12-21T23:38:28.638719-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-21T19:30:30.314112-03:00",
+   "ultimo_ok": "2026-12-21T23:38:28.638735-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-21T19:30:30.636521-03:00",
+   "ultima_tentativa": "2026-12-21T23:38:29.603990-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-21T19:30:30.636540-03:00",
+   "ultimo_ok": "2026-12-21T23:38:29.604005-03:00",
    "itens": 15,
    "erro": null
   },
@@ -11026,11 +11028,11 @@
  },
  "ultimo_resumo_semanal": "2026-12-21T16:46:40.777278-03:00",
  "semana": {
-  "verificacoes": 1,
+  "verificacoes": 2,
   "novidades": 0
  },
  "ultima_execucao": {
-  "quando": "2026-12-21T19:30:30.907723-03:00",
+  "quando": "2026-12-21T23:38:29.607034-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
