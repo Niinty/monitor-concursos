@@ -14,7 +14,7 @@ mesmo sem créditos.
 ## Últimos concursos encontrados
 
 <!-- LISTA:INICIO -->
-**Última verificação:** 23/12/2026 às 14:08 · fontes OK: 9/9
+**Última verificação:** 23/12/2026 às 17:35 · fontes OK: 9/9
 
 _Favoritos primeiro, depois abertos e previstos; BH antes do resto; até 2 notícias por órgão. Lista completa no painel._
 
@@ -44,12 +44,12 @@ _Favoritos primeiro, depois abertos e previstos; BH antes do resto; até 2 notí
 | 🟢 | Banco Central | [Bacen abre 150 vagas com salários de até R$ 20 mil e edital até 30/12](https://news.google.com/rss/articles/CBMiggFBVV95cUxPMjNvQXQwZmxBbmhTaEVrakVuTzFkbjR3czY5a3EzUlhVdFA3TWtvSW5iUGpYb0hqTzR3TngycWdLY2ZhZWNOeUZTTEhYWW1tVjB2NTRhQkszRDlsSFBKWG1UNVdBS1o3bXFsX2lkX0lhbFJMWVdWZHlHWVUtZGp0MHdn?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 11/12 |
 | 🟢 | Petrobras (REGAP Betim) | [Fábrica controlada pela Petrobras abre concurso com 126 vagas e salários de até R$ 8,2 mil na RMC; saiba mais](https://news.google.com/rss/articles/CBMirgFBVV95cUxQaXJmeHdETndyYnBjTVJOUGN1a2lLcFFOTUpaTUFXNERNOUhtRW9YT3lISmdlNVFXa3oxUzFrdDhOdEJvVUJMczB1WWlISzhFeU9sQmhFTXpzVDVWOS1nZW1TQ0w2MkpkRVNneFlSVXlUSmlhYzM3bUF3bDE4NnpMdE5lbmRXbFlPbWFMUVBrUjkyX1JWYmlJUGo2U0xRR0Nidmx5eUo4MkkzNWx2U0HSAbMBQVVfeXFMTllpZVdtQ1BqLWQwWHZLanFnOVRZZTBDVVJYVmNWdm5YdlRMMnVHV2h2cEFhZndUSzl2Tlg2TS03UG0zSUtKMlBmZ3NkOWVVbUZOZXJ6enpzcTFHMUh4YWlIc016X3VHb2NVbGNUVmQ1NHZDcUxhd0JvX1p1VlZ3bDEzQnExc203NERxanRTcm5NcXBZZFFHZEwwOEl4bEVacmlQT2pNeWVYTVYtMTAtYzhmck0?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 08/12 |
 | 🟢 | Meio ambiente e terras | [VII Concurso Interno de Remoção: Funai publica edital para servidores da autarquia](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQlNMQmlpT0w2WnJNSGNHb3hySC1EVUhyMzVsQ25wZTM3MFJKNmlfdG9kUlFjNGdKbEtBQUkycVlIZXVPLXdEYlBCVTBRRk1FU0xWZThLZm1UV2gxTW54SWpfVWFrSUVjVFVNZ3VULVdTNFpINGJzWG5WWVE5a3MwZVpDRlBlOHpTOVBLMnJEbGNXc051b3F5RWtqQnFhQTBKMEFiZGludjZST0QtZEhNVjU4TlMxaEQ1NkxhalRBeGxXcFdJUEJUNm9rQkVQMFdX?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 08/12 |
-| 🟢 | Correios | [Correios abre concurso para Atendente Comercial](https://news.google.com/rss/articles/CBMicEFVX3lxTE15SmFCUm14MFVKaFNUOU5tdURRQ0dOLWZ0S0tlV2xNb3o0MnJORDBJak9FMTFhNE1TX1lhWFVYYV9RaFdETGNtWF9uN1ZMU3F3dHNKN3QtU0I5TnZuT0x5OERFeTlUQTBPMlRDYW1Ybzk?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 04/12 |
 | 🟡 | 🎯 AGU / PGFN | [Concurso AGU 403 vagas solicitadas! Inicial de R$ 8,7 mil](https://blog.grancursosonline.com.br/concurso-agu/) | 🇧🇷 Nacional (pode ter vaga em BH) | 18/12 |
 | 🟡 | 🎯 Ministérios (federal) | [Concurso ANPD 2026: edital sai até 23 de dezembro!](https://blog.grancursosonline.com.br/concurso-anpd-edital-ate-23-de-dezembro/) | 🇧🇷 Nacional (pode ter vaga em BH) | 16/12 |
 | 🟡 | Polícia Federal | [Concurso PF 2027: diretor-geral prevê nova seleção!](https://news.google.com/rss/articles/CBMilwFBVV95cUxPN2JqVGZsQm5Rekl2WE40OXo3QjkweFJOSUNBc2czLWlYSlBBNkdMRUk0OHBUVXVWX3BiM3JWVDFIa1l6SkJZN2U4bzVmX3dWa0FuQlRnZEJfUm4ydHJ3VEFJUi1yaHhGQ1ViZXRTVEtmTi1MTlhESUFwM09Dell5TzhiV1E4WUx1MWJuOWxDRmlwS21UZ0Y00gGcAUFVX3lxTE1TYXI4NmRtLUZCa2hqM2NLakxUQTdKM1J4dTdNYkhkTGhTMVdfRUpHN0pSWVl1TkVDS2JSSnlyb3RMNkNNUU5TaEJOcDJMN1h6eXN0d19vMmtVb01DWExaV1RScXY5Tlh1cWhyX3U5NUk5dUkzN25BQjdKdEp6djFaM203WTBBMEptNjh1SW5YbnRlTG9GbFdBaUpXcQ?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 23/12 |
 | 🟡 | PRF | [Concurso PRF: edital pode sair em 2027 e plano de 13 mil vagas](https://blog.grancursosonline.com.br/concurso-prf/) | 🇧🇷 Nacional (pode ter vaga em BH) | 22/12 |
 | 🟡 | MPU / MPF / MPT | [Concursos Federais 2026: editais abertos e previstos. Veja o panorama!](https://blog.grancursosonline.com.br/concursos-federais/) | 🇧🇷 Nacional (pode ter vaga em BH) | 22/12 |
+| 🟡 | Polícia Federal | [Concurso PF: diretor-geral espera novo edital e formação em 2027](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVHJiVEhRQU5SdDVxSmZ0ZnN5cGdqXzRJTWU1RzJkYjhXakU4QmJzWGRyYkpOblFSUVB3b3J1WjJHdnlacFc2Vk1CU2w2aXNVanc1d0hzSXFuS0Q4SVFTbUxoN2VCLUg0R2N1RDR1eGNGT0VCQ0VjR0FjdUVvcTB0LTBxM2EwSTZENFBTVHhvVk8?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 22/12 |
 
 🟢 edital/inscrições · 🟡 previsto/autorizado · ⭐ favorito · 🎯 sua área
 <!-- LISTA:FIM -->
