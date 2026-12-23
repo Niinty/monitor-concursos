@@ -1,15 +1,15 @@
 {
  "versao": "1.0",
- "gerado_em": "2026-12-22T17:48:01.145581-03:00",
- "execucoes": 68,
+ "gerado_em": "2026-12-22T22:15:04.065079-03:00",
+ "execucoes": 69,
  "ultima_execucao": {
-  "quando": "2026-12-22T17:48:01.128758-03:00",
+  "quando": "2026-12-22T22:15:04.044421-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
   "notificados": 0,
-  "duracao_s": 23
+  "duracao_s": 22
  },
  "fontes": [
   {
@@ -25,25 +25,25 @@
    "nome": "Google Notícias",
    "tipo": "google_news",
    "status": "ok",
-   "ultimo_ok": "2026-12-22T17:47:50.732970-03:00",
+   "ultimo_ok": "2026-12-22T22:14:55.037141-03:00",
    "erro": null,
-   "itens": 475,
+   "itens": 473,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Sudeste (MG)",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-22T17:47:51.724455-03:00",
+   "ultimo_ok": "2026-12-22T22:14:55.708231-03:00",
    "erro": null,
-   "itens": 421,
+   "itens": 433,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Nacional",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-22T17:47:51.820569-03:00",
+   "ultimo_ok": "2026-12-22T22:14:55.773500-03:00",
    "erro": null,
    "itens": 27,
    "falhas_seguidas": 0
@@ -52,7 +52,7 @@
    "nome": "Estratégia Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-22T17:47:52.484544-03:00",
+   "ultimo_ok": "2026-12-22T22:14:56.198701-03:00",
    "erro": null,
    "itens": 10,
    "falhas_seguidas": 0
@@ -61,7 +61,7 @@
    "nome": "Gran Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-22T17:47:55.797941-03:00",
+   "ultimo_ok": "2026-12-22T22:14:59.476454-03:00",
    "erro": null,
    "itens": 30,
    "falhas_seguidas": 0
@@ -70,7 +70,7 @@
    "nome": "UFMG — página de concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-22T17:47:57.427062-03:00",
+   "ultimo_ok": "2026-12-22T22:15:01.368253-03:00",
    "erro": null,
    "itens": 85,
    "falhas_seguidas": 0
@@ -79,7 +79,7 @@
    "nome": "CEFET-MG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-22T17:47:58.442213-03:00",
+   "ultimo_ok": "2026-12-22T22:15:02.320608-03:00",
    "erro": null,
    "itens": 5,
    "falhas_seguidas": 0
@@ -88,7 +88,7 @@
    "nome": "IFMG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-22T17:47:59.635945-03:00",
+   "ultimo_ok": "2026-12-22T22:15:03.150712-03:00",
    "erro": null,
    "itens": 6,
    "falhas_seguidas": 0
@@ -97,7 +97,7 @@
    "nome": "TRT-3 — concursos de servidores",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-22T17:48:01.126482-03:00",
+   "ultimo_ok": "2026-12-22T22:15:04.041266-03:00",
    "erro": null,
    "itens": 15,
    "falhas_seguidas": 0
@@ -113,6 +113,23 @@
   }
  ],
  "itens": [
+  {
+   "id": "0a7914b31651baf3",
+   "titulo": "Quando saem os resultados da prova do Concurso Transpetro?",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZjh3NTZLN0dkc01NdHNwWXRuc3BOWTR0MHpNTjRxdUdzQTZPaVRWS2N5MEtGZ2tFT2EwYXJJRG5PbTJXbmlSV2RqZTZmTVdmWmdYdDE4bG96eFNzb0I2dDd3ampqNGsxU091NkRyQlg2TFpROThoNkNxTWlPSXdlMUt1QzAzVllvRk9Ra1ZGQlgyd9IBlwFBVV95cUxQa0NVVHJGenNuQlhHQjhZV0xvanNTeDhxbzAtbGhMTXQ3Y3M5V0ZmVnIyeGJ4ZzVjc3lEUHo5MkVHMjRnUWJmaEw0SGxSY3pzRmhOWWJuRnJPS2dBQ2JoY01pWDYya3BXSFp2MG9SSG5PbzRKbURiWlpnd2o2YnBUUFZOTEFPODVONFN0MHRlcDBOUXB5cGx3?oc=5",
+   "data": "2026-12-09T05:00:00-03:00",
+   "encontrado_em": "2026-12-22T22:14:55.070738-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Estratégia Concursos",
+   "orgao": "Petrobras (REGAP Betim)",
+   "local": "nacional",
+   "fase": "andamento",
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "7980e1c9b16cf674",
    "titulo": "ENAP: saiba como funciona o exame da AGU!",
@@ -5195,23 +5212,6 @@
    "favorito": "UFMG",
    "notificado": true,
    "obs": ""
-  },
-  {
-   "id": "9a2c212806e9c21f",
-   "titulo": "Concurso CGU: consulta aos locais de prova é liberada!",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZGZ1YzZDVFBuandlX0hsMTlDTW1yOUJpNHdBVjFOZ2RDUm93dEs4VjVkdjdBU003QktpUHNjbWEwRFF6UGNoc1l2Wlo3VFlZbVFGdlJaX1NSR2ZlVFMtUnBPakZzY3lkUFplcTh4djFZeS1XNTlzQWl5dlo4eF9CSEpYcV9fUHR6S0E1ZTBHY283aXM?oc=5",
-   "data": "2026-12-08T12:09:36-03:00",
-   "encontrado_em": "2026-12-10T06:25:36.459834-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "Magistrar",
-   "orgao": "CGU / TCU",
-   "local": "nacional",
-   "fase": "andamento",
-   "minha_area": false,
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
   }
  ]
 }

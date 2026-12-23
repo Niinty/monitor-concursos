@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 68,
+ "execucoes": 69,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -1746,9 +1746,36 @@
   "59fa91e2e1b59fa6": "2026-12-22T17:47:50.787124-03:00",
   "d0a9c1d7e480421a": "2026-12-22T17:47:50.787124-03:00",
   "7980e1c9b16cf674": "2026-12-22T17:47:55.801558-03:00",
-  "2cd82add923ad5ad": "2026-12-22T17:47:55.801558-03:00"
+  "2cd82add923ad5ad": "2026-12-22T17:47:55.801558-03:00",
+  "680b9f59dc72172f": "2026-12-22T22:14:55.067785-03:00",
+  "d295596755f2bdd0": "2026-12-22T22:14:55.067785-03:00",
+  "0a7914b31651baf3": "2026-12-22T22:14:55.074055-03:00",
+  "860ba16609d74540": "2026-12-22T22:14:55.074055-03:00"
  },
  "historico": [
+  {
+   "id": "0a7914b31651baf3",
+   "titulo": "Quando saem os resultados da prova do Concurso Transpetro?",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZjh3NTZLN0dkc01NdHNwWXRuc3BOWTR0MHpNTjRxdUdzQTZPaVRWS2N5MEtGZ2tFT2EwYXJJRG5PbTJXbmlSV2RqZTZmTVdmWmdYdDE4bG96eFNzb0I2dDd3ampqNGsxU091NkRyQlg2TFpROThoNkNxTWlPSXdlMUt1QzAzVllvRk9Ra1ZGQlgyd9IBlwFBVV95cUxQa0NVVHJGenNuQlhHQjhZV0xvanNTeDhxbzAtbGhMTXQ3Y3M5V0ZmVnIyeGJ4ZzVjc3lEUHo5MkVHMjRnUWJmaEw0SGxSY3pzRmhOWWJuRnJPS2dBQ2JoY01pWDYya3BXSFp2MG9SSG5PbzRKbURiWlpnd2o2YnBUUFZOTEFPODVONFN0MHRlcDBOUXB5cGx3?oc=5",
+   "data": "2026-12-09T05:00:00-03:00",
+   "encontrado_em": "2026-12-22T22:14:55.070738-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Estratégia Concursos",
+   "orgao": "Petrobras (REGAP Betim)",
+   "orgaos": [
+    "Petrobras (REGAP Betim)"
+   ],
+   "local": "nacional",
+   "fase": "andamento",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "7980e1c9b16cf674",
    "titulo": "ENAP: saiba como funciona o exame da AGU!",
@@ -10952,30 +10979,6 @@
    "favorito": "CNU",
    "notificado": false,
    "obs": "fase não avisada"
-  },
-  {
-   "id": "f94d02f66cb7cf77",
-   "titulo": "Concurso Receita Federal e CNU se destacam nesta quinta, 3",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GcUQ4ek90VFR4OGpEdTViTUtndDNsQTJwcExqcll2MTU4WUV6MTRfaDNmNGhyQ2NneGhVWXBQby0tNjVjWVZqbWhzSmRaVW42OVB6X2pPWWI4V3ZVYTdDQXUxTy1VaFBKeTRVMW1Md2RSd3NLM2ZDVWtNWFQyVnM?oc=5",
-   "data": "2026-12-03T18:00:00-03:00",
-   "encontrado_em": "2026-12-04T19:26:31.890032-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Qconcursos Folha Dirigida",
-   "orgao": "Receita Federal",
-   "orgaos": [
-    "Receita Federal",
-    "CNU (Concurso Nacional Unificado)"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": "CNU",
-   "notificado": false,
-   "obs": "fase não avisada"
   }
  ],
  "avisos_recentes": {
@@ -11010,81 +11013,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-22T17:47:50.732947-03:00",
+   "ultima_tentativa": "2026-12-22T22:14:55.037118-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-22T17:47:50.732970-03:00",
-   "itens": 475,
+   "ultimo_ok": "2026-12-22T22:14:55.037141-03:00",
+   "itens": 473,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-22T17:47:51.724437-03:00",
+   "ultima_tentativa": "2026-12-22T22:14:55.708215-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-22T17:47:51.724455-03:00",
-   "itens": 421,
+   "ultimo_ok": "2026-12-22T22:14:55.708231-03:00",
+   "itens": 433,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-22T17:47:51.820554-03:00",
+   "ultima_tentativa": "2026-12-22T22:14:55.773481-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-22T17:47:51.820569-03:00",
+   "ultimo_ok": "2026-12-22T22:14:55.773500-03:00",
    "itens": 27,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-22T17:47:52.484538-03:00",
+   "ultima_tentativa": "2026-12-22T22:14:56.198695-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-22T17:47:52.484544-03:00",
+   "ultimo_ok": "2026-12-22T22:14:56.198701-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-22T17:47:55.797935-03:00",
+   "ultima_tentativa": "2026-12-22T22:14:59.476449-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-22T17:47:55.797941-03:00",
+   "ultimo_ok": "2026-12-22T22:14:59.476454-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-22T17:47:57.427047-03:00",
+   "ultima_tentativa": "2026-12-22T22:15:01.368237-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-22T17:47:57.427062-03:00",
+   "ultimo_ok": "2026-12-22T22:15:01.368253-03:00",
    "itens": 85,
    "erro": null
   },
   "CEFET-MG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-22T17:47:58.442199-03:00",
+   "ultima_tentativa": "2026-12-22T22:15:02.320591-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-22T17:47:58.442213-03:00",
+   "ultimo_ok": "2026-12-22T22:15:02.320608-03:00",
    "itens": 5,
    "erro": null
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-22T17:47:59.635930-03:00",
+   "ultima_tentativa": "2026-12-22T22:15:03.150696-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-22T17:47:59.635945-03:00",
+   "ultimo_ok": "2026-12-22T22:15:03.150712-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-22T17:48:01.126465-03:00",
+   "ultima_tentativa": "2026-12-22T22:15:04.041250-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-22T17:48:01.126482-03:00",
+   "ultimo_ok": "2026-12-22T22:15:04.041266-03:00",
    "itens": 15,
    "erro": null
   },
@@ -11094,16 +11097,16 @@
  },
  "ultimo_resumo_semanal": "2026-12-21T16:46:40.777278-03:00",
  "semana": {
-  "verificacoes": 4,
+  "verificacoes": 5,
   "novidades": 2
  },
  "ultima_execucao": {
-  "quando": "2026-12-22T17:48:01.128758-03:00",
+  "quando": "2026-12-22T22:15:04.044421-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
   "notificados": 0,
-  "duracao_s": 23
+  "duracao_s": 22
  }
 }
