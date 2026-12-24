@@ -14,7 +14,7 @@ mesmo sem créditos.
 ## Últimos concursos encontrados
 
 <!-- LISTA:INICIO -->
-**Última verificação:** 23/12/2026 às 22:24 · fontes OK: 7/9
+**Última verificação:** 24/12/2026 às 14:07 · fontes OK: 9/9
 
 _Favoritos primeiro, depois abertos e previstos; BH antes do resto; até 2 notícias por órgão. Lista completa no painel._
 
@@ -46,10 +46,10 @@ _Favoritos primeiro, depois abertos e previstos; BH antes do resto; até 2 notí
 | 🟢 | Meio ambiente e terras | [VII Concurso Interno de Remoção: Funai publica edital para servidores da autarquia](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQlNMQmlpT0w2WnJNSGNHb3hySC1EVUhyMzVsQ25wZTM3MFJKNmlfdG9kUlFjNGdKbEtBQUkycVlIZXVPLXdEYlBCVTBRRk1FU0xWZThLZm1UV2gxTW54SWpfVWFrSUVjVFVNZ3VULVdTNFpINGJzWG5WWVE5a3MwZVpDRlBlOHpTOVBLMnJEbGNXc051b3F5RWtqQnFhQTBKMEFiZGludjZST0QtZEhNVjU4TlMxaEQ1NkxhalRBeGxXcFdJUEJUNm9rQkVQMFdX?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 08/12 |
 | 🟡 | 🎯 AGU / PGFN | [Concurso AGU 403 vagas solicitadas! Inicial de R$ 8,7 mil](https://blog.grancursosonline.com.br/concurso-agu/) | 🇧🇷 Nacional (pode ter vaga em BH) | 18/12 |
 | 🟡 | 🎯 Ministérios (federal) | [Concurso ANPD 2026: edital sai até 23 de dezembro!](https://blog.grancursosonline.com.br/concurso-anpd-edital-ate-23-de-dezembro/) | 🇧🇷 Nacional (pode ter vaga em BH) | 16/12 |
+| 🟡 | DPU (Defensoria da União) | [Concurso DPU: edital previsto para 2027; 143 vagas](https://news.google.com/rss/articles/CBMic0FVX3lxTE9YMkNmcFNsOWhmZVVld3duNkV6cjgzZzBkXzBaRTFQTDF1MkdNeUNzS0t1STVYZnAwOWxLTTFSNXZHUDF3Rk0xUDI4bWQyWkpDdGNqa3FHV1huZ25jWmRZcHUtaW5jRHdJZVRKdXB3NWhzZTA?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 24/12 |
+| 🟡 | DPU (Defensoria da União) | [Concurso DPU 2027 terá novo edital para servidores](https://news.google.com/rss/articles/CBMijwFBVV95cUxPbXZYcm5hVUtwX19sU3lfM1pWR3FneFRFWjBLZWJONUVlYWxmWXRwSFBEYlNpUE5MQXhJakJsYV9waHZpejVCZnB3TlJiVVlDVXl4bXhCbXlhVlVIY0RQUjNwcjJTTTdmY0x6bVRaRG95RHgwWWdER2RDQnpzUDRxUUltZG1HNXh6NC11NWZJMNIBlAFBVV95cUxPMVNSeUJPemdid0pkUjFBcEg3ZDlKMGZkSG5iOHluYWNjb1NEbmVaN2QzRXpyZUd6WnFFMFZ6UzRVNWxkelVlQV83d09hYmxzSjBEeXZoQVNGZ3NDcjVCN1VRdFpLNXRMLUstSW0xVzgwNDR5ZEZEb2kxT0VEVFFXUjdhVG1NemtDN0hhb3VzM3JXdllz?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 24/12 |
 | 🟡 | PRF | [Concurso PRF: mais de 800 cargos vagos; novo edital em 2027?](https://news.google.com/rss/articles/CBMimgFBVV95cUxONVpycnpKSk41dF9MMURnQ2xSSTBDRHNGeVpDWGFkbVZkMk1taTZSMGl4UFFFUGRYNTBETWloMFp1dHB6VWdpdzd3cjdTbU9rTU10UlNfbnBjTHhyVlpoOTYtQnNnSXNIckV6WmJIMFJiZ2ppM05vNGhqMDBDanhPTzlaRXRTWWlRd0YzYzN5aEQ0aDlpWGJLM1hn?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 23/12 |
 | 🟡 | Polícia Federal | [Concurso PF 2027: diretor-geral prevê nova seleção!](https://news.google.com/rss/articles/CBMilwFBVV95cUxPN2JqVGZsQm5Rekl2WE40OXo3QjkweFJOSUNBc2czLWlYSlBBNkdMRUk0OHBUVXVWX3BiM3JWVDFIa1l6SkJZN2U4bzVmX3dWa0FuQlRnZEJfUm4ydHJ3VEFJUi1yaHhGQ1ViZXRTVEtmTi1MTlhESUFwM09Dell5TzhiV1E4WUx1MWJuOWxDRmlwS21UZ0Y00gGcAUFVX3lxTE1TYXI4NmRtLUZCa2hqM2NLakxUQTdKM1J4dTdNYkhkTGhTMVdfRUpHN0pSWVl1TkVDS2JSSnlyb3RMNkNNUU5TaEJOcDJMN1h6eXN0d19vMmtVb01DWExaV1RScXY5Tlh1cWhyX3U5NUk5dUkzN25BQjdKdEp6djFaM203WTBBMEptNjh1SW5YbnRlTG9GbFdBaUpXcQ?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 23/12 |
-| 🟡 | PRF | [Concurso PRF: edital pode sair em 2027 e plano de 13 mil vagas](https://blog.grancursosonline.com.br/concurso-prf/) | 🇧🇷 Nacional (pode ter vaga em BH) | 22/12 |
-| 🟡 | MPU / MPF / MPT | [Concursos Federais 2026: editais abertos e previstos. Veja o panorama!](https://blog.grancursosonline.com.br/concursos-federais/) | 🇧🇷 Nacional (pode ter vaga em BH) | 22/12 |
 
 🟢 edital/inscrições · 🟡 previsto/autorizado · ⭐ favorito · 🎯 sua área
 <!-- LISTA:FIM -->
