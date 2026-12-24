@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 71,
+ "execucoes": 72,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -1790,9 +1790,136 @@
   "f237e6ca54eaf5f3": "2026-12-23T17:35:14.808004-03:00",
   "c709b4eebf2c097f": "2026-12-23T17:35:14.808004-03:00",
   "a9d0c1adeae0cfdd": "2026-12-23T17:35:14.821463-03:00",
-  "accd10e77b9177f2": "2026-12-23T17:35:14.821463-03:00"
+  "accd10e77b9177f2": "2026-12-23T17:35:14.821463-03:00",
+  "8053a2f7fbcdece1": "2026-12-23T22:21:32.797665-03:00",
+  "e811ea9ef008fea5": "2026-12-23T22:21:32.797665-03:00",
+  "05bacfb0a47ddc4d": "2026-12-23T22:21:32.800211-03:00",
+  "ff87fb81fee5e6d1": "2026-12-23T22:21:32.800211-03:00",
+  "fff2461af0f2d549": "2026-12-23T22:21:32.811999-03:00",
+  "0b40111e2be477e7": "2026-12-23T22:21:32.811999-03:00",
+  "b321787b4954f21b": "2026-12-23T22:21:32.818974-03:00",
+  "ae2d642e239dd032": "2026-12-23T22:21:32.818974-03:00",
+  "a52ec97baf348811": "2026-12-23T22:21:32.829904-03:00",
+  "4e856fe85e2345df": "2026-12-23T22:21:32.829904-03:00",
+  "6ca8f4e00a5e5bbc": "2026-12-23T22:21:32.832997-03:00",
+  "42f8e856e42dfda3": "2026-12-23T22:21:32.832997-03:00"
  },
  "historico": [
+  {
+   "id": "a52ec97baf348811",
+   "titulo": "Concurso CGU: veja próximas etapas para 60 vagas após as provas",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HclRoZTZWRUh0V04tSnlBd0MtcW90QXBQQ19OTHZzTlVKY20wYnhIczRxX3FrUUhmekctcV9Tbnp4VzZEeHp0QVZkdkJPX1RRb0l0MVpnRE9zLWoyUTY5Vnl4WlhhWVg0OWlzSnBPR3lPOWJVMjBWRjh0VVA?oc=5",
+   "data": "2026-12-23T13:07:00-03:00",
+   "encontrado_em": "2026-12-23T22:21:32.827814-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Qconcursos Folha Dirigida",
+   "orgao": "CGU / TCU",
+   "orgaos": [
+    "CGU / TCU"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "cgu",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "b321787b4954f21b",
+   "titulo": "Concurso Receita Federal 2026: o que priorizar na preparação?",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMlQxdWpxYUtqeUNGSll0Q1VOTUVtdURpZE8xTWNJR3NQMzVLcG5xMWdYZlRSZ2JWVnFoWFV3cUJfQ2hnOGpYWXhMTEtXR0I0djZLakExR2ZKZ1hJTHZSUjE5ZTNlLWk1NC1tVjJhbHB5S1ZyZXoyYlNmT28yV0ZCU3dn?oc=5",
+   "data": "2026-12-23T11:57:36-03:00",
+   "encontrado_em": "2026-12-23T22:21:32.816946-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Qconcursos Folha Dirigida",
+   "orgao": "Receita Federal",
+   "orgaos": [
+    "Receita Federal"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "fff2461af0f2d549",
+   "titulo": "Concurso PRF: mais de 800 cargos vagos; novo edital em 2027?",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONVpycnpKSk41dF9MMURnQ2xSSTBDRHNGeVpDWGFkbVZkMk1taTZSMGl4UFFFUGRYNTBETWloMFp1dHB6VWdpdzd3cjdTbU9rTU10UlNfbnBjTHhyVlpoOTYtQnNnSXNIckV6WmJIMFJiZ2ppM05vNGhqMDBDanhPTzlaRXRTWWlRd0YzYzN5aEQ0aDlpWGJLM1hn?oc=5",
+   "data": "2026-12-22T09:26:13-03:00",
+   "encontrado_em": "2026-12-23T22:21:32.810081-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Magistrar",
+   "orgao": "PRF",
+   "orgaos": [
+    "PRF"
+   ],
+   "local": "nacional",
+   "fase": "previsto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "05bacfb0a47ddc4d",
+   "titulo": "Conselho Regional de Farmácia de Minas Gerais reabre inscrições do concurso",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZXNycEZtRE4xbmloRmY2bWZNUFNybl96eF9oZXV0dlpDNGNOX2JPVzFKamY4ZmFiZHlRXzY4UDU3SEt1U2dGT0VBV3JSRmljUmk4VG1ZNGthSWQyTEg5cHk5SnlnYXFMZnpxaHZ4dFJTaE1KY1k2QlE5UmppckNxbVpBRzg4NmsxR0pmUDQwV0M5azFPQy1xNllaOGtWMWNHRGFLOERGTUthQQ?oc=5",
+   "data": "2026-12-23T18:15:06-03:00",
+   "encontrado_em": "2026-12-23T22:21:32.798223-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Qconcursos Folha Dirigida",
+   "orgao": "Conselho profissional (autarquia federal)",
+   "orgaos": [
+    "Conselho profissional (autarquia federal)"
+   ],
+   "local": "mg",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "conselho regional",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "8053a2f7fbcdece1",
+   "titulo": "UFMG abre concurso para professor assistente em Belo Horizonte MG",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSXBoS3dVaV8tNk80M2ZFaUZlUWdSOThqckNXNW9mTXJDcEEwMkJ4WWNwQmItclM0dEdUcS02NWtIcUpjajY5cTVLMzdNWW05eGFmNmdsM01UNVBfZlZ5UnMxV3UtdjE1cEpmUHNnM3Q4MjR2NlhNaWFnd1ZWR2Y3YkdVN2VuMURzZG5fUXYxai1CaEllSDhGanBTVU0?oc=5",
+   "data": "2026-12-23T18:02:44-03:00",
+   "encontrado_em": "2026-12-23T22:21:32.795718-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Qconcursos Folha Dirigida",
+   "orgao": "UFMG",
+   "orgaos": [
+    "UFMG"
+   ],
+   "local": "bh",
+   "fase": "aberto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": "UFMG",
+   "notificado": false,
+   "obs": "mesmo órgão já avisado há pouco"
+  },
   {
    "id": "a9d0c1adeae0cfdd",
    "titulo": "Concurso ICMBio: autorizada a nomeação de 185 excedentes!",
@@ -10906,121 +11033,6 @@
    "favorito": null,
    "notificado": false,
    "obs": "fase não avisada"
-  },
-  {
-   "id": "bc5e9b352244304a",
-   "titulo": "Concurso CGU 2026: como funciona a prova discursiva?",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNFFNMjBaUlJ4aVZoMk1iZU1sQWVmOE9XOS1JcXJiZHFZZ2pnZ3ZiZVpGV1VkTDF5ZzNldW5Pa28tdHJva2hhWXlBTmRaV1RFUEZOZTV0TExUYzFHbDk4eEk2ZEpLQ1RXZDliMlNoYVowc0w5S21JN2dWVUdTRzlwVjhJVDU5S04xZGZXZ2k2OGo?oc=5",
-   "data": "2026-12-04T16:39:35-03:00",
-   "encontrado_em": "2026-12-05T15:43:08.479378-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Magistrar",
-   "orgao": "CGU / TCU",
-   "orgaos": [
-    "CGU / TCU"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "cgu",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "af1a6ed5f75da0bb",
-   "titulo": "12° Censo Agropecuário está com edital de vagas para recenseador em municípios alagoanos - AMA",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ1prRXZZeVFKQ0o2V3RJMk1FV2RRYWJaekl6dWVySU1hQUNSbWM5V00xc3Z2aDhBc0hXVkNRODk3S2Z1d3lYN0xIY3dscmVkS1U5aTZ4N0pvcFl1MVRlTW5FRW56elRjV2ZwMmY3U3ZIUEp3ZWhUUFJINTMwMjd0ZzNiTTVTUV9TRXotNkcxR25GNlpsdWx3NC1tZFNNdUF4S0dqNFkweGhaZTA5NWtN?oc=5",
-   "data": "2026-11-23T11:12:17-03:00",
-   "encontrado_em": "2026-12-05T15:43:08.469092-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Associação dos Municípios Alagoanos",
-   "orgao": "IBGE",
-   "orgaos": [
-    "IBGE"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "f098b56e5d7062d4",
-   "titulo": "Prova da PRF 2026: disciplinas, vagas e como se preparar",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2c0VSZ2t4Qks2YVR5ZW1PeENVdV85TVJUaExtTGhCcHhBamFOQ1hDcjBvbTl6SnRCclV3UC1rV0h4bGNuQzlKeXJfQ1FHc0ZtNF94OWQwYzZqMWg0SVBV?oc=5",
-   "data": "2026-11-30T18:20:45-03:00",
-   "encontrado_em": "2026-12-05T15:43:08.464976-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Blog Gran Cursos Online",
-   "orgao": "PRF",
-   "orgaos": [
-    "PRF"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "07cc52f741fb78ae",
-   "titulo": "Concurso Receita Federal: FGV está contratada para novo edital!",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNekdWOWY1RXNUZ05NWkxGSWxYUUNYc0pZZDFyc1hzMDh2dkhNVklqczhaMEJ5WjU4cnozNmFaY1BGQnpCMWJKaG9QdkM0eDhTRlczWE9Gb0ExbUpRVnFkMXl6aGtwczFPVFg2NlFNbTBjVHlGMEFDQXI0ZFdfdFNWVG5ZZVlBSFdoNHNGMg?oc=5",
-   "data": "2026-12-05T10:48:43-03:00",
-   "encontrado_em": "2026-12-05T15:43:08.460747-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Blog Gran Cursos Online",
-   "orgao": "Receita Federal",
-   "orgaos": [
-    "Receita Federal"
-   ],
-   "local": "nacional",
-   "fase": "previsto",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "6ee9ee7663733d89",
-   "titulo": "IFMG abre 107 vagas para Engenharia e Gestão Ambiental para quem já tem graduação",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObGQxbUJOSFBTT01tTkkzV01wZ0VMajBnQTEyekYyYXZsaEhxdjVBUFNVVE5HTU9Xb3pXTWctZnhJUWJQLW5UaF91OEJWNnE5cWtIMmR5b185eDVNSzFGRHRQMUcyaDNZbk91dUpCeFRYb0MwRENNMWFITUp2R0RhSDdoSDlYSzBLMjJmOExsTFZlQy1lbWdZT0VWa2N0MkxPWVhqUkdjQQ?oc=5",
-   "data": "2026-12-04T15:04:55-03:00",
-   "encontrado_em": "2026-12-05T15:43:08.453228-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "PEBSP",
-   "orgao": "IFMG",
-   "orgaos": [
-    "IFMG"
-   ],
-   "local": "bh",
-   "fase": "aberto",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": "IFMG",
-   "notificado": true,
-   "obs": ""
   }
  ],
  "avisos_recentes": {
@@ -11055,81 +11067,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-23T17:35:14.769588-03:00",
+   "ultima_tentativa": "2026-12-23T22:21:32.794890-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-23T17:35:14.769631-03:00",
-   "itens": 479,
+   "ultimo_ok": "2026-12-23T22:21:32.794919-03:00",
+   "itens": 484,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-23T17:35:15.472523-03:00",
+   "ultima_tentativa": "2026-12-23T22:21:33.351227-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-23T17:35:15.472538-03:00",
-   "itens": 447,
+   "ultimo_ok": "2026-12-23T22:21:33.351246-03:00",
+   "itens": 460,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-23T17:35:15.537624-03:00",
+   "ultima_tentativa": "2026-12-23T22:21:33.398355-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-23T17:35:15.537632-03:00",
-   "itens": 26,
+   "ultimo_ok": "2026-12-23T22:21:33.398373-03:00",
+   "itens": 27,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-23T17:35:15.992884-03:00",
+   "ultima_tentativa": "2026-12-23T22:21:33.721084-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-23T17:35:15.992891-03:00",
+   "ultimo_ok": "2026-12-23T22:21:33.721089-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-23T17:35:18.819547-03:00",
+   "ultima_tentativa": "2026-12-23T22:21:36.866448-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-23T17:35:18.819553-03:00",
+   "ultimo_ok": "2026-12-23T22:21:36.866454-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
-   "falhas_seguidas": 0,
+   "falhas_seguidas": 1,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-23T17:35:21.642984-03:00",
-   "ok": true,
+   "ultima_tentativa": "2026-12-23T22:22:49.133223-03:00",
+   "ok": false,
    "ultimo_ok": "2026-12-23T17:35:21.642998-03:00",
    "itens": 85,
-   "erro": null
+   "erro": "o site não respondeu (fora do ar, ou bloqueia acessos de fora do Brasil)"
   },
   "CEFET-MG — concursos": {
-   "falhas_seguidas": 0,
+   "falhas_seguidas": 1,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-23T17:35:22.775533-03:00",
-   "ok": true,
+   "ultima_tentativa": "2026-12-23T22:24:02.181949-03:00",
+   "ok": false,
    "ultimo_ok": "2026-12-23T17:35:22.775546-03:00",
    "itens": 5,
-   "erro": null
+   "erro": "o site não respondeu (fora do ar, ou bloqueia acessos de fora do Brasil)"
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-23T17:35:24.404789-03:00",
+   "ultima_tentativa": "2026-12-23T22:24:03.099221-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-23T17:35:24.404802-03:00",
+   "ultimo_ok": "2026-12-23T22:24:03.099240-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-23T17:35:25.278820-03:00",
+   "ultima_tentativa": "2026-12-23T22:24:04.092005-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-23T17:35:25.278834-03:00",
+   "ultimo_ok": "2026-12-23T22:24:04.092025-03:00",
    "itens": 15,
    "erro": null
   },
@@ -11139,16 +11151,16 @@
  },
  "ultimo_resumo_semanal": "2026-12-21T16:46:40.777278-03:00",
  "semana": {
-  "verificacoes": 7,
+  "verificacoes": 8,
   "novidades": 2
  },
  "ultima_execucao": {
-  "quando": "2026-12-23T17:35:25.281792-03:00",
+  "quando": "2026-12-23T22:24:04.094120-03:00",
   "gatilho": "schedule",
   "modo": "normal",
-  "fontes_ok": 9,
+  "fontes_ok": 7,
   "fontes_ativas": 9,
   "notificados": 0,
-  "duracao_s": 23
+  "duracao_s": 164
  }
 }
