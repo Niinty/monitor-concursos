@@ -1,9 +1,9 @@
 {
  "versao": "1.0",
- "gerado_em": "2026-12-24T14:07:59.537507-03:00",
- "execucoes": 73,
+ "gerado_em": "2026-12-24T17:34:33.586457-03:00",
+ "execucoes": 74,
  "ultima_execucao": {
-  "quando": "2026-12-24T14:07:59.520460-03:00",
+  "quando": "2026-12-24T17:34:33.573404-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
@@ -25,25 +25,25 @@
    "nome": "Google Notícias",
    "tipo": "google_news",
    "status": "ok",
-   "ultimo_ok": "2026-12-24T14:07:51.084698-03:00",
+   "ultimo_ok": "2026-12-24T17:34:24.755164-03:00",
    "erro": null,
-   "itens": 469,
+   "itens": 467,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Sudeste (MG)",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-24T14:07:51.851157-03:00",
+   "ultimo_ok": "2026-12-24T17:34:25.453509-03:00",
    "erro": null,
-   "itens": 453,
+   "itens": 455,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Nacional",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-24T14:07:51.929277-03:00",
+   "ultimo_ok": "2026-12-24T17:34:25.521430-03:00",
    "erro": null,
    "itens": 25,
    "falhas_seguidas": 0
@@ -52,7 +52,7 @@
    "nome": "Estratégia Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-24T14:07:52.381230-03:00",
+   "ultimo_ok": "2026-12-24T17:34:25.951232-03:00",
    "erro": null,
    "itens": 10,
    "falhas_seguidas": 0
@@ -61,7 +61,7 @@
    "nome": "Gran Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-24T14:07:55.130614-03:00",
+   "ultimo_ok": "2026-12-24T17:34:29.612119-03:00",
    "erro": null,
    "itens": 30,
    "falhas_seguidas": 0
@@ -70,7 +70,7 @@
    "nome": "UFMG — página de concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-24T14:07:56.854712-03:00",
+   "ultimo_ok": "2026-12-24T17:34:31.209793-03:00",
    "erro": null,
    "itens": 85,
    "falhas_seguidas": 0
@@ -79,7 +79,7 @@
    "nome": "CEFET-MG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-24T14:07:57.818088-03:00",
+   "ultimo_ok": "2026-12-24T17:34:32.197276-03:00",
    "erro": null,
    "itens": 5,
    "falhas_seguidas": 0
@@ -88,7 +88,7 @@
    "nome": "IFMG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-24T14:07:58.959398-03:00",
+   "ultimo_ok": "2026-12-24T17:34:33.318859-03:00",
    "erro": null,
    "itens": 6,
    "falhas_seguidas": 0
@@ -97,7 +97,7 @@
    "nome": "TRT-3 — concursos de servidores",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-24T14:07:59.517832-03:00",
+   "ultimo_ok": "2026-12-24T17:34:33.571394-03:00",
    "erro": null,
    "itens": 15,
    "falhas_seguidas": 0
@@ -113,6 +113,40 @@
   }
  ],
  "itens": [
+  {
+   "id": "fb7ecdfc80034bed",
+   "titulo": "Concursos federais reúnem 147 editais e 3.198 vagas imediatas, com Marinha, Saúde e Receita",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQR1RESm9tbjNRaEtEM2s2aUxOOTRvMkhKRHpCWWZxcUc3TzJhU1VVRGZLYTdHdVB0a2ZPOFkwdWFpWVNzMUQyN3dZVnM3X0FodXZfazBBZjl0MkdDaHFnRjVzWnNoeHdKcTdTZ0tjUjNDcm9HN1VPYlBJYnhXSDREbmwyRjJtMVFaeEo3TGVuaE1Pa0w4WHMw?oc=5",
+   "data": "2026-12-24T12:46:50-03:00",
+   "encontrado_em": "2026-12-24T17:34:24.785909-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Agência Sertão",
+   "orgao": "Marinha",
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "9c5657c873f39eb8",
+   "titulo": "CNJ determina que TJMG abra processos contra cartórios entregues sem concurso após a Constituição de 1988",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYlA2LWMxZzRzeU40TzVUc3dFb05Qd2Y5WlZpMkJncG5hMU9veUtVN2ttZFp2M3FkWVh1bWlIZjFRd1dvblhwelZjeTBaTURxQmZXbFAwRjRJZGhRd3I2aEN4RmJwOER6aUFwZ1k2RDJ1Mm9lcGV1MnJDaGNLLVZ1SVdQQkNnaGN3bm1FZ0M1YkVsLVlHNmpvMGcxaFBOLTlmM2RVSzNxcXdjNEl5TU53RUhKVjhjcUVJVl9oZWhQUlBGOWlrLTVGNHFBNzVobi1YRzVITV9mX25RRnM?oc=5",
+   "data": "2026-12-23T09:46:49-03:00",
+   "encontrado_em": "2026-12-24T17:34:24.760451-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Rádio Itatiaia",
+   "orgao": "Tribunais Superiores / CNJ",
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "fa28d4cfd7170308",
    "titulo": "Concursos 2027 para quem gosta de economia e investimentos",
@@ -5178,40 +5212,6 @@
    "favorito": null,
    "notificado": false,
    "obs": "fase não avisada"
-  },
-  {
-   "id": "9049fa94ec410e66",
-   "titulo": "Concurso Hemobrás: CNU 3 descartado e edital em preparação!",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOVNNWGpSZlAwNjluVjdycUR4elM4MTNFMnhsU1IzaGhlSVVIbHdWeWJtSUpubXFqZW0tM1E5ZTd6dWgzNE16MEZiRFF0Q1ZDM2swb0U3TjFtYW5BaFFDeUg2alhJMGZ0S1g1QXlLQXNQRHNseTJGc3Z1cTNpSTd2NnNKcFFUYWQxWUxyUnFOV3R6YzB3cklLNw?oc=5",
-   "data": "2026-12-11T14:50:50-03:00",
-   "encontrado_em": "2026-12-12T00:07:41.287694-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "Blog Gran Cursos Online",
-   "orgao": "CNU (Concurso Nacional Unificado)",
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "favorito": "CNU",
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "7f8e298941499461",
-   "titulo": "Governo Federal nomeia mais de 400 aprovados no Concurso Público Nacional Unificado 1",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOG13eXNEVGFkQkxhc2ZnTG8xRVdNb1JTeEpyZk9tQnpTb1JiWkl3eWVnczlhclVNX0NzMEN6dUlUUUJfTFdIazZYa1RyQzlHQ2g0Q0d3RkpEcHZWT3p5MFZJZDZwTWZnTGpLaVdGUmJIc1VPa3NpcTViTnlMY09CSXREZ1R6SDhmZm1Rc0dfMnQ2UHl0ekY1OGhYSVpnamFxdFBtLU9yd2xWcFRFdi1uR0lNZXFWRXc0bkxvVFN4bUZTRV9XTnpKYzUwUQ?oc=5",
-   "data": "2026-12-10T12:20:00-03:00",
-   "encontrado_em": "2026-12-12T00:07:41.285296-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "Agência Gov",
-   "orgao": "CNU (Concurso Nacional Unificado)",
-   "local": "nacional",
-   "fase": "andamento",
-   "minha_area": false,
-   "favorito": "CNU",
-   "notificado": true,
-   "obs": ""
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 73,
+ "execucoes": 74,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -1824,9 +1824,61 @@
   "9095be5c26b1faa8": "2026-12-24T14:07:51.148891-03:00",
   "694d3bbad9d30414": "2026-12-24T14:07:51.148891-03:00",
   "fa28d4cfd7170308": "2026-12-24T14:07:55.138416-03:00",
-  "7a86d41b3595d4a3": "2026-12-24T14:07:55.138416-03:00"
+  "7a86d41b3595d4a3": "2026-12-24T14:07:55.138416-03:00",
+  "4ffb192fd4b680db": "2026-12-24T17:34:24.759055-03:00",
+  "1198f602dc0c1ada": "2026-12-24T17:34:24.759055-03:00",
+  "9c5657c873f39eb8": "2026-12-24T17:34:24.763101-03:00",
+  "bb673864f33cc6fe": "2026-12-24T17:34:24.763101-03:00",
+  "fb7ecdfc80034bed": "2026-12-24T17:34:24.788444-03:00",
+  "0867c023deed6272": "2026-12-24T17:34:24.788444-03:00"
  },
  "historico": [
+  {
+   "id": "fb7ecdfc80034bed",
+   "titulo": "Concursos federais reúnem 147 editais e 3.198 vagas imediatas, com Marinha, Saúde e Receita",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQR1RESm9tbjNRaEtEM2s2aUxOOTRvMkhKRHpCWWZxcUc3TzJhU1VVRGZLYTdHdVB0a2ZPOFkwdWFpWVNzMUQyN3dZVnM3X0FodXZfazBBZjl0MkdDaHFnRjVzWnNoeHdKcTdTZ0tjUjNDcm9HN1VPYlBJYnhXSDREbmwyRjJtMVFaeEo3TGVuaE1Pa0w4WHMw?oc=5",
+   "data": "2026-12-24T12:46:50-03:00",
+   "encontrado_em": "2026-12-24T17:34:24.785909-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Agência Sertão",
+   "orgao": "Marinha",
+   "orgaos": [
+    "Marinha"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "9c5657c873f39eb8",
+   "titulo": "CNJ determina que TJMG abra processos contra cartórios entregues sem concurso após a Constituição de 1988",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYlA2LWMxZzRzeU40TzVUc3dFb05Qd2Y5WlZpMkJncG5hMU9veUtVN2ttZFp2M3FkWVh1bWlIZjFRd1dvblhwelZjeTBaTURxQmZXbFAwRjRJZGhRd3I2aEN4RmJwOER6aUFwZ1k2RDJ1Mm9lcGV1MnJDaGNLLVZ1SVdQQkNnaGN3bm1FZ0M1YkVsLVlHNmpvMGcxaFBOLTlmM2RVSzNxcXdjNEl5TU53RUhKVjhjcUVJVl9oZWhQUlBGOWlrLTVGNHFBNzVobi1YRzVITV9mX25RRnM?oc=5",
+   "data": "2026-12-23T09:46:49-03:00",
+   "encontrado_em": "2026-12-24T17:34:24.760451-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Rádio Itatiaia",
+   "orgao": "Tribunais Superiores / CNJ",
+   "orgaos": [
+    "Tribunais Superiores / CNJ"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "cnj",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "fa28d4cfd7170308",
    "titulo": "Concursos 2027 para quem gosta de economia e investimentos",
@@ -11012,52 +11064,6 @@
    "favorito": null,
    "notificado": false,
    "obs": "fase não avisada"
-  },
-  {
-   "id": "6db5c99d96500f3c",
-   "titulo": "Enap reclassifica 149 vagas do CNU 2 após lista anterior ser anulada",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUDBtQUFwS1JPUFFtdzZwU19tT19xNndjZE42UUMxRFhmVFV0elc0V2pPQ3ZaZTFTX3lDd0NUSVF6Y3ZuWmR2UzJrTkFDdHpyRnJLVmRfNkY3RFZ3TFRtZFFyMGRHOTQxalFQTHZ2OE1OYmRRck5odF8weGRjWXU4c0tPdmRVejFHR0ZRUTlBdjlOQjJQZW9LTzF5SHlDOW1NR0NxcDhla0pTekVBZFo0?oc=5",
-   "data": "2026-12-06T07:42:13-03:00",
-   "encontrado_em": "2026-12-06T15:37:49.067147-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "TV Sim Brasil",
-   "orgao": "CNU (Concurso Nacional Unificado)",
-   "orgaos": [
-    "CNU (Concurso Nacional Unificado)"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": "CNU",
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "7bad185ece83f19d",
-   "titulo": "Inscrições abertas para servidores do IFMG no programa \"Internacionaliza Pesquisa e Inovação\"",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU05Tdjc4NUVORWdzTVIwUjc1Q1VicC1UUE1LSDZ1blFROEdtUFJ0ZDVUdFMzZFhJczQwa2ZhRkxXcENXSDVGZjh0bTYxYzdZanNyMkpYZXRMWHFfWTBlMENXSlpIdW1EVzFlRFZYSjNBbnIyVzdYTFFuV3paU1JhaWs5T3pVZHJaanRYNjFDM1VEYlA1b3pYQm96WWNvWHgwNUw5NmRZX29ycmMzMmhSQk9kVks4TFdfa1NtQklaNFNTY2RtbVh4VFNxMA?oc=5",
-   "data": "2026-12-02T13:52:00-03:00",
-   "encontrado_em": "2026-12-06T15:37:49.062208-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "IFMG",
-   "orgao": "IFMG",
-   "orgaos": [
-    "IFMG"
-   ],
-   "local": "bh",
-   "fase": "aberto",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": "IFMG",
-   "notificado": false,
-   "obs": "notícia não é de agora"
   }
  ],
  "avisos_recentes": {
@@ -11092,81 +11098,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-24T14:07:51.084670-03:00",
+   "ultima_tentativa": "2026-12-24T17:34:24.755122-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-24T14:07:51.084698-03:00",
-   "itens": 469,
+   "ultimo_ok": "2026-12-24T17:34:24.755164-03:00",
+   "itens": 467,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-24T14:07:51.851139-03:00",
+   "ultima_tentativa": "2026-12-24T17:34:25.453493-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-24T14:07:51.851157-03:00",
-   "itens": 453,
+   "ultimo_ok": "2026-12-24T17:34:25.453509-03:00",
+   "itens": 455,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-24T14:07:51.929263-03:00",
+   "ultima_tentativa": "2026-12-24T17:34:25.521421-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-24T14:07:51.929277-03:00",
+   "ultimo_ok": "2026-12-24T17:34:25.521430-03:00",
    "itens": 25,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-24T14:07:52.381225-03:00",
+   "ultima_tentativa": "2026-12-24T17:34:25.951227-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-24T14:07:52.381230-03:00",
+   "ultimo_ok": "2026-12-24T17:34:25.951232-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-24T14:07:55.130609-03:00",
+   "ultima_tentativa": "2026-12-24T17:34:29.612114-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-24T14:07:55.130614-03:00",
+   "ultimo_ok": "2026-12-24T17:34:29.612119-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-24T14:07:56.854696-03:00",
+   "ultima_tentativa": "2026-12-24T17:34:31.209775-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-24T14:07:56.854712-03:00",
+   "ultimo_ok": "2026-12-24T17:34:31.209793-03:00",
    "itens": 85,
    "erro": null
   },
   "CEFET-MG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-24T14:07:57.818071-03:00",
+   "ultima_tentativa": "2026-12-24T17:34:32.197260-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-24T14:07:57.818088-03:00",
+   "ultimo_ok": "2026-12-24T17:34:32.197276-03:00",
    "itens": 5,
    "erro": null
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-24T14:07:58.959381-03:00",
+   "ultima_tentativa": "2026-12-24T17:34:33.318842-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-24T14:07:58.959398-03:00",
+   "ultimo_ok": "2026-12-24T17:34:33.318859-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-24T14:07:59.517814-03:00",
+   "ultima_tentativa": "2026-12-24T17:34:33.571378-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-24T14:07:59.517832-03:00",
+   "ultimo_ok": "2026-12-24T17:34:33.571394-03:00",
    "itens": 15,
    "erro": null
   },
@@ -11176,11 +11182,11 @@
  },
  "ultimo_resumo_semanal": "2026-12-21T16:46:40.777278-03:00",
  "semana": {
-  "verificacoes": 9,
+  "verificacoes": 10,
   "novidades": 2
  },
  "ultima_execucao": {
-  "quando": "2026-12-24T14:07:59.520460-03:00",
+  "quando": "2026-12-24T17:34:33.573404-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
