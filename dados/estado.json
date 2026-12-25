@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 74,
+ "execucoes": 75,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -1830,9 +1830,85 @@
   "9c5657c873f39eb8": "2026-12-24T17:34:24.763101-03:00",
   "bb673864f33cc6fe": "2026-12-24T17:34:24.763101-03:00",
   "fb7ecdfc80034bed": "2026-12-24T17:34:24.788444-03:00",
-  "0867c023deed6272": "2026-12-24T17:34:24.788444-03:00"
+  "0867c023deed6272": "2026-12-24T17:34:24.788444-03:00",
+  "75807676385665ff": "2026-12-24T22:14:09.858829-03:00",
+  "d4fc97f95c5af08e": "2026-12-24T22:14:09.858829-03:00",
+  "245a2e41f5754375": "2026-12-24T22:14:09.874265-03:00",
+  "a9f3bd14a6a7020a": "2026-12-24T22:14:09.874265-03:00",
+  "a189dee72a441dea": "2026-12-24T22:14:09.882883-03:00",
+  "a4ba489c2059f430": "2026-12-24T22:14:09.882883-03:00"
  },
  "historico": [
+  {
+   "id": "a189dee72a441dea",
+   "titulo": "Concurso CGU: inscrições abrem neste sábado (10); inicial de R$ 20 mil",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HbVgxb0ZnRWJDWmdWOFNnMzdFa2w2VDMwb201SWVPNHVTZnNWdzN3aG4xTWFPTGxPb08yM3o1dlQwbDlGbkV0TG9JakQ4VWEtVnhuQWpLR25OVWtqbUY1UnpqUFQ4S0JjS0g2T3NidGtsVVM4N1FjTG5HRFdreDg?oc=5",
+   "data": "2026-12-13T05:00:00-03:00",
+   "encontrado_em": "2026-12-24T22:14:09.880189-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Direção Concursos",
+   "orgao": "CGU / TCU",
+   "orgaos": [
+    "CGU / TCU"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "cgu",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "245a2e41f5754375",
+   "titulo": "Concurso Marinha do Brasil: 1000 vagas",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBsdXdSYTNCRWZWcktnbTU0QzI5aWtXWVJ6Qy1keHVXbHVIUnhGMHNYVTFJTTF1ejZsbUJSNkRFbkh4bzNfRDZmanVZektHQ0gwdzZiSHNPSUNVNWVrUFNZaUpENGVpbTdsWW12V2FxVnNHWFZzcU1iWlRmVHo?oc=5",
+   "data": "2026-12-17T22:31:51-03:00",
+   "encontrado_em": "2026-12-24T22:14:09.871874-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Monster Concursos",
+   "orgao": "Marinha",
+   "orgaos": [
+    "Marinha"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "75807676385665ff",
+   "titulo": "INSS nomeia 106 aprovados em concurso público do CPNU 2 para Analista do Seguro Social",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY29DLWhiWFQwOGNZY0hBeHhRZXRNa256d3ZBUVdVQTVacGlHVmpKNy0yWkpXM0F4YTlXU0ZtTUgwVU83aWU3N2ZqT3V3QlpBSVprY1FhRUlubi1xRXNRblNZUVhNUEdtZ285WC1VU1JCVUd3NmdYdHNLc2hscEZ3X3hvWFY?oc=5",
+   "data": "2026-12-24T15:04:28-03:00",
+   "encontrado_em": "2026-12-24T22:14:09.855888-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Imprensa 24h",
+   "orgao": "INSS",
+   "orgaos": [
+    "INSS",
+    "CNU (Concurso Nacional Unificado)"
+   ],
+   "local": "nacional",
+   "fase": "andamento",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": true,
+   "obs": ""
+  },
   {
    "id": "fb7ecdfc80034bed",
    "titulo": "Concursos federais reúnem 147 editais e 3.198 vagas imediatas, com Marinha, Saúde e Receita",
@@ -10994,76 +11070,6 @@
    "favorito": null,
    "notificado": false,
    "obs": "fase não avisada"
-  },
-  {
-   "id": "49e7091855fec0c0",
-   "titulo": "Concurso IBGE tem escolha da banca para recenseador remarcada",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSDk1SXZFVDFucGM3dmRmWVpxYk45WEp2SVAwTW8xNXJmR3BkS00tQTZnU3NyWVJ4S29CbVdmYmg3Z3c4d1Z0TDZPNHowU1JPcFBrYzc0VzZvUmwwOHZIWkFPQjRKeVpBWEhqTW1IcmRYOWp6WkRFR04ySFJncmtsaUhzazRMQTRiZWVnUlZ6dnd0NHc?oc=5",
-   "data": "2026-12-05T12:02:00-03:00",
-   "encontrado_em": "2026-12-06T15:37:49.077526-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Qconcursos Folha Dirigida",
-   "orgao": "IBGE",
-   "orgaos": [
-    "IBGE"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "aa98196fedc2d2b8",
-   "titulo": "Concursos PRF, PF e Penal Federal: MP cria 2.100 cargos efetivos",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbERUbllKeEpQOHpfUDg3UVBlQUI0UkRmSC0zNTlyOEJ6OHN1MkZlNnJZRVNpYlFzMHlQQXVkbFlhTG5vTkNSZTF6azZHcm45cGhFLXpQRXJHQXk1X2UxQ2FnX284MWw1QS16RTdiSmlnTHIzbjN6aFprLTRTS2tvM3JramNlTXBVblduaFJGVENsVDg?oc=5",
-   "data": "2026-12-04T09:18:18-03:00",
-   "encontrado_em": "2026-12-06T15:37:49.074793-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Qconcursos Folha Dirigida",
-   "orgao": "Polícia Federal",
-   "orgaos": [
-    "Polícia Federal",
-    "PRF"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "24460ce2342e9991",
-   "titulo": "Concurso Delegado PF: novo edital em breve?",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYN25CQ0RLTDFEbkdPU1c4dzlCelRBMGNrdVBFWnVTM29yQTVhOE50YnVULVhVclUzWXNiRFp4SUZveVVqYzBvX18zNjRyTUJQVmRVcTVDclFaaFoxeDBzREc2dzU?oc=5",
-   "data": "2026-12-04T05:00:00-03:00",
-   "encontrado_em": "2026-12-06T15:37:49.072886-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Estratégia Carreiras Jurídicas",
-   "orgao": "Polícia Federal",
-   "orgaos": [
-    "Polícia Federal"
-   ],
-   "local": "nacional",
-   "fase": "previsto",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
   }
  ],
  "avisos_recentes": {
@@ -11088,7 +11094,7 @@
   "IFMG|andamento": "2026-12-15T12:22:18.107554-03:00",
   "Aeronáutica / CIAAR (Lagoa Santa)|aberto": "2026-12-15T12:22:19.199421-03:00",
   "Banco do Brasil|aberto": "2026-12-16T16:50:44.047283-03:00",
-  "INSS|andamento": "2026-12-17T13:22:50.945596-03:00",
+  "INSS|andamento": "2026-12-24T22:14:18.240918-03:00",
   "Receita Federal|aberto": "2026-12-18T13:07:44.227005-03:00"
  },
  "saude": {
@@ -11098,81 +11104,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-24T17:34:24.755122-03:00",
+   "ultima_tentativa": "2026-12-24T22:14:09.841477-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-24T17:34:24.755164-03:00",
-   "itens": 467,
+   "ultimo_ok": "2026-12-24T22:14:09.841505-03:00",
+   "itens": 473,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-24T17:34:25.453493-03:00",
+   "ultima_tentativa": "2026-12-24T22:14:10.579700-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-24T17:34:25.453509-03:00",
-   "itens": 455,
+   "ultimo_ok": "2026-12-24T22:14:10.579720-03:00",
+   "itens": 473,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-24T17:34:25.521421-03:00",
+   "ultima_tentativa": "2026-12-24T22:14:10.653835-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-24T17:34:25.521430-03:00",
+   "ultimo_ok": "2026-12-24T22:14:10.653853-03:00",
    "itens": 25,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-24T17:34:25.951227-03:00",
+   "ultima_tentativa": "2026-12-24T22:14:11.088971-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-24T17:34:25.951232-03:00",
+   "ultimo_ok": "2026-12-24T22:14:11.088977-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-24T17:34:29.612114-03:00",
+   "ultima_tentativa": "2026-12-24T22:14:14.098869-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-24T17:34:29.612119-03:00",
+   "ultimo_ok": "2026-12-24T22:14:14.098875-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-24T17:34:31.209775-03:00",
+   "ultima_tentativa": "2026-12-24T22:14:15.683632-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-24T17:34:31.209793-03:00",
+   "ultimo_ok": "2026-12-24T22:14:15.683652-03:00",
    "itens": 85,
    "erro": null
   },
   "CEFET-MG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-24T17:34:32.197260-03:00",
+   "ultima_tentativa": "2026-12-24T22:14:16.665038-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-24T17:34:32.197276-03:00",
+   "ultimo_ok": "2026-12-24T22:14:16.665056-03:00",
    "itens": 5,
    "erro": null
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-24T17:34:33.318842-03:00",
+   "ultima_tentativa": "2026-12-24T22:14:17.766820-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-24T17:34:33.318859-03:00",
+   "ultimo_ok": "2026-12-24T22:14:17.766837-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-24T17:34:33.571378-03:00",
+   "ultima_tentativa": "2026-12-24T22:14:18.031343-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-24T17:34:33.571394-03:00",
+   "ultimo_ok": "2026-12-24T22:14:18.031361-03:00",
    "itens": 15,
    "erro": null
   },
@@ -11182,16 +11188,16 @@
  },
  "ultimo_resumo_semanal": "2026-12-21T16:46:40.777278-03:00",
  "semana": {
-  "verificacoes": 10,
-  "novidades": 2
+  "verificacoes": 11,
+  "novidades": 3
  },
  "ultima_execucao": {
-  "quando": "2026-12-24T17:34:33.573404-03:00",
+  "quando": "2026-12-24T22:14:19.242135-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
-  "notificados": 0,
-  "duracao_s": 21
+  "notificados": 1,
+  "duracao_s": 22
  }
 }
