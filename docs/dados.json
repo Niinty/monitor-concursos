@@ -1,15 +1,15 @@
 {
  "versao": "1.0",
- "gerado_em": "2026-12-25T14:09:30.527820-03:00",
- "execucoes": 76,
+ "gerado_em": "2026-12-25T17:30:02.039526-03:00",
+ "execucoes": 77,
  "ultima_execucao": {
-  "quando": "2026-12-25T14:09:30.507214-03:00",
+  "quando": "2026-12-25T17:30:02.018661-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
-  "notificados": 2,
-  "duracao_s": 23
+  "notificados": 0,
+  "duracao_s": 22
  },
  "fontes": [
   {
@@ -25,7 +25,7 @@
    "nome": "Google Notícias",
    "tipo": "google_news",
    "status": "ok",
-   "ultimo_ok": "2026-12-25T14:09:19.983454-03:00",
+   "ultimo_ok": "2026-12-25T17:29:53.105583-03:00",
    "erro": null,
    "itens": 465,
    "falhas_seguidas": 0
@@ -34,7 +34,7 @@
    "nome": "PCI Concursos — Sudeste (MG)",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-25T14:09:20.735248-03:00",
+   "ultimo_ok": "2026-12-25T17:29:53.811787-03:00",
    "erro": null,
    "itens": 478,
    "falhas_seguidas": 0
@@ -43,7 +43,7 @@
    "nome": "PCI Concursos — Nacional",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-25T14:09:20.806510-03:00",
+   "ultimo_ok": "2026-12-25T17:29:53.883752-03:00",
    "erro": null,
    "itens": 30,
    "falhas_seguidas": 0
@@ -52,7 +52,7 @@
    "nome": "Estratégia Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-25T14:09:21.162642-03:00",
+   "ultimo_ok": "2026-12-25T17:29:54.224596-03:00",
    "erro": null,
    "itens": 10,
    "falhas_seguidas": 0
@@ -61,7 +61,7 @@
    "nome": "Gran Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-25T14:09:24.327161-03:00",
+   "ultimo_ok": "2026-12-25T17:29:57.383652-03:00",
    "erro": null,
    "itens": 30,
    "falhas_seguidas": 0
@@ -70,7 +70,7 @@
    "nome": "UFMG — página de concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-25T14:09:25.811588-03:00",
+   "ultimo_ok": "2026-12-25T17:29:58.816244-03:00",
    "erro": null,
    "itens": 85,
    "falhas_seguidas": 0
@@ -79,7 +79,7 @@
    "nome": "CEFET-MG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-25T14:09:26.629851-03:00",
+   "ultimo_ok": "2026-12-25T17:29:59.623055-03:00",
    "erro": null,
    "itens": 5,
    "falhas_seguidas": 0
@@ -88,7 +88,7 @@
    "nome": "IFMG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-25T14:09:27.554734-03:00",
+   "ultimo_ok": "2026-12-25T17:30:00.586087-03:00",
    "erro": null,
    "itens": 6,
    "falhas_seguidas": 0
@@ -97,7 +97,7 @@
    "nome": "TRT-3 — concursos de servidores",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-25T14:09:28.413099-03:00",
+   "ultimo_ok": "2026-12-25T17:30:02.015610-03:00",
    "erro": null,
    "itens": 15,
    "falhas_seguidas": 0
@@ -113,6 +113,23 @@
   }
  ],
  "itens": [
+  {
+   "id": "ef943b3d462d2b87",
+   "titulo": "Receita Federal: Regime Especial de Tributação – REPES",
+   "resumo": "O Regime Especial de Tributação para a Plataforma de Exportação de Serviços de Tecnologia da Informação (REPES) constitui um importante tema de Legislação Aduaneira para os candidatos aos concursos da Receita Federal. O regime estabelece benefícios tributários destinados às empresas que desenvolvem ",
+   "url": "https://concursos.estrategia.com/portal/regime-especial-tributacao-repes/",
+   "data": "2026-12-25T14:27:00-03:00",
+   "encontrado_em": "2026-12-25T17:29:54.225113-03:00",
+   "fonte": "Estratégia Concursos (blog)",
+   "veiculo": "",
+   "orgao": "Receita Federal",
+   "local": "nacional",
+   "fase": null,
+   "minha_area": true,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "a39e38fa79805708",
    "titulo": "Com9ºDN - Comando do 9º Distrito Naval da Marinha do Brasil",
@@ -5195,23 +5212,6 @@
    "favorito": null,
    "notificado": false,
    "obs": "mesmo órgão já avisado há pouco"
-  },
-  {
-   "id": "bf6db29df8d950d0",
-   "titulo": "Concurso da Receita Federal terá 146 vagas e salários de até R$ 24 mil; edital tem prazo para sair",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUXU4WkVqMUxXOXh0MHk4bmotWVVuYmN1cHlLMTlPNGJPQTZ6UjFVcnpuWjY4UUx3VWVKT2RJT3lNQmJhRk02bGk3VGRBMVotWm1oN1lHQ2RHT1lFNGpJS2pGdldvSnpRTk8yR2lncy1oZ3puWFVKX0tweV9SZ1RHZktUcHphUXA5SGVR?oc=5",
-   "data": "2026-12-08T12:18:06-03:00",
-   "encontrado_em": "2026-12-12T00:07:41.327248-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "ND Mais",
-   "orgao": "Receita Federal",
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
   }
  ]
 }
