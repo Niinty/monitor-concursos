@@ -1,15 +1,15 @@
 {
  "versao": "1.0",
- "gerado_em": "2026-12-26T13:08:28.622623-03:00",
- "execucoes": 79,
+ "gerado_em": "2026-12-26T16:22:50.010504-03:00",
+ "execucoes": 80,
  "ultima_execucao": {
-  "quando": "2026-12-26T13:08:28.605072-03:00",
+  "quando": "2026-12-26T16:22:49.988183-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
   "notificados": 0,
-  "duracao_s": 22
+  "duracao_s": 21
  },
  "fontes": [
   {
@@ -25,25 +25,25 @@
    "nome": "Google Notícias",
    "tipo": "google_news",
    "status": "ok",
-   "ultimo_ok": "2026-12-26T13:08:18.728207-03:00",
+   "ultimo_ok": "2026-12-26T16:22:41.034023-03:00",
    "erro": null,
-   "itens": 460,
+   "itens": 459,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Sudeste (MG)",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-26T13:08:19.610632-03:00",
+   "ultimo_ok": "2026-12-26T16:22:41.736136-03:00",
    "erro": null,
-   "itens": 477,
+   "itens": 478,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Nacional",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-26T13:08:19.711508-03:00",
+   "ultimo_ok": "2026-12-26T16:22:41.803639-03:00",
    "erro": null,
    "itens": 30,
    "falhas_seguidas": 0
@@ -52,7 +52,7 @@
    "nome": "Estratégia Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-26T13:08:20.170416-03:00",
+   "ultimo_ok": "2026-12-26T16:22:42.146695-03:00",
    "erro": null,
    "itens": 10,
    "falhas_seguidas": 0
@@ -61,7 +61,7 @@
    "nome": "Gran Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-26T13:08:23.355883-03:00",
+   "ultimo_ok": "2026-12-26T16:22:44.994690-03:00",
    "erro": null,
    "itens": 30,
    "falhas_seguidas": 0
@@ -70,7 +70,7 @@
    "nome": "UFMG — página de concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-26T13:08:25.071991-03:00",
+   "ultimo_ok": "2026-12-26T16:22:46.298459-03:00",
    "erro": null,
    "itens": 85,
    "falhas_seguidas": 0
@@ -79,7 +79,7 @@
    "nome": "CEFET-MG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-26T13:08:26.076768-03:00",
+   "ultimo_ok": "2026-12-26T16:22:47.144940-03:00",
    "erro": null,
    "itens": 5,
    "falhas_seguidas": 0
@@ -88,7 +88,7 @@
    "nome": "IFMG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-26T13:08:27.251347-03:00",
+   "ultimo_ok": "2026-12-26T16:22:48.442815-03:00",
    "erro": null,
    "itens": 6,
    "falhas_seguidas": 0
@@ -97,7 +97,7 @@
    "nome": "TRT-3 — concursos de servidores",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-26T13:08:28.602676-03:00",
+   "ultimo_ok": "2026-12-26T16:22:49.984985-03:00",
    "erro": null,
    "itens": 15,
    "falhas_seguidas": 0
