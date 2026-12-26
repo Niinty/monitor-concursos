@@ -1,15 +1,15 @@
 {
  "versao": "1.0",
- "gerado_em": "2026-12-25T22:03:42.322451-03:00",
- "execucoes": 78,
+ "gerado_em": "2026-12-26T13:08:28.622623-03:00",
+ "execucoes": 79,
  "ultima_execucao": {
-  "quando": "2026-12-25T22:03:42.300895-03:00",
+  "quando": "2026-12-26T13:08:28.605072-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
   "notificados": 0,
-  "duracao_s": 20
+  "duracao_s": 22
  },
  "fontes": [
   {
@@ -25,25 +25,25 @@
    "nome": "Google Notícias",
    "tipo": "google_news",
    "status": "ok",
-   "ultimo_ok": "2026-12-25T22:03:34.393792-03:00",
+   "ultimo_ok": "2026-12-26T13:08:18.728207-03:00",
    "erro": null,
-   "itens": 462,
+   "itens": 460,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Sudeste (MG)",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-25T22:03:35.096016-03:00",
+   "ultimo_ok": "2026-12-26T13:08:19.610632-03:00",
    "erro": null,
-   "itens": 481,
+   "itens": 477,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Nacional",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-25T22:03:35.164443-03:00",
+   "ultimo_ok": "2026-12-26T13:08:19.711508-03:00",
    "erro": null,
    "itens": 30,
    "falhas_seguidas": 0
@@ -52,7 +52,7 @@
    "nome": "Estratégia Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-25T22:03:35.499646-03:00",
+   "ultimo_ok": "2026-12-26T13:08:20.170416-03:00",
    "erro": null,
    "itens": 10,
    "falhas_seguidas": 0
@@ -61,7 +61,7 @@
    "nome": "Gran Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-25T22:03:38.583647-03:00",
+   "ultimo_ok": "2026-12-26T13:08:23.355883-03:00",
    "erro": null,
    "itens": 30,
    "falhas_seguidas": 0
@@ -70,7 +70,7 @@
    "nome": "UFMG — página de concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-25T22:03:40.401283-03:00",
+   "ultimo_ok": "2026-12-26T13:08:25.071991-03:00",
    "erro": null,
    "itens": 85,
    "falhas_seguidas": 0
@@ -79,7 +79,7 @@
    "nome": "CEFET-MG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-25T22:03:41.128757-03:00",
+   "ultimo_ok": "2026-12-26T13:08:26.076768-03:00",
    "erro": null,
    "itens": 5,
    "falhas_seguidas": 0
@@ -88,7 +88,7 @@
    "nome": "IFMG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-25T22:03:42.033496-03:00",
+   "ultimo_ok": "2026-12-26T13:08:27.251347-03:00",
    "erro": null,
    "itens": 6,
    "falhas_seguidas": 0
@@ -97,7 +97,7 @@
    "nome": "TRT-3 — concursos de servidores",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-25T22:03:42.297751-03:00",
+   "ultimo_ok": "2026-12-26T13:08:28.602676-03:00",
    "erro": null,
    "itens": 15,
    "falhas_seguidas": 0
@@ -113,6 +113,57 @@
   }
  ],
  "itens": [
+  {
+   "id": "7fe62177b1cb1d50",
+   "titulo": "Marinha: 106 vagas abertas no Nordeste",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZnZoUzhkUE1qWVdIc1hsMHNpMWNTbmNMclNyS2lIanVtWHpFWGhnT1EtdE93N0FQV2d1emdKSS02NWZzT29sdmhWZXdNYnJLaXZMTmRWT1JDcW5HdUhxRXRWOWlEZm1jM2tzWnA0Q0Z4UmtqTjF0UEEybEczX0hhRHBqdFZEd3pBNl90VWxUVzQwZkhPZ1J3UHRLa1I?oc=5",
+   "data": "2026-12-25T04:35:49-03:00",
+   "encontrado_em": "2026-12-26T13:08:18.762637-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Monster Concursos",
+   "orgao": "Marinha",
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "7e202187ea1de919",
+   "titulo": "Concurso Correios é ANUNCIADO para nível médio!",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NZUI0WFRDMHZKYmF5WVhuZk9lYzFPVkVhNzR1SmtiN2RLaF9pNTVHWU9Oa3FkRDdZdXA3UUw4TWcxc2FQZGQyX1BuVXM0VGxLekJZU0dfYlY5bXhHZGFKeUI2RzhFZw?oc=5",
+   "data": "2026-12-23T07:04:34-03:00",
+   "encontrado_em": "2026-12-26T13:08:18.755117-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Blog Gran Cursos Online",
+   "orgao": "Correios",
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "b1389f0459ec0fb4",
+   "titulo": "Receita Federal divulga edital de concurso com 146 vagas e ganhos de até R$ 24 mil para nível superior",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbk5BVzdrWG9NR040MEtnM0Rwd05SakRwalVKdDVFekZyb1NZcWdVWWZLeG5RY0F5Ykp4Rm92TnZ2R0RKQXllQVpwb2U0aUR2bHlTVkJNdi00WkpNb2R3SW9TcWt4bVZnV1R6Z1R2N01rcnY3NTVtU0VELUYzbXc1TzVKX0d4bXYxN1lYMFpWSUc1RmFuVG1qcF83OA?oc=5",
+   "data": "2026-12-18T08:04:55-03:00",
+   "encontrado_em": "2026-12-26T13:08:18.751162-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "ND Mais",
+   "orgao": "Receita Federal",
+   "local": "nacional",
+   "fase": "aberto",
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "notícia não é de agora"
+  },
   {
    "id": "ef943b3d462d2b87",
    "titulo": "Receita Federal: Regime Especial de Tributação – REPES",
@@ -5161,57 +5212,6 @@
    "favorito": null,
    "notificado": false,
    "obs": "fase não avisada"
-  },
-  {
-   "id": "bf7b5b93d674b9e5",
-   "titulo": "Concurso CGU: Qconcursos realiza revisão gratuita nesta sexta,11",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSOEFGQTd3S19PRnFkNDB4aEs4ejZVNzl2amxvcmNMTzZGNHlNektUbTNsRVVpaHNwaFBkVTJTZnpIY2dkWDF6ZW1vLUgwRk5vMU9aNE95YXNwalBjSmRWRVpJX0w1dGRodjlhajRHNURGUQ?oc=5",
-   "data": "2026-12-11T16:37:53-03:00",
-   "encontrado_em": "2026-12-12T00:07:41.337697-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "Qconcursos Folha Dirigida",
-   "orgao": "CGU / TCU",
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "0a0759465ed68a3c",
-   "titulo": "Concurso CGU 2026: o que levar, horários e instruções da prova",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVXZDeDFOQmdHa2dseHZXMlNwZE5BZV91a3J0bmdISmtIdjQ5cVlTVFFHNVZFbGpWcExNYTV6QnUzcVZiSlNzQ0s1RVdiNlp2MDlNNXlCX2wzbFAwRWhFclZBdkxOejBVMnZtOVIzWUhJS3FOcDdVTU5FVGhuWXBuM2RHWVNYamk1T3J3ME1wRTJyX2VEbjJpTGdjNELSAaIBQVVfeXFMTmxKTGZ1bzV6eEdDcXpZQzFxYjYwbC1kS3VZRUY5Rms0OUowSFNHa29wZFlsZG9ZQjc2cDRkUnBBd2hLRlRqX09mSmtvakVBekotZ0FoeGh1Qy1ZaGxwZUpRcXZObjA1b1d5U0hUUkdrbjlTMlpUZHBLUmQ2eWI3NFFJNjVLeko4bGE3VlUza1NBT3N1MmFvQWU5RXE4Q0lfZFdB?oc=5",
-   "data": "2026-12-10T10:05:42-03:00",
-   "encontrado_em": "2026-12-12T00:07:41.334725-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "Estratégia Concursos",
-   "orgao": "CGU / TCU",
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "0ec68a5553bce9b6",
-   "titulo": "Marinha abre 62 vagas em Natal para nível fundamental e técnico com remuneração de até R$ 3,8 mil",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYWZET3lNb1RvY1BtWFFPMEs4eGVtZUtON2xpT3FRejdVa3ljaTVqMDJMN3NVbzRzUXd0bkVkX3dQZU5Oc3NzcDNFaDV2TWlXeHk4azlGREs3cFhrOHAzWm5Rbm1LbWprX2E4ZUQ0QnllUzBWLXBYaFgzdi1SclZ5SzlMd2o0QzFlWjNzTWRkY2U1ZVZiOXZacU9EcG52RjlaM2R1RzI0Y1JXbkxiWnhwUg?oc=5",
-   "data": "2026-12-11T05:10:38-03:00",
-   "encontrado_em": "2026-12-12T00:07:41.330954-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "Portal N10",
-   "orgao": "Marinha",
-   "local": "nacional",
-   "fase": "aberto",
-   "minha_area": false,
-   "favorito": null,
-   "notificado": false,
-   "obs": "mesmo órgão já avisado há pouco"
   }
  ]
 }
