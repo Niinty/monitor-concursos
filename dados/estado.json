@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 82,
+ "execucoes": 83,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -1884,9 +1884,36 @@
   "1f3d94ec33dcae00": "2026-12-27T13:52:05.114024-03:00",
   "79e9ede18c72bf7c": "2026-12-27T13:52:05.114024-03:00",
   "bb35c4d5f887baf7": "2026-12-27T13:52:05.122818-03:00",
-  "3e11d41d16ebe498": "2026-12-27T13:52:05.122818-03:00"
+  "3e11d41d16ebe498": "2026-12-27T13:52:05.122818-03:00",
+  "b45f8c66a32174ad": "2026-12-27T16:37:32.444390-03:00",
+  "263fb34ad8fca323": "2026-12-27T16:37:32.444390-03:00",
+  "5a8713daaa2cbd47": "2026-12-27T16:37:32.456591-03:00",
+  "b1cb495551966b55": "2026-12-27T16:37:32.456591-03:00"
  },
  "historico": [
+  {
+   "id": "b45f8c66a32174ad",
+   "titulo": "UFMG abre concurso para professor assistente com salário de R$ 13.753,96 e R$ 1.192,00 de auxílio-alimentação; inscrições até 21 de fevereiro",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNVlpOOXd3VUJTRjNEQmZhUU85RGtyS2Vac1JwWllidDFjUXpzNDVrLVg4X01nTU1lcTZVcXJHS3IwU2VfQ0FxYzdwM1A5VWtaN2xtTnI5WGhpQXE3SGJRMU95T3d0TWs5RmNIcUo0M0hoQWh2cVlWQ3NwNGpKbFpFcEhoclF6eFZWa29EWElibEhDZXdMcGlQeVQ1UWNIc0VxUzQ4YVh1c3I3cjBLQ0Zkb1V2bUxRSFdfVVJYXy0wTjFhSTlrOVB2THRWdnBTdVJGMVpsMkM4UTljS3BCS2hIOG4wNVhnWjlDRW83VG5IbWZVZlhWbHd6WFV3Z3paZXBTY1lXNkVDVQ?oc=5",
+   "data": "2026-12-27T14:54:00-03:00",
+   "encontrado_em": "2026-12-27T16:37:32.440378-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "CPG Click Petróleo e Gás",
+   "orgao": "UFMG",
+   "orgaos": [
+    "UFMG"
+   ],
+   "local": "bh",
+   "fase": "aberto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": "UFMG",
+   "notificado": false,
+   "obs": "mesmo órgão já avisado há pouco"
+  },
   {
    "id": "bb35c4d5f887baf7",
    "titulo": "Concurso DPU",
@@ -11094,29 +11121,6 @@
    "favorito": null,
    "notificado": false,
    "obs": "fase não avisada"
-  },
-  {
-   "id": "b3281c5d3e036d8b",
-   "titulo": "Concurso Receita Federal: Urgente! Assinado contrato com banca para 146 vagas; edital iminente",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZkJPVmM2MWU2S18tazhlUnhqUTJtczl3RGJUejQzLVUxajJDUzR5OUluV0lNVGw0UTNXUEt1Tm05RVN0TDlDSEtnTUNnM1ROQzlTUEJnV2djaEd6VmFoS0lVX2VvRExHTjQyTjRrNnVHaGdINkhqQnNnS1IxQmw5NlhZWlU0RE5sd0FKb3ExMENDejlCcjJlbmRjTmNmNTVvZlgwWWFnNHV1d1g3U2xjMVU0R091Mll2d3A0dTY5SkJETnM4d1BNaXY1LVV5VWtlRUFR0gHYAUFVX3lxTFAySnozRmFzdGhYMEY0UkZuOG5uT042QkRVYUhsSm5xRjdDVHlsaGNEelk2QkZxRFhFM2VGanFJS0JNZUpEYWZQbU5vdlZTTFJ0dEpTQUlDUTRmOGtsOVpLbHJ3TUI1WDhtVWRmWjRDNTNFRnc0UHdkODRiaDdDRmJaZFdmMWRFQkRWdnVKa2hzTklzRHpsbUJjeGU0bzBJR1UwTHI3R25EaWpkVVNiYnE1UEFrS3dxME4wdTJQb1JmRUpVazNXR2dUZTNaLXp4SnFxN3duOFVTQg?oc=5",
-   "data": "2026-12-07T06:43:21-03:00",
-   "encontrado_em": "2026-12-07T20:42:11.186176-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "JC Concursos",
-   "orgao": "Receita Federal",
-   "orgaos": [
-    "Receita Federal"
-   ],
-   "local": "nacional",
-   "fase": "previsto",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
   }
  ],
  "avisos_recentes": {
@@ -11151,81 +11155,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-27T13:52:05.092206-03:00",
+   "ultima_tentativa": "2026-12-27T16:37:32.430671-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-27T13:52:05.092215-03:00",
+   "ultimo_ok": "2026-12-27T16:37:32.430695-03:00",
    "itens": 453,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-27T13:52:05.755073-03:00",
+   "ultima_tentativa": "2026-12-27T16:37:33.487420-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-27T13:52:05.755084-03:00",
-   "itens": 484,
+   "ultimo_ok": "2026-12-27T16:37:33.487440-03:00",
+   "itens": 495,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-27T13:52:05.809150-03:00",
+   "ultima_tentativa": "2026-12-27T16:37:33.603877-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-27T13:52:05.809156-03:00",
+   "ultimo_ok": "2026-12-27T16:37:33.603895-03:00",
    "itens": 30,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-27T13:52:06.173768-03:00",
+   "ultima_tentativa": "2026-12-27T16:37:33.997595-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-27T13:52:06.173771-03:00",
+   "ultimo_ok": "2026-12-27T16:37:33.997601-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-27T13:52:08.976093-03:00",
+   "ultima_tentativa": "2026-12-27T16:37:36.914643-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-27T13:52:08.976097-03:00",
+   "ultimo_ok": "2026-12-27T16:37:36.914649-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-27T13:52:10.609328-03:00",
+   "ultima_tentativa": "2026-12-27T16:37:39.266049-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-27T13:52:10.609336-03:00",
+   "ultimo_ok": "2026-12-27T16:37:39.266066-03:00",
    "itens": 85,
    "erro": null
   },
   "CEFET-MG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-27T13:52:11.479256-03:00",
+   "ultima_tentativa": "2026-12-27T16:37:40.238234-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-27T13:52:11.479262-03:00",
+   "ultimo_ok": "2026-12-27T16:37:40.238251-03:00",
    "itens": 5,
    "erro": null
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-27T13:52:12.488950-03:00",
+   "ultima_tentativa": "2026-12-27T16:37:41.552038-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-27T13:52:12.488957-03:00",
+   "ultimo_ok": "2026-12-27T16:37:41.552054-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-27T13:52:13.500332-03:00",
+   "ultima_tentativa": "2026-12-27T16:37:41.827947-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-27T13:52:13.500342-03:00",
+   "ultimo_ok": "2026-12-27T16:37:41.827962-03:00",
    "itens": 15,
    "erro": null
   },
@@ -11235,16 +11239,16 @@
  },
  "ultimo_resumo_semanal": "2026-12-21T16:46:40.777278-03:00",
  "semana": {
-  "verificacoes": 18,
+  "verificacoes": 19,
   "novidades": 5
  },
  "ultima_execucao": {
-  "quando": "2026-12-27T13:52:13.502045-03:00",
+  "quando": "2026-12-27T16:37:41.830302-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
   "notificados": 0,
-  "duracao_s": 21
+  "duracao_s": 22
  }
 }

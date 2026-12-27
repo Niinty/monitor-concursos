@@ -1,15 +1,15 @@
 {
  "versao": "1.0",
- "gerado_em": "2026-12-27T13:52:13.513480-03:00",
- "execucoes": 82,
+ "gerado_em": "2026-12-27T16:37:41.846891-03:00",
+ "execucoes": 83,
  "ultima_execucao": {
-  "quando": "2026-12-27T13:52:13.502045-03:00",
+  "quando": "2026-12-27T16:37:41.830302-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
   "notificados": 0,
-  "duracao_s": 21
+  "duracao_s": 22
  },
  "fontes": [
   {
@@ -25,7 +25,7 @@
    "nome": "Google Notícias",
    "tipo": "google_news",
    "status": "ok",
-   "ultimo_ok": "2026-12-27T13:52:05.092215-03:00",
+   "ultimo_ok": "2026-12-27T16:37:32.430695-03:00",
    "erro": null,
    "itens": 453,
    "falhas_seguidas": 0
@@ -34,16 +34,16 @@
    "nome": "PCI Concursos — Sudeste (MG)",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-27T13:52:05.755084-03:00",
+   "ultimo_ok": "2026-12-27T16:37:33.487440-03:00",
    "erro": null,
-   "itens": 484,
+   "itens": 495,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Nacional",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-27T13:52:05.809156-03:00",
+   "ultimo_ok": "2026-12-27T16:37:33.603895-03:00",
    "erro": null,
    "itens": 30,
    "falhas_seguidas": 0
@@ -52,7 +52,7 @@
    "nome": "Estratégia Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-27T13:52:06.173771-03:00",
+   "ultimo_ok": "2026-12-27T16:37:33.997601-03:00",
    "erro": null,
    "itens": 10,
    "falhas_seguidas": 0
@@ -61,7 +61,7 @@
    "nome": "Gran Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-27T13:52:08.976097-03:00",
+   "ultimo_ok": "2026-12-27T16:37:36.914649-03:00",
    "erro": null,
    "itens": 30,
    "falhas_seguidas": 0
@@ -70,7 +70,7 @@
    "nome": "UFMG — página de concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-27T13:52:10.609336-03:00",
+   "ultimo_ok": "2026-12-27T16:37:39.266066-03:00",
    "erro": null,
    "itens": 85,
    "falhas_seguidas": 0
@@ -79,7 +79,7 @@
    "nome": "CEFET-MG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-27T13:52:11.479262-03:00",
+   "ultimo_ok": "2026-12-27T16:37:40.238251-03:00",
    "erro": null,
    "itens": 5,
    "falhas_seguidas": 0
@@ -88,7 +88,7 @@
    "nome": "IFMG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-27T13:52:12.488957-03:00",
+   "ultimo_ok": "2026-12-27T16:37:41.552054-03:00",
    "erro": null,
    "itens": 6,
    "falhas_seguidas": 0
@@ -97,7 +97,7 @@
    "nome": "TRT-3 — concursos de servidores",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-27T13:52:13.500342-03:00",
+   "ultimo_ok": "2026-12-27T16:37:41.827962-03:00",
    "erro": null,
    "itens": 15,
    "falhas_seguidas": 0
@@ -113,6 +113,23 @@
   }
  ],
  "itens": [
+  {
+   "id": "b45f8c66a32174ad",
+   "titulo": "UFMG abre concurso para professor assistente com salário de R$ 13.753,96 e R$ 1.192,00 de auxílio-alimentação; inscrições até 21 de fevereiro",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNVlpOOXd3VUJTRjNEQmZhUU85RGtyS2Vac1JwWllidDFjUXpzNDVrLVg4X01nTU1lcTZVcXJHS3IwU2VfQ0FxYzdwM1A5VWtaN2xtTnI5WGhpQXE3SGJRMU95T3d0TWs5RmNIcUo0M0hoQWh2cVlWQ3NwNGpKbFpFcEhoclF6eFZWa29EWElibEhDZXdMcGlQeVQ1UWNIc0VxUzQ4YVh1c3I3cjBLQ0Zkb1V2bUxRSFdfVVJYXy0wTjFhSTlrOVB2THRWdnBTdVJGMVpsMkM4UTljS3BCS2hIOG4wNVhnWjlDRW83VG5IbWZVZlhWbHd6WFV3Z3paZXBTY1lXNkVDVQ?oc=5",
+   "data": "2026-12-27T14:54:00-03:00",
+   "encontrado_em": "2026-12-27T16:37:32.440378-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "CPG Click Petróleo e Gás",
+   "orgao": "UFMG",
+   "local": "bh",
+   "fase": "aberto",
+   "minha_area": false,
+   "favorito": "UFMG",
+   "notificado": false,
+   "obs": "mesmo órgão já avisado há pouco"
+  },
   {
    "id": "bb35c4d5f887baf7",
    "titulo": "Concurso DPU",
@@ -5191,23 +5208,6 @@
    "orgao": "Polícia Federal",
    "local": "nacional",
    "fase": null,
-   "minha_area": false,
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "458680ecc2ea63e3",
-   "titulo": "Concurso INSS: ministra do MGI prevê novo edital em 2027",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VUFI2ZFlKaV9GVXhXLW0zanF1dTdHcC1CM0xHQU14M0FIMGg2V3RGVW4tcENxUU1Yb2t4TnJiXzhsMmxERENwRzdWYUxGek9XbUdhb01JQ1BUYjBHbnRwUWQwZ1BhVEo0ZVJZcm1pSVJ1SFh2WUp6VkRsX19la3PSAYQBQVVfeXFMT09fcE9PRHRmT0M3LS1Hd3dyVFR0dnFaM1pDYjB1TXgtNDBpWGZEWFJ6MHAxMnRabnBNTzJieXB6T3Atb1FCS0lsM2tQMUh4U1EyaUduNVNRalQ4ajVLX3FmazJzcG45Yjd1UVZyTF9fNGI2bUpuSDVuMU1sMDhYOG1pSWhf?oc=5",
-   "data": "2026-12-11T05:21:00-03:00",
-   "encontrado_em": "2026-12-12T04:38:14.801754-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "Estratégia Concursos",
-   "orgao": "INSS",
-   "local": "nacional",
-   "fase": "previsto",
    "minha_area": false,
    "favorito": null,
    "notificado": false,

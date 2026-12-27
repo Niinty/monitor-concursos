@@ -14,14 +14,14 @@ mesmo sem créditos.
 ## Últimos concursos encontrados
 
 <!-- LISTA:INICIO -->
-**Última verificação:** 27/12/2026 às 13:52 · fontes OK: 9/9
+**Última verificação:** 27/12/2026 às 16:37 · fontes OK: 9/9
 
 _Favoritos primeiro, depois abertos e previstos; BH antes do resto; até 2 notícias por órgão. Lista completa no painel._
 
 | | Órgão | Notícia | Local | Achado em |
 |---|---|---|---|---|
+| 🟢 | ⭐ UFMG | [UFMG abre concurso para professor assistente com salário de R$ 13.753,96 e R$ 1.192,00 de auxílio-alimentação;](https://news.google.com/rss/articles/CBMihwJBVV95cUxNVlpOOXd3VUJTRjNEQmZhUU85RGtyS2Vac1JwWllidDFjUXpzNDVrLVg4X01nTU1lcTZVcXJHS3IwU2VfQ0FxYzdwM1A5VWtaN2xtTnI5WGhpQXE3SGJRMU95T3d0TWs5RmNIcUo0M0hoQWh2cVlWQ3NwNGpKbFpFcEhoclF6eFZWa29EWElibEhDZXdMcGlQeVQ1UWNIc0VxUzQ4YVh1c3I3cjBLQ0Zkb1V2bUxRSFdfVVJYXy0wTjFhSTlrOVB2THRWdnBTdVJGMVpsMkM4UTljS3BCS2hIOG4wNVhnWjlDRW83VG5IbWZVZlhWbHd6WFV3Z3paZXBTY1lXNkVDVQ?oc=5) | 📍 BH e região | 27/12 |
 | 🟢 | ⭐ UFMG | [UFMG abre concurso para professor com salário de até R$ 13,7 mil; inscrições até 21 de fevereiro](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMXRmdlVIYmlaTi1tbklCUE1nSktKcFAwcjE3RnQyazhJYndJOWl6OU9CUXRKNnMwVmpPVGlGTDdaMW5TYjdZTHJfSDk4eU5vSnQ3WTgtVGdhSG52RFgxbWVYdm5BdEtGWGEtVmVxMG1FOEJURElyekc2ZzVoSGhEU0hPVGMzdnNaRkQzRC1pUE4tcWJEeXhLNEwydnc3WkM3MmctYi1iQTBYQXIxblM0d0JvbllhR1A1VEc3TVpvVW14Yzd1dUc1REZ5dXR6SVZrcV9ZTQ?oc=5) | 📍 BH e região | 25/12 |
-| 🟢 | ⭐ UFMG | [UFMG abre concurso para professor assistente em Belo Horizonte MG](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSXBoS3dVaV8tNk80M2ZFaUZlUWdSOThqckNXNW9mTXJDcEEwMkJ4WWNwQmItclM0dEdUcS02NWtIcUpjajY5cTVLMzdNWW05eGFmNmdsM01UNVBfZlZ5UnMxV3UtdjE1cEpmUHNnM3Q4MjR2NlhNaWFnd1ZWR2Y3YkdVN2VuMURzZG5fUXYxai1CaEllSDhGanBTVU0?oc=5) | 📍 BH e região | 23/12 |
 | 🟢 | ⭐ IFMG | [2 Especializações oferecidas pelo IFMG têm inscrições abertas](https://news.google.com/rss/articles/CBMijAFBVV95cUxPSm12eGJ1VTk3STl0bGR2TkJZZHR6TzVkYnNSMDRvT01KNkFUWG1qaWJnYlVWem5QOXZTSWhMTWVKUGEzRDUxZmtJZUFZZHM4ZVdBTjR4YTBPUERMSy1jdjVobG04Um9ETUdUZnZHMHNlZG1hSmozY0w5UWx2STZ2R0dJOFJxaVI2MFR3bw?oc=5) | 📍 BH e região | 16/12 |
 | 🟢 | ⭐ IFMG | [UNEB e IFMG têm inscrições abertas para Especializações Gratuitas](https://news.google.com/rss/articles/CBMikgFBVV95cUxOb1pjdXB1Umh5Q3hTS0dOYnoxYlVMNmpEQ0NCYVZMVkxFZldtXzRPRlNyQWw5ejdvVkUyNFgtdUdOMnFLMVhHMW9mTUNjal9ldi00UEdweXQ3SnZDU3ljVFMxMmQ1dWVtZTJjUEcxRXFweVVsSDVQYzUwd1lJcFhRNV8yTTczR2pBclo4R3JTTkNKQQ?oc=5) | 📍 BH e região | 16/12 |
 | 🟡 | ⭐ CNU (Concurso Nacional Unificado) | [CNU 3: o que estudar para o próximo Concurso Nacional Unificado?](https://news.google.com/rss/articles/CBMitgFBVV95cUxPNWN6WjA2N1VvSXlfSXloR1VqY3N6WWNqWkJwUy1fSGpjdHZxY2xEWG9hbFJpelJ6V3FHZ1pSc2stNUoybVR6RVZoOElEZHF2bWZWaHhjMG9DVURsbjdHUFB4dUM4SUNJeU1GcGl1a2o5MGdPSjgtSTZXbC04cUNaSnhkdVd1RlZkc2J1OXVBYkFKa3hNOUM2Rk01YUc1SWF0d184NFo3WEFQTGxEajd1QTFib1Jsdw?oc=5) | 🇧🇷 Nacional (pode ter vaga em BH) | 22/12 |
