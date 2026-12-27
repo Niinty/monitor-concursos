@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 81,
+ "execucoes": 82,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -1874,9 +1874,88 @@
   "7e202187ea1de919": "2026-12-26T13:08:18.757578-03:00",
   "243bc1cc851f6686": "2026-12-26T13:08:18.757578-03:00",
   "7fe62177b1cb1d50": "2026-12-26T13:08:18.764975-03:00",
-  "edf08d5b06c69fb7": "2026-12-26T13:08:18.764975-03:00"
+  "edf08d5b06c69fb7": "2026-12-26T13:08:18.764975-03:00",
+  "9062ce8acc6d3426": "2026-12-27T13:52:05.100806-03:00",
+  "7179f5b76b213e3a": "2026-12-27T13:52:05.100806-03:00",
+  "f630d9fe0f916bd3": "2026-12-27T13:52:05.103762-03:00",
+  "835b75bf8297aab1": "2026-12-27T13:52:05.103762-03:00",
+  "d786e8a6ddc3f710": "2026-12-27T13:52:05.111810-03:00",
+  "a4810e1bac181baa": "2026-12-27T13:52:05.111810-03:00",
+  "1f3d94ec33dcae00": "2026-12-27T13:52:05.114024-03:00",
+  "79e9ede18c72bf7c": "2026-12-27T13:52:05.114024-03:00",
+  "bb35c4d5f887baf7": "2026-12-27T13:52:05.122818-03:00",
+  "3e11d41d16ebe498": "2026-12-27T13:52:05.122818-03:00"
  },
  "historico": [
+  {
+   "id": "bb35c4d5f887baf7",
+   "titulo": "Concurso DPU",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBjeG1QaWpKdVQyajFUcmxWQ0FfOWhnbDh3R3dZczhLbjJmaUVQMWMzWC13M29MT1RmdEZqMWJWcW5hYXZaT0tkY0J3b0RZZHJhMHE2ZmdueTltU05nZHdIb0hxbzllcGc4bWtSV3IxeWhEdw?oc=5",
+   "data": "2026-12-24T05:00:00-03:00",
+   "encontrado_em": "2026-12-27T13:52:05.121468-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Qconcursos",
+   "orgao": "DPU (Defensoria da União)",
+   "orgaos": [
+    "DPU (Defensoria da União)"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "1f3d94ec33dcae00",
+   "titulo": "Concurso Receita Federal: quem pode participar? Confira os requisitos",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOa0NNaFYwWDRmb1dJd2xxVXFVUDd6X1A2cVJfemt1VEZVSHFoTnhWblE4OU4wYVdoTVlqTzQ5b0JIN2NLczRMWE9mZ0xmd2pwWHZ4V3UtMmJuaVBjbDBMdEdFZk9IX1drTjBzZDFzb2xsZWJQQUJ2by1TbnVWMVY4OExSdHhyanI5OGc?oc=5",
+   "data": "2026-12-19T05:00:00-03:00",
+   "encontrado_em": "2026-12-27T13:52:05.112225-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Magistrar",
+   "orgao": "Receita Federal",
+   "orgaos": [
+    "Receita Federal"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "9062ce8acc6d3426",
+   "titulo": "Edital destina R$ 90 mil para fortalecer revistas científicas da UFMG em rede",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUFJoTkRSYU8tdnQ4N3pNMXVRbjY5bFBKM0o4NFhVQzRtZm4talNEbUFldXNzT1dPWU8wV3FLcndZREpsUGsxTldQZ3ZXTFRvb2JTR3FnMHZ0eGhrTEhpbnRXdkFZdW9xY0MtWU9lM05MUUs4dTJhVVUzYUd2V2ZzSHZJcHJHX1ctNGhUNWJjRGNkR0ZZWmo1RTdVWktXTUhnSmhHcFpHZGdmRTJmNHBMeHp0Z2c?oc=5",
+   "data": "2026-12-27T01:07:48-03:00",
+   "encontrado_em": "2026-12-27T13:52:05.098790-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Rádio Itatiaia",
+   "orgao": "UFMG",
+   "orgaos": [
+    "UFMG"
+   ],
+   "local": "bh",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": "UFMG",
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "7fe62177b1cb1d50",
    "titulo": "Marinha: 106 vagas abertas no Nordeste",
@@ -11038,75 +11117,6 @@
    "favorito": null,
    "notificado": false,
    "obs": "fase não avisada"
-  },
-  {
-   "id": "039f5e49856e687c",
-   "titulo": "Concurso Receita Federal: publicado extrato do contrato com a FGV",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUDdoZG5vNVYxeW56dkZKQ2RYVzJKcWo0UVl6b01KZl8waE1JN1lXZWJzS2dRUUhuRDg3ejA2dHRTeTM1LThuNml4UVVrNWdrbklNSnk3NDc1Z3B0Q2ZSV3VGUXFIbWtvMlEtbG43ZEhkWndJcjhSLUdaNnlieXd2UlhrN1VGOWVtTWU0ZTVwSXduODVXczBTeW9qdER3dWx5RThCdUY5YTAyZw?oc=5",
-   "data": "2026-12-07T06:34:00-03:00",
-   "encontrado_em": "2026-12-07T20:42:11.182255-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Central de Concursos",
-   "orgao": "Receita Federal",
-   "orgaos": [
-    "Receita Federal"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "d0c0ee6c630d5153",
-   "titulo": "Concurso Receita Federal: contrato com a FGV sai no DOU",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRnR6Z0IyTEJ5YU1vSlVBRTZuTEkxNUxUVWdmVVJuLW9sMzJLM0lQLUNPbXN0Q1lNVHZDQnQtbnA4Q1YwVGllbW9vV0Z1ckRlOU5IR1ZCRDk3UC1xU3VURmkzZ1puam16MVBaZmlic2VDWlJJVXdkV1c5UUw4V0l6M21MN0VuZmVJdllIR29ub3RmYkhMWExZ?oc=5",
-   "data": "2026-12-07T07:19:29-03:00",
-   "encontrado_em": "2026-12-07T20:42:11.176702-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Blog Gran Cursos Online",
-   "orgao": "Receita Federal",
-   "orgaos": [
-    "Receita Federal"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "4750612b94d7f1cd",
-   "titulo": "Concurso INSS: resolva questões gratuitas para técnico",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBMWDZRZUp6bndMdUkxYnBYZzlDRFYtWl9iZWRXQnotWXp1OF9sbzFQQ2ZQS001cjhKbDNDdlQ3X1RQWWpKQ1VMSFl2elAtRU8zR3M3SzlFdlJ3d3M1aUFZVU1CUlVDbDAwTjRndzlwQk8yb1UtSVdPSnFjUQ?oc=5",
-   "data": "2026-12-07T10:10:18-03:00",
-   "encontrado_em": "2026-12-07T20:42:11.172089-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Qconcursos Folha Dirigida",
-   "orgao": "INSS",
-   "orgaos": [
-    "INSS"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
   }
  ],
  "avisos_recentes": {
@@ -11141,81 +11151,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-26T21:35:11.922539-03:00",
+   "ultima_tentativa": "2026-12-27T13:52:05.092206-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-26T21:35:11.922559-03:00",
-   "itens": 460,
+   "ultimo_ok": "2026-12-27T13:52:05.092215-03:00",
+   "itens": 453,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-26T21:35:12.735275-03:00",
+   "ultima_tentativa": "2026-12-27T13:52:05.755073-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-26T21:35:12.735292-03:00",
-   "itens": 482,
+   "ultimo_ok": "2026-12-27T13:52:05.755084-03:00",
+   "itens": 484,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-26T21:35:12.804188-03:00",
+   "ultima_tentativa": "2026-12-27T13:52:05.809150-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-26T21:35:12.804198-03:00",
+   "ultimo_ok": "2026-12-27T13:52:05.809156-03:00",
    "itens": 30,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-26T21:35:13.144077-03:00",
+   "ultima_tentativa": "2026-12-27T13:52:06.173768-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-26T21:35:13.144083-03:00",
+   "ultimo_ok": "2026-12-27T13:52:06.173771-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-26T21:35:16.494795-03:00",
+   "ultima_tentativa": "2026-12-27T13:52:08.976093-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-26T21:35:16.494801-03:00",
+   "ultimo_ok": "2026-12-27T13:52:08.976097-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-26T21:35:17.904262-03:00",
+   "ultima_tentativa": "2026-12-27T13:52:10.609328-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-26T21:35:17.904276-03:00",
+   "ultimo_ok": "2026-12-27T13:52:10.609336-03:00",
    "itens": 85,
    "erro": null
   },
   "CEFET-MG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-26T21:35:18.725556-03:00",
+   "ultima_tentativa": "2026-12-27T13:52:11.479256-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-26T21:35:18.725570-03:00",
+   "ultimo_ok": "2026-12-27T13:52:11.479262-03:00",
    "itens": 5,
    "erro": null
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-26T21:35:19.600199-03:00",
+   "ultima_tentativa": "2026-12-27T13:52:12.488950-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-26T21:35:19.600213-03:00",
+   "ultimo_ok": "2026-12-27T13:52:12.488957-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-26T21:35:19.806138-03:00",
+   "ultima_tentativa": "2026-12-27T13:52:13.500332-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-26T21:35:19.806154-03:00",
+   "ultimo_ok": "2026-12-27T13:52:13.500342-03:00",
    "itens": 15,
    "erro": null
   },
@@ -11225,11 +11235,11 @@
  },
  "ultimo_resumo_semanal": "2026-12-21T16:46:40.777278-03:00",
  "semana": {
-  "verificacoes": 17,
+  "verificacoes": 18,
   "novidades": 5
  },
  "ultima_execucao": {
-  "quando": "2026-12-26T21:35:19.809293-03:00",
+  "quando": "2026-12-27T13:52:13.502045-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
