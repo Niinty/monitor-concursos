@@ -1,15 +1,15 @@
 {
  "versao": "1.0",
- "gerado_em": "2026-12-27T16:37:41.846891-03:00",
- "execucoes": 83,
+ "gerado_em": "2026-12-27T21:56:10.953133-03:00",
+ "execucoes": 84,
  "ultima_execucao": {
-  "quando": "2026-12-27T16:37:41.830302-03:00",
+  "quando": "2026-12-27T21:56:10.936314-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
   "notificados": 0,
-  "duracao_s": 22
+  "duracao_s": 25
  },
  "fontes": [
   {
@@ -25,34 +25,34 @@
    "nome": "Google Notícias",
    "tipo": "google_news",
    "status": "ok",
-   "ultimo_ok": "2026-12-27T16:37:32.430695-03:00",
+   "ultimo_ok": "2026-12-27T21:56:03.483226-03:00",
    "erro": null,
-   "itens": 453,
+   "itens": 444,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Sudeste (MG)",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-27T16:37:33.487440-03:00",
+   "ultimo_ok": "2026-12-27T21:56:04.140319-03:00",
    "erro": null,
-   "itens": 495,
+   "itens": 499,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Nacional",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-27T16:37:33.603895-03:00",
+   "ultimo_ok": "2026-12-27T21:56:04.199132-03:00",
    "erro": null,
-   "itens": 30,
+   "itens": 31,
    "falhas_seguidas": 0
   },
   {
    "nome": "Estratégia Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-27T16:37:33.997601-03:00",
+   "ultimo_ok": "2026-12-27T21:56:04.638110-03:00",
    "erro": null,
    "itens": 10,
    "falhas_seguidas": 0
@@ -61,7 +61,7 @@
    "nome": "Gran Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-27T16:37:36.914649-03:00",
+   "ultimo_ok": "2026-12-27T21:56:07.594253-03:00",
    "erro": null,
    "itens": 30,
    "falhas_seguidas": 0
@@ -70,7 +70,7 @@
    "nome": "UFMG — página de concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-27T16:37:39.266066-03:00",
+   "ultimo_ok": "2026-12-27T21:56:09.063749-03:00",
    "erro": null,
    "itens": 85,
    "falhas_seguidas": 0
@@ -79,7 +79,7 @@
    "nome": "CEFET-MG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-27T16:37:40.238251-03:00",
+   "ultimo_ok": "2026-12-27T21:56:09.819585-03:00",
    "erro": null,
    "itens": 5,
    "falhas_seguidas": 0
@@ -88,7 +88,7 @@
    "nome": "IFMG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-27T16:37:41.552054-03:00",
+   "ultimo_ok": "2026-12-27T21:56:10.760073-03:00",
    "erro": null,
    "itens": 6,
    "falhas_seguidas": 0
@@ -97,7 +97,7 @@
    "nome": "TRT-3 — concursos de servidores",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-27T16:37:41.827962-03:00",
+   "ultimo_ok": "2026-12-27T21:56:10.933911-03:00",
    "erro": null,
    "itens": 15,
    "falhas_seguidas": 0
@@ -113,6 +113,23 @@
   }
  ],
  "itens": [
+  {
+   "id": "fe7877f5d53bc620",
+   "titulo": "Concurso DPU para servidores: portaria define o comando",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNGRodmwwVGplSWFhQzVnaHZYWmhidlNteHk0OXFGeHB3aFJ2UUkxeXVvMXZLMFZjMzZHWDJ1S2tIWXpidkxGdUpOcTQxVHJBdkxMWDAzRHJiQzM3d19DNWhxRmlzTE5TSmY5ZnJqTk1kbEVtb1UyTlZtWDZJQU1lQkRGY2wwdjRMX2RsT1hhVFJ2dFBxdVA4dHFJRUZrdVRtS0I2dDhuM29wZW84S2xZOXhxWnk0enc?oc=5",
+   "data": "2026-12-27T09:30:05-03:00",
+   "encontrado_em": "2026-12-27T21:56:03.513302-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Central de Concursos",
+   "orgao": "DPU (Defensoria da União)",
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "b45f8c66a32174ad",
    "titulo": "UFMG abre concurso para professor assistente com salário de R$ 13.753,96 e R$ 1.192,00 de auxílio-alimentação; inscrições até 21 de fevereiro",
@@ -5195,23 +5212,6 @@
    "favorito": "UFMG",
    "notificado": true,
    "obs": ""
-  },
-  {
-   "id": "a78d73036a7aec36",
-   "titulo": "Concurso PF: MP cria 600 novos cargos policiais; entenda",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iM19JVndaUGNxNk5YLURBQkw0dTRPQUIwUDRxWUFQMHFUWElGc2tLTkZaMjBRUGR6Um5IaWdoVnRRaUd2UzYwbE5jQXRhOENaN3BQVU4yZWtucW5KNEV5MFdjRkIyaUExZVF2dnVn?oc=5",
-   "data": "2026-12-04T05:00:00-03:00",
-   "encontrado_em": "2026-12-12T07:58:54.303038-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "Magistrar",
-   "orgao": "Polícia Federal",
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
   }
  ]
 }
