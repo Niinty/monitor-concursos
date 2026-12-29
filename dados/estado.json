@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 85,
+ "execucoes": 86,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -2048,9 +2048,67 @@
   "cd77773d3a29d9dd": "2026-12-28T17:41:40.618107-03:00",
   "2107a413aa4277d1": "2026-12-28T17:41:40.618107-03:00",
   "8e9f23e75c33f21f": "2026-12-28T17:41:46.572099-03:00",
-  "c3ef8b81fb190a36": "2026-12-28T17:41:46.572099-03:00"
+  "c3ef8b81fb190a36": "2026-12-28T17:41:46.572099-03:00",
+  "d209dcf7a72668be": "2026-12-28T21:09:04.172990-03:00",
+  "0f57277912ab1095": "2026-12-28T21:09:04.172990-03:00",
+  "47dcaf042ac35ea8": "2026-12-28T21:09:04.183387-03:00",
+  "b6baa3b8e3f094e7": "2026-12-28T21:09:04.183387-03:00",
+  "3e6bfa951d38ada1": "2026-12-28T21:09:04.197329-03:00",
+  "d1c293a8dcf7a9d3": "2026-12-28T21:09:04.197329-03:00",
+  "ae30256b2cf78f8b": "2026-12-28T21:09:04.201292-03:00",
+  "6433d6c427919bed": "2026-12-28T21:09:04.201292-03:00",
+  "d873ca99652e9cb0": "2026-12-28T21:09:04.206883-03:00",
+  "3469d8a022a84bed": "2026-12-28T21:09:04.206883-03:00",
+  "a9cc39e3ae65154b": "2026-12-28T21:09:04.211678-03:00",
+  "2de2cd3546958be9": "2026-12-28T21:09:04.211678-03:00"
  },
  "historico": [
+  {
+   "id": "ae30256b2cf78f8b",
+   "titulo": "Concurso Receita Federal: como foram as notas de corte do último concurso?",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRl81akl0Mi1yYjBaTnZYRjJOV1Q3UmVvMDU0dW1iVGJoclctVElaZ1RZWDN3bzJ2dWRDYWxySzRQcmEza2VfYTJmWkQ1OVBMVTlveDgwZDRscmpqT3d4ZDZKMWk3OEVpTXZMRGZxZU0xQkJja2FkMUJlenV3T2ViSTJVY005a1VReEdycldBdTh5MlBZM3FtcExoSFlxRGE5T0kyLWVnY1lZOXNwYnc?oc=5",
+   "data": "2026-12-19T05:00:00-03:00",
+   "encontrado_em": "2026-12-28T21:09:04.198097-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Magistrar",
+   "orgao": "Receita Federal",
+   "orgaos": [
+    "Receita Federal"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "47dcaf042ac35ea8",
+   "titulo": "Concurso PRF 2027 disciplinas: veja o que estudar para policial",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LTnc5ak9lRVZaOGV6cDNCUVJZMGdjQURGQ1Q2VWZoalFvOTJtc0ZwTWhTTDdKNmU2bDZyeVdXMmFlX2h3WmdtYzl4SlpMWXNQbWJXNGluMzJLbWJqd1NsekhzZmcydw?oc=5",
+   "data": "2026-12-21T13:34:00-03:00",
+   "encontrado_em": "2026-12-28T21:09:04.180487-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Qconcursos Folha Dirigida",
+   "orgao": "PRF",
+   "orgaos": [
+    "PRF"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "8e9f23e75c33f21f",
    "titulo": "Concurso Público: 7 editais publicados nesta segunda-feira (28/12)",
@@ -11238,52 +11296,6 @@
    "favorito": null,
    "notificado": false,
    "obs": "fase não avisada"
-  },
-  {
-   "id": "d076e0f27402b25f",
-   "titulo": "Receita Federal revela conteúdo do concurso para 146 vagas",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWklQazRhSnRLSlI1VWVyZFdKLTE0eUhBREZRcWxMNThOY3lxUWY1Rl9kREpBbjc4M0lKajN3WGJqZHpKNkNoWjIwa2VEZDlXR0s5eElGR1lkbXZxOWFUUGo2aFFWN3hFOWZwczZnLVlRVGxCZmd4ZThtS2xpd0NqbmJudks3ZU0tME05RVVwbG5iZzBRUmNtVV9DRFBsTDFzMzNjNzl1R1JpeWtYZlRyUFBTRQ?oc=5",
-   "data": "2026-11-27T05:00:00-03:00",
-   "encontrado_em": "2026-12-10T02:39:19.474256-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "TV Sim Brasil",
-   "orgao": "Receita Federal",
-   "orgaos": [
-    "Receita Federal"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "19ef99e781ab170f",
-   "titulo": "Concurso Ministério da Saúde Temporários: até R$ 10,3 mil!",
-   "resumo": "O aguardado edital do concurso Ministério da Saúde para contratação temporária! Publicado no Diário Oficial da União de 12 de novembro, o documento abre 300 vagas imediatas e 459 oportunidades para formação de cadastro reserva. Para disputar uma das chances no Ministério da Saúde, é obrigatório poss",
-   "url": "https://blog.grancursosonline.com.br/concurso-ministerio-da-saude-temporarios/",
-   "data": "2026-12-09T15:00:45-03:00",
-   "encontrado_em": "2026-12-09T21:43:27.287862-03:00",
-   "fonte": "Gran Concursos (blog)",
-   "tipo_fonte": "rss",
-   "veiculo": "",
-   "orgao": "Ministérios (federal)",
-   "orgaos": [
-    "Ministérios (federal)"
-   ],
-   "local": "nacional",
-   "fase": "aberto",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "ministerio da saude",
-   "favorito": null,
-   "notificado": false,
-   "obs": "mesmo órgão já avisado há pouco"
   }
  ],
  "avisos_recentes": {
@@ -11318,81 +11330,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-28T17:41:39.817414-03:00",
+   "ultima_tentativa": "2026-12-28T21:09:04.162630-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-28T17:41:39.817446-03:00",
-   "itens": 498,
+   "ultimo_ok": "2026-12-28T21:09:04.162655-03:00",
+   "itens": 502,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-28T17:41:40.555036-03:00",
+   "ultima_tentativa": "2026-12-28T21:09:05.036925-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-28T17:41:40.555054-03:00",
-   "itens": 509,
+   "ultimo_ok": "2026-12-28T21:09:05.036947-03:00",
+   "itens": 510,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-28T17:41:40.614739-03:00",
+   "ultima_tentativa": "2026-12-28T21:09:05.118593-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-28T17:41:40.614755-03:00",
+   "ultimo_ok": "2026-12-28T21:09:05.118611-03:00",
    "itens": 34,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-28T17:41:41.061810-03:00",
+   "ultima_tentativa": "2026-12-28T21:09:05.480464-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-28T17:41:41.061816-03:00",
+   "ultimo_ok": "2026-12-28T21:09:05.480470-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-28T17:41:46.567291-03:00",
+   "ultima_tentativa": "2026-12-28T21:09:10.669481-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-28T17:41:46.567296-03:00",
+   "ultimo_ok": "2026-12-28T21:09:10.669487-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-28T17:41:47.984149-03:00",
+   "ultima_tentativa": "2026-12-28T21:09:12.026731-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-28T17:41:47.984165-03:00",
+   "ultimo_ok": "2026-12-28T21:09:12.026750-03:00",
    "itens": 85,
    "erro": null
   },
   "CEFET-MG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-28T17:41:49.074648-03:00",
+   "ultima_tentativa": "2026-12-28T21:09:12.744015-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-28T17:41:49.074663-03:00",
+   "ultimo_ok": "2026-12-28T21:09:12.744033-03:00",
    "itens": 5,
    "erro": null
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-28T17:41:49.970564-03:00",
+   "ultima_tentativa": "2026-12-28T21:09:13.554501-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-28T17:41:49.970578-03:00",
+   "ultimo_ok": "2026-12-28T21:09:13.554527-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-28T17:41:50.164815-03:00",
+   "ultima_tentativa": "2026-12-28T21:09:14.702755-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-28T17:41:50.164832-03:00",
+   "ultimo_ok": "2026-12-28T21:09:14.702774-03:00",
    "itens": 15,
    "erro": null
   },
@@ -11402,16 +11414,16 @@
  },
  "ultimo_resumo_semanal": "2026-12-28T17:41:53.329997-03:00",
  "semana": {
-  "verificacoes": 0,
+  "verificacoes": 1,
   "novidades": 0
  },
  "ultima_execucao": {
-  "quando": "2026-12-28T17:41:53.376827-03:00",
+  "quando": "2026-12-28T21:09:14.705741-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
-  "notificados": 3,
-  "duracao_s": 26
+  "notificados": 0,
+  "duracao_s": 23
  }
 }

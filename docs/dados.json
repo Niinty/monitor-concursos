@@ -1,15 +1,15 @@
 {
  "versao": "1.0",
- "gerado_em": "2026-12-28T17:41:53.393669-03:00",
- "execucoes": 85,
+ "gerado_em": "2026-12-28T21:09:14.723805-03:00",
+ "execucoes": 86,
  "ultima_execucao": {
-  "quando": "2026-12-28T17:41:53.376827-03:00",
+  "quando": "2026-12-28T21:09:14.705741-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
-  "notificados": 3,
-  "duracao_s": 26
+  "notificados": 0,
+  "duracao_s": 23
  },
  "fontes": [
   {
@@ -25,25 +25,25 @@
    "nome": "Google Notícias",
    "tipo": "google_news",
    "status": "ok",
-   "ultimo_ok": "2026-12-28T17:41:39.817446-03:00",
+   "ultimo_ok": "2026-12-28T21:09:04.162655-03:00",
    "erro": null,
-   "itens": 498,
+   "itens": 502,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Sudeste (MG)",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-28T17:41:40.555054-03:00",
+   "ultimo_ok": "2026-12-28T21:09:05.036947-03:00",
    "erro": null,
-   "itens": 509,
+   "itens": 510,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Nacional",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-28T17:41:40.614755-03:00",
+   "ultimo_ok": "2026-12-28T21:09:05.118611-03:00",
    "erro": null,
    "itens": 34,
    "falhas_seguidas": 0
@@ -52,7 +52,7 @@
    "nome": "Estratégia Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-28T17:41:41.061816-03:00",
+   "ultimo_ok": "2026-12-28T21:09:05.480470-03:00",
    "erro": null,
    "itens": 10,
    "falhas_seguidas": 0
@@ -61,7 +61,7 @@
    "nome": "Gran Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-28T17:41:46.567296-03:00",
+   "ultimo_ok": "2026-12-28T21:09:10.669487-03:00",
    "erro": null,
    "itens": 30,
    "falhas_seguidas": 0
@@ -70,7 +70,7 @@
    "nome": "UFMG — página de concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-28T17:41:47.984165-03:00",
+   "ultimo_ok": "2026-12-28T21:09:12.026750-03:00",
    "erro": null,
    "itens": 85,
    "falhas_seguidas": 0
@@ -79,7 +79,7 @@
    "nome": "CEFET-MG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-28T17:41:49.074663-03:00",
+   "ultimo_ok": "2026-12-28T21:09:12.744033-03:00",
    "erro": null,
    "itens": 5,
    "falhas_seguidas": 0
@@ -88,7 +88,7 @@
    "nome": "IFMG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-28T17:41:49.970578-03:00",
+   "ultimo_ok": "2026-12-28T21:09:13.554527-03:00",
    "erro": null,
    "itens": 6,
    "falhas_seguidas": 0
@@ -97,7 +97,7 @@
    "nome": "TRT-3 — concursos de servidores",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-28T17:41:50.164832-03:00",
+   "ultimo_ok": "2026-12-28T21:09:14.702774-03:00",
    "erro": null,
    "itens": 15,
    "falhas_seguidas": 0
@@ -113,6 +113,40 @@
   }
  ],
  "itens": [
+  {
+   "id": "ae30256b2cf78f8b",
+   "titulo": "Concurso Receita Federal: como foram as notas de corte do último concurso?",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRl81akl0Mi1yYjBaTnZYRjJOV1Q3UmVvMDU0dW1iVGJoclctVElaZ1RZWDN3bzJ2dWRDYWxySzRQcmEza2VfYTJmWkQ1OVBMVTlveDgwZDRscmpqT3d4ZDZKMWk3OEVpTXZMRGZxZU0xQkJja2FkMUJlenV3T2ViSTJVY005a1VReEdycldBdTh5MlBZM3FtcExoSFlxRGE5T0kyLWVnY1lZOXNwYnc?oc=5",
+   "data": "2026-12-19T05:00:00-03:00",
+   "encontrado_em": "2026-12-28T21:09:04.198097-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Magistrar",
+   "orgao": "Receita Federal",
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "47dcaf042ac35ea8",
+   "titulo": "Concurso PRF 2027 disciplinas: veja o que estudar para policial",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LTnc5ak9lRVZaOGV6cDNCUVJZMGdjQURGQ1Q2VWZoalFvOTJtc0ZwTWhTTDdKNmU2bDZyeVdXMmFlX2h3WmdtYzl4SlpMWXNQbWJXNGluMzJLbWJqd1NsekhzZmcydw?oc=5",
+   "data": "2026-12-21T13:34:00-03:00",
+   "encontrado_em": "2026-12-28T21:09:04.180487-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Qconcursos Folha Dirigida",
+   "orgao": "PRF",
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "8e9f23e75c33f21f",
    "titulo": "Concurso Público: 7 editais publicados nesta segunda-feira (28/12)",
@@ -5174,40 +5208,6 @@
    "orgao": "Banco Central",
    "local": "nacional",
    "fase": null,
-   "minha_area": false,
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "978c045beed9d76d",
-   "titulo": "Concurso Correios: validade final em 14/04/2027!",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHNThVSGIwTFZWMGJYNlRXLU42bmF3VFhvZTZvNENoSE1WQ0hKaVJJLXkwREhhRjdIM0dRNEZwMDNrOTNQeEtvVElsbjRsUGdhREdvUndHU3J5N2Q3emZIa1BSamNoT0VRMjdnazctVTdlT2trM21J?oc=5",
-   "data": "2026-12-08T05:00:00-03:00",
-   "encontrado_em": "2026-12-15T04:29:02.200727-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "Nova Concursos",
-   "orgao": "Correios",
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "93bc20610c59f798",
-   "titulo": "Receita Federal: banca contratada, vagas e cargos definidos",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeWJETmJsTnVlR2NDMU5Bem5fRWZ6QVAxVVdSUjN6UGNyc1RpcWN3QzdhcWZzY2dZeGxRd2NVNElEZ0lBZVcyUlVyb2lfU00tMHhLVi1vX1JGaktFZHFldmVOazlubnFZeTMwSlhyWFpRRTloUDFpaXpNREVZOUFRLWJTcw?oc=5",
-   "data": "2026-12-14T16:49:35-03:00",
-   "encontrado_em": "2026-12-15T04:29:02.193491-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "Monster Concursos",
-   "orgao": "Receita Federal",
-   "local": "nacional",
-   "fase": "previsto",
    "minha_area": false,
    "favorito": null,
    "notificado": false,
