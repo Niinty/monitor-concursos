@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 86,
+ "execucoes": 87,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -2060,9 +2060,92 @@
   "d873ca99652e9cb0": "2026-12-28T21:09:04.206883-03:00",
   "3469d8a022a84bed": "2026-12-28T21:09:04.206883-03:00",
   "a9cc39e3ae65154b": "2026-12-28T21:09:04.211678-03:00",
-  "2de2cd3546958be9": "2026-12-28T21:09:04.211678-03:00"
+  "2de2cd3546958be9": "2026-12-28T21:09:04.211678-03:00",
+  "ae0003115e99953a": "2026-12-29T00:37:14.501659-03:00",
+  "134b5ff4a56eb249": "2026-12-29T00:37:14.501659-03:00",
+  "caf3a2e3f345dd9d": "2026-12-29T00:37:14.516413-03:00",
+  "0905111c8490429a": "2026-12-29T00:37:14.516413-03:00",
+  "ce7c479c549de8a3": "2026-12-29T00:37:14.519755-03:00",
+  "fb202649b728d26f": "2026-12-29T00:37:14.519755-03:00",
+  "fafa71f6f1f7378a": "2026-12-29T00:37:14.522312-03:00",
+  "066460d75f1bb626": "2026-12-29T00:37:14.522312-03:00",
+  "f88c0919471a21e8": "2026-12-29T00:37:14.524085-03:00",
+  "527a392478d0b4b0": "2026-12-29T00:37:14.524085-03:00",
+  "c6d38ea1c58231b2": "2026-12-29T00:37:14.526346-03:00",
+  "650b2fc97d19e752": "2026-12-29T00:37:14.526346-03:00",
+  "e1d8c31f82818cd9": "2026-12-29T00:37:14.533581-03:00",
+  "3c0ad5b88af4d4f4": "2026-12-29T00:37:14.533581-03:00"
  },
  "historico": [
+  {
+   "id": "e1d8c31f82818cd9",
+   "titulo": "Marinha do Brasil – Comando do 2º Distrito Naval oferece 65 vagas temporárias",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNakwtdDZPaGhFdDV5UVBmak1yRjdGRUJGV05jWDNybzI1ZFVPanFmY2xsWl80RHNGN2licWg0ZU1NLUUxRFB6WVJ3WGpQZFJ0clB0NmVvaTNwdkhmalBha3k5OWZyWHAxT3NzbHd0RlU4WXd5RFJVZF9jbmF2RTRtOThFTDEtX3FTT281TmV6bVFQYTAxbk1GT2d0SmRZQnVC?oc=5",
+   "data": "2026-12-25T21:37:28-03:00",
+   "encontrado_em": "2026-12-29T00:37:14.530911-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Agência Sertão",
+   "orgao": "Marinha",
+   "orgaos": [
+    "Marinha"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "ce7c479c549de8a3",
+   "titulo": "Concurso Bacen: saiba o prazo de inscrição e datas do edital",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUVUxTmQtVUF0aFdNR3dBOUdLeTN6MFRURXdLazFDRkN4QnRKM2FTNS14ZDBjQ3BaVGFISkNBdFg4T3pIZm0yWktWTmpHU2dQbUdTVUdGb0xrRjBCMi13aTlIMXZfWjBHbTRRWlVUNE55blBSNk8yWmZBVl9oRDVrTUJnT2RRc2x3UG9qZkZWc3JhUFdQN2Q4?oc=5",
+   "data": "2026-12-28T12:16:03-03:00",
+   "encontrado_em": "2026-12-29T00:37:14.517426-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Administradores",
+   "orgao": "Banco Central",
+   "orgaos": [
+    "Banco Central"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "ae0003115e99953a",
+   "titulo": "Curso gratuito de Excel do IFMG tem inscrições até 31 de dezembro",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRGlYckY1UkFJam1nWlBjczRqNnVwdVU4alFlbnEzZjVldkxfY092REdfcXJNMG0wbk5mQjh1WE5MRmwwX0JOcXk2ZXRiZmpwTHcwSlJqU3BnYjAtbmEyaXNxREVZNFgtRDVYRENqS0J2M1FvdEtDbEFjWUZfRHhrNGFSQ2hGNXJpNVhiTlZSREZzZw?oc=5",
+   "data": "2026-12-25T02:56:34-03:00",
+   "encontrado_em": "2026-12-29T00:37:14.499176-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "PEBSP",
+   "orgao": "IFMG",
+   "orgaos": [
+    "IFMG"
+   ],
+   "local": "bh",
+   "fase": "aberto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": "IFMG",
+   "notificado": false,
+   "obs": "notícia não é de agora"
+  },
   {
    "id": "ae30256b2cf78f8b",
    "titulo": "Concurso Receita Federal: como foram as notas de corte do último concurso?",
@@ -11227,75 +11310,6 @@
    "favorito": null,
    "notificado": false,
    "obs": "fase não avisada"
-  },
-  {
-   "id": "d2ea227cac046176",
-   "titulo": "Concurso Ministério da Saúde 2026: edital publicado com 759 oportunidades temporárias; veja como estudar",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbllrQTVZay1Telk1dm03T25pc0VJMnNWX3RQSzBsZ1UxT3NpQk5JdWNvMnJkZFlHcFVJWFBiZk5aWHpVaERFNkJRTnlfUy1wQ3NiWlN4YXFRdkJNOWI4M0hma0VxQXFReW5YdmVVdWx0S055N094RUFOc2ltSXlaMnBJaGZtdVZfWndPWmNMdlRtMkZhcG15bDdqLXZueTlPRUlYZ19aVHAwaTYxNWk1YnZrQlB2Sm5reUxwOGh5dTIteWVVZFNN?oc=5",
-   "data": "2026-12-04T05:00:00-03:00",
-   "encontrado_em": "2026-12-10T06:25:36.414410-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Proximos Concursos",
-   "orgao": "Ministérios (federal)",
-   "orgaos": [
-    "Ministérios (federal)"
-   ],
-   "local": "nacional",
-   "fase": "aberto",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "ministerio da saude",
-   "favorito": null,
-   "notificado": false,
-   "obs": "notícia não é de agora"
-  },
-  {
-   "id": "15f8add5de9a88ed",
-   "titulo": "Concurso CGU aplica provas para Auditor com inicial de R$ 20 mil",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01MGJrLTdqbVZadmNxdlhzeVBQZC0yVnE1OTNvVWNhYV9XQjZBQmpTUkJadGtUQWRpTm5QY2N6Q1Z1N3VLcWJPWG5FZG9PNnFXQXI2dGFNbHduY215V3FMZHJ1ZHVYNHhBamJ1cVg1d1M2MG5IRU15Q1FrRQ?oc=5",
-   "data": "2026-12-06T07:50:20-03:00",
-   "encontrado_em": "2026-12-10T02:39:19.504559-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Imprensa 24h",
-   "orgao": "CGU / TCU",
-   "orgaos": [
-    "CGU / TCU"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "cgu",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "f770bed6fe414c29",
-   "titulo": "NotebookLM consegue resumir edital de concurso? Testamos com um PDF do IBGE",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUVyVENNR3ZqVUp2S3FXMGIxX2c2ajF1Z3NjeXJtSzdLZ0ZqZkVRd3VTeFpEV1AzRXNxcC0xSGotNVl4OWs4UWRfUWh0OEJ0M2IxQ2NmWGF5NDItajYzbTdiVk1ieFpITWxxektXbkIxY0NiZGhLLXVpOFBOY1ZlNjFSWEI1U24zb3NmdkJXTEpmZ09INUllQlVtZldGUDFjenBfZmN1YnhGemdYd2c5N245WEF3Uzd0ajFGM2tMdkZ1dzNaOWt1OHAtR3RQQdIB3AFBVV95cUxPeWdnMVNtZE9ZbTVlVHNFWEEtWkNPdEZjQVNjaHNKcmI4MG1VcFROUTNBY01UNmtxSGNwRTBMeUFZeEFNT0NINGVTcFB2NlRmZWJqWEc5bTk0SGUtMzJrXzRUajVKNkQ1ZXVsQnhvWjN4YXpCNnU3dlY2dnV3VXI0TndJQkFRdkFwSHZxdHNXUGU3QzJMTG9ac2w0ZkdodjJoUmNFV05GU3BuNFZUb3ZaYUFSUWlwdlZ6Zm1Xa1VCV0ZRXzFvT1NPSFBZVnR2dGJFMkF3Y21KT19TZGZt?oc=5",
-   "data": "2026-12-10T00:00:01-03:00",
-   "encontrado_em": "2026-12-10T02:39:19.490577-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "TechTudo",
-   "orgao": "IBGE",
-   "orgaos": [
-    "IBGE"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
   }
  ],
  "avisos_recentes": {
@@ -11330,81 +11344,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-28T21:09:04.162630-03:00",
+   "ultima_tentativa": "2026-12-29T00:37:14.490291-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-28T21:09:04.162655-03:00",
-   "itens": 502,
+   "ultimo_ok": "2026-12-29T00:37:14.490320-03:00",
+   "itens": 503,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-28T21:09:05.036925-03:00",
+   "ultima_tentativa": "2026-12-29T00:37:15.380902-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-28T21:09:05.036947-03:00",
-   "itens": 510,
+   "ultimo_ok": "2026-12-29T00:37:15.380924-03:00",
+   "itens": 481,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-28T21:09:05.118593-03:00",
+   "ultima_tentativa": "2026-12-29T00:37:15.507542-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-28T21:09:05.118611-03:00",
-   "itens": 34,
+   "ultimo_ok": "2026-12-29T00:37:15.507555-03:00",
+   "itens": 32,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-28T21:09:05.480464-03:00",
+   "ultima_tentativa": "2026-12-29T00:37:15.757414-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-28T21:09:05.480470-03:00",
+   "ultimo_ok": "2026-12-29T00:37:15.757419-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-28T21:09:10.669481-03:00",
+   "ultima_tentativa": "2026-12-29T00:37:20.295022-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-28T21:09:10.669487-03:00",
+   "ultimo_ok": "2026-12-29T00:37:20.295027-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-28T21:09:12.026731-03:00",
+   "ultima_tentativa": "2026-12-29T00:37:22.443947-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-28T21:09:12.026750-03:00",
+   "ultimo_ok": "2026-12-29T00:37:22.443962-03:00",
    "itens": 85,
    "erro": null
   },
   "CEFET-MG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-28T21:09:12.744015-03:00",
+   "ultima_tentativa": "2026-12-29T00:37:23.471930-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-28T21:09:12.744033-03:00",
+   "ultimo_ok": "2026-12-29T00:37:23.471947-03:00",
    "itens": 5,
    "erro": null
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-28T21:09:13.554501-03:00",
+   "ultima_tentativa": "2026-12-29T00:37:24.747413-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-28T21:09:13.554527-03:00",
+   "ultimo_ok": "2026-12-29T00:37:24.747429-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-28T21:09:14.702755-03:00",
+   "ultima_tentativa": "2026-12-29T00:37:25.761576-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-28T21:09:14.702774-03:00",
+   "ultimo_ok": "2026-12-29T00:37:25.761592-03:00",
    "itens": 15,
    "erro": null
   },
@@ -11414,16 +11428,16 @@
  },
  "ultimo_resumo_semanal": "2026-12-28T17:41:53.329997-03:00",
  "semana": {
-  "verificacoes": 1,
+  "verificacoes": 2,
   "novidades": 0
  },
  "ultima_execucao": {
-  "quando": "2026-12-28T21:09:14.705741-03:00",
+  "quando": "2026-12-29T00:37:25.763766-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
   "notificados": 0,
-  "duracao_s": 23
+  "duracao_s": 24
  }
 }
