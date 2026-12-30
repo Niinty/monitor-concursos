@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 89,
+ "execucoes": 90,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -2162,9 +2162,86 @@
   "e9e50d2d9b8df72b": "2026-12-29T18:48:07.391547-03:00",
   "94e5dbfd114a8fe1": "2026-12-29T18:48:07.391547-03:00",
   "9ed674b5d74418f1": "2026-12-29T18:48:08.823930-03:00",
-  "18ad5d7116dce13b": "2026-12-29T18:48:08.823930-03:00"
+  "18ad5d7116dce13b": "2026-12-29T18:48:08.823930-03:00",
+  "b7eb8b4c2b5909f8": "2026-12-29T22:50:32.427075-03:00",
+  "abc857fc55e6c81f": "2026-12-29T22:50:32.427075-03:00",
+  "a18f903f2806ed1d": "2026-12-29T22:50:32.448764-03:00",
+  "202bd4028163c264": "2026-12-29T22:50:32.448764-03:00",
+  "96750ccf06aaaaec": "2026-12-29T22:50:32.453328-03:00",
+  "8459ba92cffb8b3c": "2026-12-29T22:50:32.453328-03:00",
+  "2d6cec2681ff8486": "2026-12-29T22:50:32.461820-03:00",
+  "e6851147c03fbbfe": "2026-12-29T22:50:32.461820-03:00"
  },
  "historico": [
+  {
+   "id": "2d6cec2681ff8486",
+   "titulo": "Marinha amplia prazo de inscrições para concurso com mil vagas e salário de R$ 2,5 mil",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa2tMc09hcDlSaEtocGV5UXZDaWJzai1ueFZqRENlLVc4U3BOaHNXNlYyMEQ4Zkt5N29lQ01CYWNjYTEwWjVhTGxXcXBucFVyazR0Q3NJZzdtb1lmbHJuMU5Bdm1YeEQxMm9CN0ExYXRseW5HN3QyejZaeGxSSkxtT29FcHhmeHBwUmdHRzNHaVc2Q1BqdllTdUxZMEItOThmb0Z3RW9YZFR3aTh6VFJBTDgycVg3QQ?oc=5",
+   "data": "2026-12-29T15:46:58-03:00",
+   "encontrado_em": "2026-12-29T22:50:32.457741-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Primeira Página",
+   "orgao": "Marinha",
+   "orgaos": [
+    "Marinha"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "96750ccf06aaaaec",
+   "titulo": "Banco Central abre concurso com salário de R$ 20 mil; veja detalhes",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOckJ3X3huckttOFpubXpDUGhPT3c3RWtsVURNX2hVTFd5cm1MNWFRSy1KREt2ZzEzRUhyQ2tSQ1Nzb1NhOHFQRTFvUGxnZGY1TWVLU3E0Q2pBMTU2NW5MWndKYXNrSHZoMWZpdjQ3Q3V6Y3ZDbXVlYWFiMWMxSi1jNk0yS2IwMnBlSVBxcF92cFpDVFljbWw2Y29Nd2N6NlhfUWNjNUI3TGfSAbABQVVfeXFMTmhBR295U2NzY1Q4T2R0S3R2ZkYyMjNmZGVia3NoemlhTjQ3NDhDSjVnVHZpN09vV3BVX09mdmhGV2ZEQmRzZ0lNTWJnWC02WUZieVg3VzNrbmY5MWJrOWZnckphSGcyZko4VGFPVmthbUUwVV9tMzdyeFZuUGYtMFUwV2tlNktLVkdFWkZ1Wm1IMGJDeEVUWWlFUXZIYTFod2NpM0dZUGQyVjdfRGxxb3k?oc=5",
+   "data": "2026-12-28T16:44:18-03:00",
+   "encontrado_em": "2026-12-29T22:50:32.449595-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "A TARDE",
+   "orgao": "Banco Central",
+   "orgaos": [
+    "Banco Central"
+   ],
+   "local": "nacional",
+   "fase": "aberto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "mesmo órgão já avisado há pouco"
+  },
+  {
+   "id": "b7eb8b4c2b5909f8",
+   "titulo": "Concurso Polícia Federal 2027: edital previsto, vagas e salários",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VM3hSYmhVczBRbWxLN20zTUJnX21xSzVtaEFKYUpacmozMlFlenFDRkNkWmV4TVhQU1pfcWNUMExhTTdnQ3FCNTYyX2kxYVlISTFnd1BXZ1VIcFJCWDJFOGNsRjhfVmxn?oc=5",
+   "data": "2026-12-23T11:06:17-03:00",
+   "encontrado_em": "2026-12-29T22:50:32.423556-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Ache Concursos",
+   "orgao": "Polícia Federal",
+   "orgaos": [
+    "Polícia Federal"
+   ],
+   "local": "nacional",
+   "fase": "previsto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "9ed674b5d74418f1",
    "titulo": "Concurso CNEN: 67 aprovados são nomeados!",
@@ -11321,75 +11398,6 @@
    "favorito": null,
    "notificado": false,
    "obs": "mesmo órgão já avisado há pouco"
-  },
-  {
-   "id": "dccfbc0adc126c4a",
-   "titulo": "Quer entrar na Marinha? Seleção oferece vagas no Pará e salário de até R$ 3,8 mil",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOenRuR1ZoNVdnRmo2cGdDTEpVY2VnWEppSFB5WDBpakNRRnZsNXlSMnZ6emhhVzBtUzVPLURLNmtxSVRsUGxKN3ZpbGtEMUxkX0gwUWFJSDRQSlEtMVFxR084X0xCYk05MV92WDNqNGVvT1pCeFhTak9zOVBuaWxZN1lHTF9Hc0Y2UXRqVHVDbmo3SEJVZlMtMmxwRUhkOTVMeElXNDN6YkhSU0lwY0VtU3dtNFRoSDZEbFRybHNRN3UzcGNNeE9R?oc=5",
-   "data": "2026-12-11T08:00:00-03:00",
-   "encontrado_em": "2026-12-12T00:07:41.320179-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Diário do Pará",
-   "orgao": "Marinha",
-   "orgaos": [
-    "Marinha"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "0c9ac350dda53eb3",
-   "titulo": "Processo seletivo Marinha SMV para Praças: edital com 678 vagas",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY0tjWnpwc0dab2ExdzlzZjIySlRaZXpQSXJMLTdqZVpIUUlSMVQyVHFUSWJ2QlBDQ0pyZHdCWENyQm5IZzRtTDJuOWM5aFZ6S19MSGRpRkRvZFVsRmx4Y1dseUNpd0VkdFEyUG5ZalJpeVFpWHlqYURCZXJsYnhDenJTQjRvdkEwb3FTaUwxQVdUd2htWWlWUFkyd083OXQtdmU0MnR3Yjg4c3FjNHpEWk1ELU0?oc=5",
-   "data": "2026-12-11T08:10:11-03:00",
-   "encontrado_em": "2026-12-12T00:07:41.318032-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Concursos no Brasil",
-   "orgao": "Marinha",
-   "orgaos": [
-    "Marinha"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "375f75afff162413",
-   "titulo": "Marinha abre vagas em Vitória e Vila Velha; veja os requisitos",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUW9lYl94Ti11X241c1JRTVgtcnUzMHltLTU1b0lienN0UHJ6Y18xRVJ2SlcwY0JIb3NOT0lfa1FadFRJZFJHUXAwcGx1REQ2dk02aUxUSkRlUU1GN1hoNURJLXo0aUh0QmF3RTJxRHQ1T1NmOFROMGoweHUwQWprVU5oY0M3YmVRcFBUdkJRa2VtbjBDLXY0djlWSkVqM2dwUnUxWUk5LWpXRS1yUGZRWlN0VGtlNVEyZWEyTjhaVnFocjQ?oc=5",
-   "data": "2026-12-11T16:08:21-03:00",
-   "encontrado_em": "2026-12-12T00:07:41.315931-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Folha Vitória",
-   "orgao": "Marinha",
-   "orgaos": [
-    "Marinha"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
   }
  ],
  "avisos_recentes": {
@@ -11424,81 +11432,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-29T18:48:07.339075-03:00",
+   "ultima_tentativa": "2026-12-29T22:50:32.404463-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-29T18:48:07.339102-03:00",
-   "itens": 516,
+   "ultimo_ok": "2026-12-29T22:50:32.404480-03:00",
+   "itens": 519,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-29T18:48:08.066143-03:00",
+   "ultima_tentativa": "2026-12-29T22:50:33.555701-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-29T18:48:08.066166-03:00",
-   "itens": 497,
+   "ultimo_ok": "2026-12-29T22:50:33.555713-03:00",
+   "itens": 503,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-29T18:48:08.194470-03:00",
+   "ultima_tentativa": "2026-12-29T22:50:33.684798-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-29T18:48:08.194487-03:00",
+   "ultimo_ok": "2026-12-29T22:50:33.684806-03:00",
    "itens": 32,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-29T18:48:08.821182-03:00",
+   "ultima_tentativa": "2026-12-29T22:50:34.184554-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-29T18:48:08.821187-03:00",
+   "ultimo_ok": "2026-12-29T22:50:34.184559-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-29T18:48:12.520199-03:00",
+   "ultima_tentativa": "2026-12-29T22:50:38.851073-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-29T18:48:12.520205-03:00",
+   "ultimo_ok": "2026-12-29T22:50:38.851079-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-29T18:48:14.111140-03:00",
+   "ultima_tentativa": "2026-12-29T22:50:42.542450-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-29T18:48:14.111160-03:00",
+   "ultimo_ok": "2026-12-29T22:50:42.542461-03:00",
    "itens": 85,
    "erro": null
   },
   "CEFET-MG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-29T18:48:15.005031-03:00",
+   "ultima_tentativa": "2026-12-29T22:50:43.503167-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-29T18:48:15.005048-03:00",
+   "ultimo_ok": "2026-12-29T22:50:43.503176-03:00",
    "itens": 5,
    "erro": null
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-29T18:48:16.180530-03:00",
+   "ultima_tentativa": "2026-12-29T22:50:45.619098-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-29T18:48:16.180548-03:00",
+   "ultimo_ok": "2026-12-29T22:50:45.619108-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-29T18:48:17.189117-03:00",
+   "ultima_tentativa": "2026-12-29T22:50:47.262099-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-29T18:48:17.189135-03:00",
+   "ultimo_ok": "2026-12-29T22:50:47.262109-03:00",
    "itens": 15,
    "erro": null
   },
@@ -11508,16 +11516,16 @@
  },
  "ultimo_resumo_semanal": "2026-12-28T17:41:53.329997-03:00",
  "semana": {
-  "verificacoes": 4,
+  "verificacoes": 5,
   "novidades": 0
  },
  "ultima_execucao": {
-  "quando": "2026-12-29T18:48:17.191324-03:00",
+  "quando": "2026-12-29T22:50:47.265897-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
   "notificados": 0,
-  "duracao_s": 22
+  "duracao_s": 28
  }
 }
