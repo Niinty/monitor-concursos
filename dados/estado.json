@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 94,
+ "execucoes": 95,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -2350,9 +2350,63 @@
   "dd13cb3aefb6b070": "2026-12-31T14:46:54.765007-03:00",
   "06ac04b523e7588f": "2026-12-31T14:46:54.765007-03:00",
   "a8b028a277e29cd9": "2026-12-31T14:46:54.767903-03:00",
-  "e7d8bdbf2e0f345b": "2026-12-31T14:46:54.767903-03:00"
+  "e7d8bdbf2e0f345b": "2026-12-31T14:46:54.767903-03:00",
+  "49d580dc76a0d04d": "2026-12-31T18:19:41.483958-03:00",
+  "898f8b3238dfa025": "2026-12-31T18:19:41.483958-03:00",
+  "685f2c31fe934cb0": "2026-12-31T18:19:41.488492-03:00",
+  "65a469ad7c2a25fe": "2026-12-31T18:19:41.488492-03:00",
+  "4c07fbf0f055419e": "2026-12-31T18:19:41.493180-03:00",
+  "69ae80dbc26e8f0a": "2026-12-31T18:19:41.493180-03:00",
+  "ffd25206df2b8539": "2026-12-31T18:19:41.510212-03:00",
+  "c6e53ee45fb0211b": "2026-12-31T18:19:41.510212-03:00"
  },
  "historico": [
+  {
+   "id": "ffd25206df2b8539",
+   "titulo": "Com 170 vagas e iniciais de até R$ 27,2 mil, novo edital para carreiras jurídicas da AGU é publicado",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOc0Njc1F6eWxPRVd4emNBazVjbHdoODhEeVk4SC1HSzlvM2tFb2dOUFlmU0xNSTl5LUlxYmpmckhFMVVFT1MyMDlqQWMtTjdnZFdkeVJYRUdHZ1VvQTQwRDFaYWFQUzM5X0U4Z2pTRHd1MjFFc0RiT05VN3l2NWhGdklsMGlTc25CZzU3STRMT2VNbGo5R3FRRkRodW8zWVJmU3JGUTVjZnRQV0xpRi1FNGZoRzZmd2FiRkx5ZmhQSHhuS3d3Q08yYVJ3blZkaXg2VVI1OXlpb0RlVzZWZ2FmWU5R?oc=5",
+   "data": "2026-12-31T14:50:06-03:00",
+   "encontrado_em": "2026-12-31T18:19:41.505879-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Ceisc",
+   "orgao": "AGU / PGFN",
+   "orgaos": [
+    "AGU / PGFN"
+   ],
+   "local": "nacional",
+   "fase": "previsto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "agu",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "49d580dc76a0d04d",
+   "titulo": "Concurso Bacen: quais são os requisitos para Auditor e Técnico?",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQd2pmdEJONFRxNHlwOUM1Rm43Y1MzaExBb2dtR2FNVE1sUVRoQ0lnbk9TNURPLTllTXAyNWZXTkVBQzFxS2N2dFFmdFpNa3hjbDl5ZFRNQXdKYjR6Z25faFJxMXQxZVg5NU8zX3RISmpsNFB3Z1VUUjFDU2ltT1lDcDNnUXF1MVhXMzN3YkpjejQ4S0swZmdXRTdNQkVGWG8?oc=5",
+   "data": "2026-12-31T08:00:00-03:00",
+   "encontrado_em": "2026-12-31T18:19:41.480319-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Magistrar",
+   "orgao": "Banco Central",
+   "orgaos": [
+    "Banco Central"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "a8b028a277e29cd9",
    "titulo": "Concurso HU Brasil: página dos editais 2027 já está no ar!",
@@ -11524,52 +11578,6 @@
    "favorito": null,
    "notificado": true,
    "obs": ""
-  },
-  {
-   "id": "54481d9855b584fa",
-   "titulo": "Concurso AGU Unificado: editais serão divulgados em breve!",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaXVlWkY5dmhCRE13NDRyTEJKcVlqcGU0ZEpIa1JJZW9wS05hSlpkMHlHbnM4N0xDX2FnVmJMMm5vRWlQaHN2SkhrY1RkTlZnRnYyM2xBQi1qZHBQSWk3N3pWaG5JMml4LXRWU0NVQXA0OUVNcXVZejB6am9vMzJHdVZrOEVfQ0trYXc?oc=5",
-   "data": "2026-12-03T15:25:37-03:00",
-   "encontrado_em": "2026-12-15T12:22:08.778773-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Blog Gran Cursos Online",
-   "orgao": "AGU / PGFN",
-   "orgaos": [
-    "AGU / PGFN"
-   ],
-   "local": "nacional",
-   "fase": "previsto",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "agu",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "de7f8c59e5606246",
-   "titulo": "Concurso ANM 2026: veja convocação para curso de formação",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9VS2hGbldxSnVJUFA2TmRUX0dHOE5hUFh1eGFIUjlpMjVrRjBXUGc2bGZkMFkybWs3NFNtWVBILTVrc3owNUFqWTdYUTlVc3FJby1zV3I5QWFDNE9hRXI4MXlja9IBaEFVX3lxTE5FdTlpWTRjdy1JREpSelFUMHp6dW5EYjNLNUtsakpYVDZTTjhWeHVKRklBUkpjSHBJd09DdlZJbDNHMlZ4cEhod3NNc0VkVl9IM3hWcXB2d0k2bllNOEU5R0R0eTREOG8x?oc=5",
-   "data": "2026-12-15T02:24:00-03:00",
-   "encontrado_em": "2026-12-15T12:22:08.760989-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Estratégia Concursos",
-   "orgao": "Agências reguladoras",
-   "orgaos": [
-    "Agências reguladoras"
-   ],
-   "local": "nacional",
-   "fase": "andamento",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "anm",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
   }
  ],
  "avisos_recentes": {
@@ -11605,81 +11613,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-31T14:46:50.215441-03:00",
+   "ultima_tentativa": "2026-12-31T18:19:41.443913-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-31T14:46:50.215467-03:00",
-   "itens": 517,
+   "ultimo_ok": "2026-12-31T18:19:41.443935-03:00",
+   "itens": 518,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-31T14:46:50.672409-03:00",
+   "ultima_tentativa": "2026-12-31T18:19:42.241644-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-31T14:46:50.672428-03:00",
-   "itens": 525,
+   "ultimo_ok": "2026-12-31T18:19:42.241662-03:00",
+   "itens": 527,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-31T14:46:50.727417-03:00",
+   "ultima_tentativa": "2026-12-31T18:19:42.318602-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-31T14:46:50.727439-03:00",
+   "ultimo_ok": "2026-12-31T18:19:42.318618-03:00",
    "itens": 40,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-31T14:46:50.961561-03:00",
+   "ultima_tentativa": "2026-12-31T18:19:42.698105-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-31T14:46:50.961566-03:00",
+   "ultimo_ok": "2026-12-31T18:19:42.698111-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-31T14:46:54.752254-03:00",
+   "ultima_tentativa": "2026-12-31T18:19:46.499666-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-31T14:46:54.752261-03:00",
+   "ultimo_ok": "2026-12-31T18:19:46.499671-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-31T14:46:56.516970-03:00",
+   "ultima_tentativa": "2026-12-31T18:19:48.442952-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-31T14:46:56.516988-03:00",
+   "ultimo_ok": "2026-12-31T18:19:48.442966-03:00",
    "itens": 85,
    "erro": null
   },
   "CEFET-MG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-31T14:46:57.298752-03:00",
+   "ultima_tentativa": "2026-12-31T18:19:49.173093-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-31T14:46:57.298770-03:00",
+   "ultimo_ok": "2026-12-31T18:19:49.173107-03:00",
    "itens": 5,
    "erro": null
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-31T14:46:58.521826-03:00",
+   "ultima_tentativa": "2026-12-31T18:19:50.119778-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-31T14:46:58.521842-03:00",
+   "ultimo_ok": "2026-12-31T18:19:50.119792-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2026-12-31T14:46:58.579806-03:00",
+   "ultima_tentativa": "2026-12-31T18:19:51.051328-03:00",
    "ok": true,
-   "ultimo_ok": "2026-12-31T14:46:58.579825-03:00",
+   "ultimo_ok": "2026-12-31T18:19:51.051343-03:00",
    "itens": 15,
    "erro": null
   },
@@ -11689,16 +11697,16 @@
  },
  "ultimo_resumo_semanal": "2026-12-28T17:41:53.329997-03:00",
  "semana": {
-  "verificacoes": 9,
+  "verificacoes": 10,
   "novidades": 5
  },
  "ultima_execucao": {
-  "quando": "2026-12-31T14:46:59.614914-03:00",
+  "quando": "2026-12-31T18:19:51.054732-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
-  "notificados": 1,
-  "duracao_s": 26
+  "notificados": 0,
+  "duracao_s": 22
  }
 }

@@ -1,15 +1,15 @@
 {
  "versao": "1.0",
- "gerado_em": "2026-12-31T14:46:59.629382-03:00",
- "execucoes": 94,
+ "gerado_em": "2026-12-31T18:19:51.076531-03:00",
+ "execucoes": 95,
  "ultima_execucao": {
-  "quando": "2026-12-31T14:46:59.614914-03:00",
+  "quando": "2026-12-31T18:19:51.054732-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
-  "notificados": 1,
-  "duracao_s": 26
+  "notificados": 0,
+  "duracao_s": 22
  },
  "fontes": [
   {
@@ -25,25 +25,25 @@
    "nome": "Google Notícias",
    "tipo": "google_news",
    "status": "ok",
-   "ultimo_ok": "2026-12-31T14:46:50.215467-03:00",
+   "ultimo_ok": "2026-12-31T18:19:41.443935-03:00",
    "erro": null,
-   "itens": 517,
+   "itens": 518,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Sudeste (MG)",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-31T14:46:50.672428-03:00",
+   "ultimo_ok": "2026-12-31T18:19:42.241662-03:00",
    "erro": null,
-   "itens": 525,
+   "itens": 527,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Nacional",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-31T14:46:50.727439-03:00",
+   "ultimo_ok": "2026-12-31T18:19:42.318618-03:00",
    "erro": null,
    "itens": 40,
    "falhas_seguidas": 0
@@ -52,7 +52,7 @@
    "nome": "Estratégia Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-31T14:46:50.961566-03:00",
+   "ultimo_ok": "2026-12-31T18:19:42.698111-03:00",
    "erro": null,
    "itens": 10,
    "falhas_seguidas": 0
@@ -61,7 +61,7 @@
    "nome": "Gran Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2026-12-31T14:46:54.752261-03:00",
+   "ultimo_ok": "2026-12-31T18:19:46.499671-03:00",
    "erro": null,
    "itens": 30,
    "falhas_seguidas": 0
@@ -70,7 +70,7 @@
    "nome": "UFMG — página de concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-31T14:46:56.516988-03:00",
+   "ultimo_ok": "2026-12-31T18:19:48.442966-03:00",
    "erro": null,
    "itens": 85,
    "falhas_seguidas": 0
@@ -79,7 +79,7 @@
    "nome": "CEFET-MG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-31T14:46:57.298770-03:00",
+   "ultimo_ok": "2026-12-31T18:19:49.173107-03:00",
    "erro": null,
    "itens": 5,
    "falhas_seguidas": 0
@@ -88,7 +88,7 @@
    "nome": "IFMG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-31T14:46:58.521842-03:00",
+   "ultimo_ok": "2026-12-31T18:19:50.119792-03:00",
    "erro": null,
    "itens": 6,
    "falhas_seguidas": 0
@@ -97,7 +97,7 @@
    "nome": "TRT-3 — concursos de servidores",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2026-12-31T14:46:58.579825-03:00",
+   "ultimo_ok": "2026-12-31T18:19:51.051343-03:00",
    "erro": null,
    "itens": 15,
    "falhas_seguidas": 0
@@ -113,6 +113,40 @@
   }
  ],
  "itens": [
+  {
+   "id": "ffd25206df2b8539",
+   "titulo": "Com 170 vagas e iniciais de até R$ 27,2 mil, novo edital para carreiras jurídicas da AGU é publicado",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOc0Njc1F6eWxPRVd4emNBazVjbHdoODhEeVk4SC1HSzlvM2tFb2dOUFlmU0xNSTl5LUlxYmpmckhFMVVFT1MyMDlqQWMtTjdnZFdkeVJYRUdHZ1VvQTQwRDFaYWFQUzM5X0U4Z2pTRHd1MjFFc0RiT05VN3l2NWhGdklsMGlTc25CZzU3STRMT2VNbGo5R3FRRkRodW8zWVJmU3JGUTVjZnRQV0xpRi1FNGZoRzZmd2FiRkx5ZmhQSHhuS3d3Q08yYVJ3blZkaXg2VVI1OXlpb0RlVzZWZ2FmWU5R?oc=5",
+   "data": "2026-12-31T14:50:06-03:00",
+   "encontrado_em": "2026-12-31T18:19:41.505879-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Ceisc",
+   "orgao": "AGU / PGFN",
+   "local": "nacional",
+   "fase": "previsto",
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "49d580dc76a0d04d",
+   "titulo": "Concurso Bacen: quais são os requisitos para Auditor e Técnico?",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQd2pmdEJONFRxNHlwOUM1Rm43Y1MzaExBb2dtR2FNVE1sUVRoQ0lnbk9TNURPLTllTXAyNWZXTkVBQzFxS2N2dFFmdFpNa3hjbDl5ZFRNQXdKYjR6Z25faFJxMXQxZVg5NU8zX3RISmpsNFB3Z1VUUjFDU2ltT1lDcDNnUXF1MVhXMzN3YkpjejQ4S0swZmdXRTdNQkVGWG8?oc=5",
+   "data": "2026-12-31T08:00:00-03:00",
+   "encontrado_em": "2026-12-31T18:19:41.480319-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Magistrar",
+   "orgao": "Banco Central",
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "a8b028a277e29cd9",
    "titulo": "Concurso HU Brasil: página dos editais 2027 já está no ar!",
@@ -5174,40 +5208,6 @@
    "orgao": "Receita Federal",
    "local": "nacional",
    "fase": null,
-   "minha_area": false,
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "60e6b07fa00def05",
-   "titulo": "COMUNICADO: Receita Federal publica edital de concurso para a Carreira Tributária e Aduaneira",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQdEJXTGM4RUZsU0pZMTNnc3gtRng3Snh1Z3JpMFZobFhSbXUtMHliYUN1Umg1cHRjYnplcnpRbEJJdXN2ZDVOVGt4V3lRd2dBUTFqNHB1TFJjSG1wUk5OQlN1a1FsRTRPbEtUVE8wSC1Vbm9jcWJ5dVN3X3ZmQ1E1M2N5UlFRUkd1UVBGMjVqQTQwbG9BQzBoeGNxQ2lRanUwSW1UWnNuWmNjaF93REZ4S1l0TUZpM0VKQjM1bDlrdk9xOXpzNXlPTWJnUEIyYUt5U3AyQ1RoVW9iRVZ4T3piY3Y2NFRpeGRGZV84dzJrMTJDUDNWWXBv?oc=5",
-   "data": "2026-12-18T13:45:49-03:00",
-   "encontrado_em": "2026-12-18T16:40:41.893165-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "Governo Federal",
-   "orgao": "Receita Federal",
-   "local": "nacional",
-   "fase": "aberto",
-   "minha_area": false,
-   "favorito": null,
-   "notificado": false,
-   "obs": "mesmo órgão já avisado há pouco"
-  },
-  {
-   "id": "6285f3d7fc79805f",
-   "titulo": "Concurso IBGE efetivos 2027: Edital solicitado! 900 vagas!",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1IaDRJTzBlN2cwcUhTcmdHRF9LU1NOaXdPQ1FiQzFHeEN5bDR1eG96blRVN3NHLWh4RFJqS1JBdGduY2VqbllxZzFzYXl0S0U0TG1tWjNSTGltbW1kY0JoOHhkTzROWXhsWk9vZTZGeHFCQQ?oc=5",
-   "data": "2026-12-06T05:00:00-03:00",
-   "encontrado_em": "2026-12-18T16:40:41.888914-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "Nova Concursos",
-   "orgao": "IBGE",
-   "local": "nacional",
-   "fase": "previsto",
    "minha_area": false,
    "favorito": null,
    "notificado": false,
