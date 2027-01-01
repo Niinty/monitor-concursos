@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 97,
+ "execucoes": 98,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -2406,9 +2406,88 @@
   "6c3d093daa2a9ce3": "2027-01-01T15:00:30.172760-03:00",
   "b8c81ba7f4598cac": "2027-01-01T15:00:30.172760-03:00",
   "3dd29a2b06cb5505": "2027-01-01T15:00:30.188279-03:00",
-  "6f7c61dce445ebd1": "2027-01-01T15:00:30.188279-03:00"
+  "6f7c61dce445ebd1": "2027-01-01T15:00:30.188279-03:00",
+  "07d171c423fa7f62": "2027-01-01T18:40:06.180316-03:00",
+  "082675c3566b90d1": "2027-01-01T18:40:06.180316-03:00",
+  "a7887008ede3de64": "2027-01-01T18:40:06.183850-03:00",
+  "c6a9abe0c35345c5": "2027-01-01T18:40:06.183850-03:00",
+  "4485837d94f5ed9a": "2027-01-01T18:40:06.192502-03:00",
+  "ac57f4296cdd834e": "2027-01-01T18:40:06.192502-03:00",
+  "723415bb3d433837": "2027-01-01T18:40:06.211621-03:00",
+  "42d502df1c82980c": "2027-01-01T18:40:06.211621-03:00",
+  "e34e85087b558366": "2027-01-01T18:40:06.232425-03:00",
+  "d9c7916704aa9ada": "2027-01-01T18:40:06.232425-03:00"
  },
  "historico": [
+  {
+   "id": "e34e85087b558366",
+   "titulo": "Isenção da taxa do concurso da Receita Federal para família do CadÚnico termina na terça, 5 de janeiro, às 16h",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdWlvOWoyLU5UODc1V09NMkdZMXhZUWtRUmp4ZFlueE9MbkN2OTdPYjNyNFFqSEVkcWQtdkN1Zk9BemdIcVlnOVk1M05IaGV6ZlZ4REFSM1d0QWhMOW9iMGRfWkh3Mzd0Q3ZhSkRWT2dQWS1PakRqRmQzWER1MzlLd2s5ekxWLXBNSkxwRkczbDk3WTdNRkZScUZnRlRHSEw1UkgxVDNrX2pXdGJGZ0VzM0c2ampIMzhqY2o4c3BpbVloTktFTWRfSkh1WjgwMFhyTUxTTHpjV3k3VnhrVF9PMEZFSGU2Zw?oc=5",
+   "data": "2027-01-01T15:15:00-03:00",
+   "encontrado_em": "2027-01-01T18:40:06.227996-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Mais Minas",
+   "orgao": "Receita Federal",
+   "orgaos": [
+    "Receita Federal"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "723415bb3d433837",
+   "titulo": "Receita Federal abre inscrições nesta segunda-feira (21) para concurso com 146 vagas",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONlJoQkVHQ3lNVWlZSGxibEJvVVpFek5QbzhJSFloczNtNnhJaXhwTUxvTC00R2V1ZjY0bVVGUkhONjZEdUJnaVRucERaNjMxSjlsSUQ2WXNTRkRSc3RjYm80U01oRllHaHJTMHFCUmo4djUtb3luVm8wTk14cG1ZUzY0UW9oMHNHbUxqRmdmc1dYdXd6U256dFhlY19uRllhLXZ3ZWRWZ3Q4NDhxVlVCODRib3RQMFlJ?oc=5",
+   "data": "2026-12-21T10:02:00-03:00",
+   "encontrado_em": "2027-01-01T18:40:06.207775-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "União Metropolitana Curitiba",
+   "orgao": "Receita Federal",
+   "orgaos": [
+    "Receita Federal"
+   ],
+   "local": "nacional",
+   "fase": "aberto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "notícia não é de agora"
+  },
+  {
+   "id": "07d171c423fa7f62",
+   "titulo": "UFMG oferece 108 vagas em concurso; prazo para contestar edital termina dia 5",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOV0lfdU5NX2J4dUNQV2xKQ0tZa014dXZTckV0SnB2eFZNVFd3LUl4SnctX2JKZVJZOE85cUp6MjQ1WmFHaFIxamxzbW9wYmFfT3VGWDFzakxyZDZ0NnJuRjJZNWEzbVU2MFFzVzNlaGpLU3lMVVZqSzF2TzQxUHJJSDRSYmpvX3dMNFBjckdCTTdmYXI2MHBwcnBxRnZ5aXJyVld1LU5WSWp5RThERnlId0pZTlBscGxSa3JFYzlNaGhZMV9tU0wxaU84U0doV2FnbnZr?oc=5",
+   "data": "2027-01-01T16:02:14-03:00",
+   "encontrado_em": "2027-01-01T18:40:06.176640-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Tribuna do Sertão",
+   "orgao": "UFMG",
+   "orgaos": [
+    "UFMG"
+   ],
+   "local": "bh",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": "UFMG",
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "3dd29a2b06cb5505",
    "titulo": "DPU abre concurso com 14 vagas imediatas e salário de R$ 28 mil",
@@ -11559,75 +11638,6 @@
    "favorito": null,
    "notificado": false,
    "obs": "fase não avisada"
-  },
-  {
-   "id": "e86193b13e9874b3",
-   "titulo": "Concurso INSS: relatório de gestão de pessoas confirma pedido por novo edital para 2027",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNajJJV2k2M0pvWDhpOE05dU02OG9Hdm1OVElMS2JoMnZ2YXhzZ2NOVkJxYWk5QzRLdGlJUlZpT1Juc1MzSGhoVUxyT2pLellCRHBKTWRPOFNNd2RtU0JYbjV6cllaVGg4azBrNHZQdkhwcnVZMTg4eGtUQXowNFM3UWRGbVpHampOOHNGRkduSjBFUXk1ajdpYmFwdEs3enJqd183cnFmSmtKSm1qUWdOeWlPc2M1VDhz?oc=5",
-   "data": "2026-12-16T15:51:22-03:00",
-   "encontrado_em": "2026-12-16T16:50:34.197907-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Ceisc",
-   "orgao": "INSS",
-   "orgaos": [
-    "INSS"
-   ],
-   "local": "nacional",
-   "fase": "previsto",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "630286a2388122a4",
-   "titulo": "Concurso Receita Federal: edital até a próxima semana!",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcEVPcFUyX2JoMUY0RzZRRXFseGFwd25YN1llTVNhdTFnbVo4NUR5Z1VtMGtTNno5UXVJX29tdENUSjQ4NnVJMGNQWWVXUFJua2NnRjdqX1NfaC1ndFp3dXlmTGJPZW9nQjM5NnBwLTZFaXJNc2wzN1Nnd3dSNEg2V2pWSVp5YWd5NktpdWl4bk9wcU9FaE9oaXJiR3HSAaIBQVVfeXFMTmhQOXlrRU1XNmlJUUlweDRIU3pPaG42RzNSdk91VG5wR19SMkF5SktZRHRHMjBGck5iMFpkZF9famJQUkY3dUVtaWJPeU4zVUVMX0xaT1NRbFdpbXVGendjWU54QXNhMVFmMWp5TTVJTF9nN21KQ180YkdiVkNWWFJ2VHk2bmd3SVNlQTlyLTZnWXV3ZFhHaXRxLUtiLTFEY2lR?oc=5",
-   "data": "2026-12-16T12:54:59-03:00",
-   "encontrado_em": "2026-12-16T16:50:34.195139-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Estratégia Concursos",
-   "orgao": "Receita Federal",
-   "orgaos": [
-    "Receita Federal"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "ad946bd6868dc80d",
-   "titulo": "Concurso INSS 2027: novo edital previsto, afirma ministra!",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwRndNSWVObzZyaU96OWM2SmplZVR3bjhlbXNVVGVKeGdqNUxRNmM2NHBFMzBnZVh3Y0Uxc0tJU0ZzSGdrYmRYNk5nSXBDZHVRblNDTXRYRzB4S0NDdFhScFIxdWXSAWpBVV95cUxNemdJODZqbFozX01wWVB0MEJoT01Pdi1IWWVwWXlDZUhJRkk1RGhyWUVxbDhhODVYY3JqcDg0WS0xaVVwQlZQSnVXbEJoamJBVlFaYms1emJ3N3pKZXVYV2NJZGR5TnRYZ2VB?oc=5",
-   "data": "2026-12-16T04:55:00-03:00",
-   "encontrado_em": "2026-12-16T16:50:34.191418-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Estratégia Concursos",
-   "orgao": "INSS",
-   "orgaos": [
-    "INSS"
-   ],
-   "local": "nacional",
-   "fase": "previsto",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
   }
  ],
  "avisos_recentes": {
@@ -11664,81 +11674,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2027-01-01T15:00:30.074499-03:00",
+   "ultima_tentativa": "2027-01-01T18:40:06.173887-03:00",
    "ok": true,
-   "ultimo_ok": "2027-01-01T15:00:30.074520-03:00",
-   "itens": 502,
+   "ultimo_ok": "2027-01-01T18:40:06.173911-03:00",
+   "itens": 505,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2027-01-01T15:00:31.151858-03:00",
+   "ultima_tentativa": "2027-01-01T18:40:06.928367-03:00",
    "ok": true,
-   "ultimo_ok": "2027-01-01T15:00:31.151877-03:00",
-   "itens": 521,
+   "ultimo_ok": "2027-01-01T18:40:06.928384-03:00",
+   "itens": 523,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2027-01-01T15:00:31.296990-03:00",
+   "ultima_tentativa": "2027-01-01T18:40:07.003039-03:00",
    "ok": true,
-   "ultimo_ok": "2027-01-01T15:00:31.297006-03:00",
+   "ultimo_ok": "2027-01-01T18:40:07.003048-03:00",
    "itens": 40,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2027-01-01T15:00:31.763396-03:00",
+   "ultima_tentativa": "2027-01-01T18:40:07.352328-03:00",
    "ok": true,
-   "ultimo_ok": "2027-01-01T15:00:31.763402-03:00",
+   "ultimo_ok": "2027-01-01T18:40:07.352334-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2027-01-01T15:00:36.262641-03:00",
+   "ultima_tentativa": "2027-01-01T18:40:11.467181-03:00",
    "ok": true,
-   "ultimo_ok": "2027-01-01T15:00:36.262647-03:00",
+   "ultimo_ok": "2027-01-01T18:40:11.467187-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2027-01-01T15:00:38.041587-03:00",
+   "ultima_tentativa": "2027-01-01T18:40:12.840086-03:00",
    "ok": true,
-   "ultimo_ok": "2027-01-01T15:00:38.041602-03:00",
+   "ultimo_ok": "2027-01-01T18:40:12.840101-03:00",
    "itens": 85,
    "erro": null
   },
   "CEFET-MG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2027-01-01T15:00:39.009729-03:00",
+   "ultima_tentativa": "2027-01-01T18:40:13.563665-03:00",
    "ok": true,
-   "ultimo_ok": "2027-01-01T15:00:39.009743-03:00",
+   "ultimo_ok": "2027-01-01T18:40:13.563679-03:00",
    "itens": 5,
    "erro": null
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2027-01-01T15:00:42.462784-03:00",
+   "ultima_tentativa": "2027-01-01T18:40:17.323864-03:00",
    "ok": true,
-   "ultimo_ok": "2027-01-01T15:00:42.462799-03:00",
+   "ultimo_ok": "2027-01-01T18:40:17.323879-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2027-01-01T15:00:43.112072-03:00",
+   "ultima_tentativa": "2027-01-01T18:40:18.869933-03:00",
    "ok": true,
-   "ultimo_ok": "2027-01-01T15:00:43.112089-03:00",
+   "ultimo_ok": "2027-01-01T18:40:18.869948-03:00",
    "itens": 15,
    "erro": null
   },
@@ -11748,16 +11758,16 @@
  },
  "ultimo_resumo_semanal": "2026-12-28T17:41:53.329997-03:00",
  "semana": {
-  "verificacoes": 12,
+  "verificacoes": 13,
   "novidades": 6
  },
  "ultima_execucao": {
-  "quando": "2027-01-01T15:00:44.357163-03:00",
+  "quando": "2027-01-01T18:40:18.873405-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
-  "notificados": 1,
-  "duracao_s": 27
+  "notificados": 0,
+  "duracao_s": 25
  }
 }

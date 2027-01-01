@@ -1,15 +1,15 @@
 {
  "versao": "1.0",
- "gerado_em": "2027-01-01T15:00:44.378718-03:00",
- "execucoes": 97,
+ "gerado_em": "2027-01-01T18:40:18.894908-03:00",
+ "execucoes": 98,
  "ultima_execucao": {
-  "quando": "2027-01-01T15:00:44.357163-03:00",
+  "quando": "2027-01-01T18:40:18.873405-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
-  "notificados": 1,
-  "duracao_s": 27
+  "notificados": 0,
+  "duracao_s": 25
  },
  "fontes": [
   {
@@ -25,25 +25,25 @@
    "nome": "Google Notícias",
    "tipo": "google_news",
    "status": "ok",
-   "ultimo_ok": "2027-01-01T15:00:30.074520-03:00",
+   "ultimo_ok": "2027-01-01T18:40:06.173911-03:00",
    "erro": null,
-   "itens": 502,
+   "itens": 505,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Sudeste (MG)",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2027-01-01T15:00:31.151877-03:00",
+   "ultimo_ok": "2027-01-01T18:40:06.928384-03:00",
    "erro": null,
-   "itens": 521,
+   "itens": 523,
    "falhas_seguidas": 0
   },
   {
    "nome": "PCI Concursos — Nacional",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2027-01-01T15:00:31.297006-03:00",
+   "ultimo_ok": "2027-01-01T18:40:07.003048-03:00",
    "erro": null,
    "itens": 40,
    "falhas_seguidas": 0
@@ -52,7 +52,7 @@
    "nome": "Estratégia Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2027-01-01T15:00:31.763402-03:00",
+   "ultimo_ok": "2027-01-01T18:40:07.352334-03:00",
    "erro": null,
    "itens": 10,
    "falhas_seguidas": 0
@@ -61,7 +61,7 @@
    "nome": "Gran Concursos (blog)",
    "tipo": "rss",
    "status": "ok",
-   "ultimo_ok": "2027-01-01T15:00:36.262647-03:00",
+   "ultimo_ok": "2027-01-01T18:40:11.467187-03:00",
    "erro": null,
    "itens": 30,
    "falhas_seguidas": 0
@@ -70,7 +70,7 @@
    "nome": "UFMG — página de concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2027-01-01T15:00:38.041602-03:00",
+   "ultimo_ok": "2027-01-01T18:40:12.840101-03:00",
    "erro": null,
    "itens": 85,
    "falhas_seguidas": 0
@@ -79,7 +79,7 @@
    "nome": "CEFET-MG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2027-01-01T15:00:39.009743-03:00",
+   "ultimo_ok": "2027-01-01T18:40:13.563679-03:00",
    "erro": null,
    "itens": 5,
    "falhas_seguidas": 0
@@ -88,7 +88,7 @@
    "nome": "IFMG — concursos",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2027-01-01T15:00:42.462799-03:00",
+   "ultimo_ok": "2027-01-01T18:40:17.323879-03:00",
    "erro": null,
    "itens": 6,
    "falhas_seguidas": 0
@@ -97,7 +97,7 @@
    "nome": "TRT-3 — concursos de servidores",
    "tipo": "pagina",
    "status": "ok",
-   "ultimo_ok": "2027-01-01T15:00:43.112089-03:00",
+   "ultimo_ok": "2027-01-01T18:40:18.869948-03:00",
    "erro": null,
    "itens": 15,
    "falhas_seguidas": 0
@@ -113,6 +113,57 @@
   }
  ],
  "itens": [
+  {
+   "id": "e34e85087b558366",
+   "titulo": "Isenção da taxa do concurso da Receita Federal para família do CadÚnico termina na terça, 5 de janeiro, às 16h",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdWlvOWoyLU5UODc1V09NMkdZMXhZUWtRUmp4ZFlueE9MbkN2OTdPYjNyNFFqSEVkcWQtdkN1Zk9BemdIcVlnOVk1M05IaGV6ZlZ4REFSM1d0QWhMOW9iMGRfWkh3Mzd0Q3ZhSkRWT2dQWS1PakRqRmQzWER1MzlLd2s5ekxWLXBNSkxwRkczbDk3WTdNRkZScUZnRlRHSEw1UkgxVDNrX2pXdGJGZ0VzM0c2ampIMzhqY2o4c3BpbVloTktFTWRfSkh1WjgwMFhyTUxTTHpjV3k3VnhrVF9PMEZFSGU2Zw?oc=5",
+   "data": "2027-01-01T15:15:00-03:00",
+   "encontrado_em": "2027-01-01T18:40:06.227996-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Mais Minas",
+   "orgao": "Receita Federal",
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "723415bb3d433837",
+   "titulo": "Receita Federal abre inscrições nesta segunda-feira (21) para concurso com 146 vagas",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONlJoQkVHQ3lNVWlZSGxibEJvVVpFek5QbzhJSFloczNtNnhJaXhwTUxvTC00R2V1ZjY0bVVGUkhONjZEdUJnaVRucERaNjMxSjlsSUQ2WXNTRkRSc3RjYm80U01oRllHaHJTMHFCUmo4djUtb3luVm8wTk14cG1ZUzY0UW9oMHNHbUxqRmdmc1dYdXd6U256dFhlY19uRllhLXZ3ZWRWZ3Q4NDhxVlVCODRib3RQMFlJ?oc=5",
+   "data": "2026-12-21T10:02:00-03:00",
+   "encontrado_em": "2027-01-01T18:40:06.207775-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "União Metropolitana Curitiba",
+   "orgao": "Receita Federal",
+   "local": "nacional",
+   "fase": "aberto",
+   "minha_area": false,
+   "favorito": null,
+   "notificado": false,
+   "obs": "notícia não é de agora"
+  },
+  {
+   "id": "07d171c423fa7f62",
+   "titulo": "UFMG oferece 108 vagas em concurso; prazo para contestar edital termina dia 5",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOV0lfdU5NX2J4dUNQV2xKQ0tZa014dXZTckV0SnB2eFZNVFd3LUl4SnctX2JKZVJZOE85cUp6MjQ1WmFHaFIxamxzbW9wYmFfT3VGWDFzakxyZDZ0NnJuRjJZNWEzbVU2MFFzVzNlaGpLU3lMVVZqSzF2TzQxUHJJSDRSYmpvX3dMNFBjckdCTTdmYXI2MHBwcnBxRnZ5aXJyVld1LU5WSWp5RThERnlId0pZTlBscGxSa3JFYzlNaGhZMV9tU0wxaU84U0doV2FnbnZr?oc=5",
+   "data": "2027-01-01T16:02:14-03:00",
+   "encontrado_em": "2027-01-01T18:40:06.176640-03:00",
+   "fonte": "Google Notícias",
+   "veiculo": "Tribuna do Sertão",
+   "orgao": "UFMG",
+   "local": "bh",
+   "fase": null,
+   "minha_area": false,
+   "favorito": "UFMG",
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
   {
    "id": "3dd29a2b06cb5505",
    "titulo": "DPU abre concurso com 14 vagas imediatas e salário de R$ 28 mil",
@@ -5161,57 +5212,6 @@
    "favorito": null,
    "notificado": false,
    "obs": "notícia não é de agora"
-  },
-  {
-   "id": "2f6737e72ccb84e4",
-   "titulo": "Edital concurso publico Receita Federal abre 146 vagas na FGV",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOU1hFM1NDQU5wSmwwb3J3Q3JXSzNtNlhGbkk2RjlDMk52Tkh0bTZEbnk5MGRJc25RelYxU09xcXE2MnhyRmUxajdGUXBPM1VjOXdtU0k1eHNWSnY4amljQmp5dzVQc3hPUWFmTW0xLXhUbDZVMm5LQ0xNWk56bzhpYzZCX1NXZzQ?oc=5",
-   "data": "2026-12-18T21:01:20-03:00",
-   "encontrado_em": "2026-12-19T12:25:25.653101-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "tmc.com.br",
-   "orgao": "Receita Federal",
-   "local": "nacional",
-   "fase": "aberto",
-   "minha_area": false,
-   "favorito": null,
-   "notificado": false,
-   "obs": "mesmo órgão já avisado há pouco"
-  },
-  {
-   "id": "93c0114ef5be5a92",
-   "titulo": "Concurso Receita Federal: veja vagas e salários",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdXFuRXhNRW5UMmwzbVgzNnVwTEQ2c21jWlN4UzBvTkdid2dsTHVHSTdKRmlZa3VWdlVveldnZ1NNc3JBc3BmMEhYT3VRMzlHOE9lYzFsLUJRT3U0MWZMMDZ6bXNvRjQyZ2R2N2NHNUR3UEFrZ2dMbkU0SklWMTFpSE1KeXF2bllsSHN4MlRYd1I4Y0h0?oc=5",
-   "data": "2026-12-18T11:59:37-03:00",
-   "encontrado_em": "2026-12-19T12:25:25.650136-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "Administradores",
-   "orgao": "Receita Federal",
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "98a20b1240b0ab08",
-   "titulo": "Concurso Receita Federal: veja cronograma",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONTVyblZkN3ZHbXBCSVNxWTdtMlZ3ZTdwRmVFbzBzZnh2cVFHMG1Va1N6WW5mVDNqTjVMY3lMNms0QWROVTdZTG03UEh6cmtONDRGQXNFZVIwbXZRNUl2RzQ4UjlWQnVTVldWc2tUeEN3SmN6M3lvbGliOHBOZktCaW9WZFVQQ1NhN3lvUQ?oc=5",
-   "data": "2026-12-18T12:14:02-03:00",
-   "encontrado_em": "2026-12-19T12:25:25.646957-03:00",
-   "fonte": "Google Notícias",
-   "veiculo": "Administradores",
-   "orgao": "Receita Federal",
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
   }
  ]
 }
