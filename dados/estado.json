@@ -1,7 +1,7 @@
 {
  "versao": "1.0",
  "criado_em": "2026-11-30T12:52:24.347400-03:00",
- "execucoes": 98,
+ "execucoes": 99,
  "primeira_execucao_feita": true,
  "fontes_iniciadas": [
   "Google Notícias",
@@ -2416,9 +2416,111 @@
   "723415bb3d433837": "2027-01-01T18:40:06.211621-03:00",
   "42d502df1c82980c": "2027-01-01T18:40:06.211621-03:00",
   "e34e85087b558366": "2027-01-01T18:40:06.232425-03:00",
-  "d9c7916704aa9ada": "2027-01-01T18:40:06.232425-03:00"
+  "d9c7916704aa9ada": "2027-01-01T18:40:06.232425-03:00",
+  "bff8a81105204df5": "2027-01-01T22:55:45.372591-03:00",
+  "7e77ee8772d0993a": "2027-01-01T22:55:45.372591-03:00",
+  "dddaba240f8e0bbf": "2027-01-01T22:55:45.376110-03:00",
+  "c1a46d231b25ee94": "2027-01-01T22:55:45.376110-03:00",
+  "35fb92ebdc21ab5b": "2027-01-01T22:55:45.378900-03:00",
+  "497999e639bf77ba": "2027-01-01T22:55:45.378900-03:00",
+  "9186b72afba34bcb": "2027-01-01T22:55:45.390216-03:00",
+  "f992f3a73eee3ba7": "2027-01-01T22:55:45.390216-03:00",
+  "2ec96ff03124feac": "2027-01-01T22:55:45.396200-03:00",
+  "9929de6929ba3548": "2027-01-01T22:55:45.396200-03:00"
  },
  "historico": [
+  {
+   "id": "2ec96ff03124feac",
+   "titulo": "Receita Federal abre concurso para Auditor-Fiscal e Analista-Tributário; inscrições até 4 de fevereiro",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQ0d1d21VZUtGOWFSNlZTOVhFa1kxY0VVM2Q2WUZWdG4wcnJPSXNUbFY3bm9oeC0wUUpGMlhsd0JLRWtBN2pMU2NvNlRxV3p3RHVLY0FqVnplaDgtWnBsTm4zdXFua2txaEw3cEhudjdjckR0UVh2V2RtMnFyTTl4NHNsS3o5MWJ3TU5RMk5INjFVWF9sd0VBemphZzE5NkgyQm9LRGxIVXpmaWdrcUNGLVJIeHExYllYb3ZhekFuWm9CbHpoQ3V6bFp5WDJEczlOSUxCNjU1cEk?oc=5",
+   "data": "2026-12-24T10:40:06-03:00",
+   "encontrado_em": "2027-01-01T22:55:45.392673-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Paraíba Total",
+   "orgao": "Receita Federal",
+   "orgaos": [
+    "Receita Federal"
+   ],
+   "local": "nacional",
+   "fase": "aberto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "notícia não é de agora"
+  },
+  {
+   "id": "9186b72afba34bcb",
+   "titulo": "Concurso Receita Federal: como serão as provas para Auditor e Analista?",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRHpsOWM1VENDOThJMUk4M09ha01sLWQ4c0ZfWmxKVVoyY3l4Z1RZelNZamc0bXJyTi1wdlhXVUxmTWlxVS00UFd2ZUMzYkhsazB6TEdpd1JGV2pVRkl4QXRiN0kzdmtid3pqemphXzEyNTRVcjN2QmthYnltdjhfNDc0OTUtRk8yY3pMS0ZLZTZmN09XbjBRVF91Y1ZFeFNaeVpYM25WdmN0Zw?oc=5",
+   "data": "2026-12-19T05:00:00-03:00",
+   "encontrado_em": "2027-01-01T22:55:45.387165-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Magistrar",
+   "orgao": "Receita Federal",
+   "orgaos": [
+    "Receita Federal"
+   ],
+   "local": "nacional",
+   "fase": null,
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "35fb92ebdc21ab5b",
+   "titulo": "Concurso ANS: 60 vagas previstas para 2027",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zWEhaaG9SNkdlNzVMUmM5N19HcjBLWTZVQm15LVMxSVo5LTN5SnhUR2daUWMwd0tCcDA4UGZGdjAxZnFRNi1PQkR5WS12YWRpX0ZIS3g3YXROS3BjT2tKRWE0TkY1eEhnV3I2dTdVaGtJZHM?oc=5",
+   "data": "2026-12-29T12:51:25-03:00",
+   "encontrado_em": "2027-01-01T22:55:45.376350-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Monster Concursos",
+   "orgao": "Agências reguladoras",
+   "orgaos": [
+    "Agências reguladoras"
+   ],
+   "local": "nacional",
+   "fase": "previsto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "ans",
+   "favorito": null,
+   "notificado": false,
+   "obs": "fase não avisada"
+  },
+  {
+   "id": "dddaba240f8e0bbf",
+   "titulo": "IBGE abre 900 vagas: concurso no PCA 2027",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94eS03d0wwZWVaVkJoN1luWmpMUmx0MGRsQUxJX1l5YS1wOHUyeG90TWs5eC0tWS1DbWxjZE1HR2toQ1RyWjhFRzZUUmQ3OTViSlJRQUVkSXJUa0Z3dGJqOUpnQTBLY3JZR2FVNUxtQ3lNSUp5?oc=5",
+   "data": "2026-12-29T08:19:00-03:00",
+   "encontrado_em": "2027-01-01T22:55:45.373423-03:00",
+   "fonte": "Google Notícias",
+   "tipo_fonte": "google_news",
+   "veiculo": "Monster Concursos",
+   "orgao": "IBGE",
+   "orgaos": [
+    "IBGE"
+   ],
+   "local": "nacional",
+   "fase": "aberto",
+   "minha_area": false,
+   "termo_area": null,
+   "membro": "",
+   "favorito": null,
+   "notificado": false,
+   "obs": "notícia não é de agora"
+  },
   {
    "id": "e34e85087b558366",
    "titulo": "Isenção da taxa do concurso da Receita Federal para família do CadÚnico termina na terça, 5 de janeiro, às 16h",
@@ -11546,98 +11648,6 @@
    "favorito": null,
    "notificado": false,
    "obs": "fase não avisada"
-  },
-  {
-   "id": "34c85bb983ba87e9",
-   "titulo": "Concurso Receita Federal: o que estudar para Auditor-Fiscal?",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOW15elA4RXcxdlNVbDR4VkFPQ2JWTW55SmFpSVlFMkhaakNlMG1OeWRFV1FMOGZWaE9xSVJLYXl4bHc2OGwtd3VTaWNJNWxCekdmcF9EdkI3QmxKWVZmeU1sYTc4MFJjZVpjMEo2eklLRFZMdEFnbk5pRXdmQzdGZjBjellWN2FuRnF3bEZDUklRMXktYUY2UnZiNA?oc=5",
-   "data": "2026-12-16T12:34:39-03:00",
-   "encontrado_em": "2026-12-16T16:50:34.208716-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Magistrar",
-   "orgao": "Receita Federal",
-   "orgaos": [
-    "Receita Federal"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "6907ae9a9baa05e0",
-   "titulo": "Concurso Receita Federal: o que estudar para Analista-Tributário?",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWmVsUXJOVFE4Rm1kRFRSd2tsam9nZ0RTUkhIS0tSRmd2UGJobGhremNkRFNNM0k5bG1VcTdLTzJfbE53NDJKZFlJbXR4R3dOUkt1dFVNY2dKbHo1bXRfZzNnbUZYTlBrZjBCSUhpNVpGcXByWVNZcFFoSGt5S3hvbVRTbTRvelBLc3QzV1Q4R3VMRy1FRFFnUWx2N01hTnQyN0E?oc=5",
-   "data": "2026-12-16T13:51:52-03:00",
-   "encontrado_em": "2026-12-16T16:50:34.206578-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Magistrar",
-   "orgao": "Receita Federal",
-   "orgaos": [
-    "Receita Federal"
-   ],
-   "local": "nacional",
-   "fase": null,
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "3ea1c2f8986e2b96",
-   "titulo": "Concurso Receita Federal 2027: edital pode sair antes do Natal; 146 vagas e ganhos de até R$ 24,1 mil",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRnJwRVdxOTZxVnhWY05iR3lpNG1ZUWZtZ0Y4Qzlocm5iOUxWMDI3WWd0ZUFkQ2dHQUgwcW1ROFUyZm52VzhmVHItZzdKU0ZLVUJYWVZTejFpUUI0eWxqME5fRVE2QS1fUDMzNTUxNlNIM3VEZnJ4ZTZ1bTFvT0hlVjRhT1ZRWkM3dklDX0JrczFYVHl5RXV3RkkwTTVMOTFpa21OblBHbHo0MXdHdXpzSlo5MkdrQ0s4Wl9yT2MxazlmQkN4dlR2MWdRTDA?oc=5",
-   "data": "2026-12-16T15:38:33-03:00",
-   "encontrado_em": "2026-12-16T16:50:34.203661-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Proximos Concursos",
-   "orgao": "Receita Federal",
-   "orgaos": [
-    "Receita Federal"
-   ],
-   "local": "nacional",
-   "fase": "previsto",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
-  },
-  {
-   "id": "5aa8965a8f890501",
-   "titulo": "Concurso Receita Federal: edital pode sair ainda nesta semana, confirma órgão",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZzk3SUYtMXNldC1UUXZGT1E2MXlRSm1XWVE3RUJnNFk2X3JRUzNEX0hZLWtGeVhuWTZkd29sTE5ReTlwSk5FaFUwOGtLWEdHaC1EeUlFYXVJQS1ycmJiV29ObFVVNTM5TzJHMWUwZFNDUFV6dklaeG44dUg3T2lwTGVINGduZjcwSlN4SDdZcmVKMHdTdGlxcXVXc3pyTExMQ1Fjck4zVHo1QVFLZU5YbjRB?oc=5",
-   "data": "2026-12-16T16:34:13-03:00",
-   "encontrado_em": "2026-12-16T16:50:34.200779-03:00",
-   "fonte": "Google Notícias",
-   "tipo_fonte": "google_news",
-   "veiculo": "Magistrar",
-   "orgao": "Receita Federal",
-   "orgaos": [
-    "Receita Federal"
-   ],
-   "local": "nacional",
-   "fase": "previsto",
-   "minha_area": false,
-   "termo_area": null,
-   "membro": "",
-   "favorito": null,
-   "notificado": false,
-   "obs": "fase não avisada"
   }
  ],
  "avisos_recentes": {
@@ -11674,81 +11684,81 @@
   "Google Notícias": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2027-01-01T18:40:06.173887-03:00",
+   "ultima_tentativa": "2027-01-01T22:55:45.357405-03:00",
    "ok": true,
-   "ultimo_ok": "2027-01-01T18:40:06.173911-03:00",
-   "itens": 505,
+   "ultimo_ok": "2027-01-01T22:55:45.357431-03:00",
+   "itens": 499,
    "erro": null
   },
   "PCI Concursos — Sudeste (MG)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2027-01-01T18:40:06.928367-03:00",
+   "ultima_tentativa": "2027-01-01T22:55:46.131303-03:00",
    "ok": true,
-   "ultimo_ok": "2027-01-01T18:40:06.928384-03:00",
-   "itens": 523,
+   "ultimo_ok": "2027-01-01T22:55:46.131325-03:00",
+   "itens": 524,
    "erro": null
   },
   "PCI Concursos — Nacional": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2027-01-01T18:40:07.003039-03:00",
+   "ultima_tentativa": "2027-01-01T22:55:46.216786-03:00",
    "ok": true,
-   "ultimo_ok": "2027-01-01T18:40:07.003048-03:00",
+   "ultimo_ok": "2027-01-01T22:55:46.216805-03:00",
    "itens": 40,
    "erro": null
   },
   "Estratégia Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2027-01-01T18:40:07.352328-03:00",
+   "ultima_tentativa": "2027-01-01T22:55:46.595992-03:00",
    "ok": true,
-   "ultimo_ok": "2027-01-01T18:40:07.352334-03:00",
+   "ultimo_ok": "2027-01-01T22:55:46.595998-03:00",
    "itens": 10,
    "erro": null
   },
   "Gran Concursos (blog)": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2027-01-01T18:40:11.467181-03:00",
+   "ultima_tentativa": "2027-01-01T22:55:50.709770-03:00",
    "ok": true,
-   "ultimo_ok": "2027-01-01T18:40:11.467187-03:00",
+   "ultimo_ok": "2027-01-01T22:55:50.709776-03:00",
    "itens": 30,
    "erro": null
   },
   "UFMG — página de concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2027-01-01T18:40:12.840086-03:00",
+   "ultima_tentativa": "2027-01-01T22:55:52.200226-03:00",
    "ok": true,
-   "ultimo_ok": "2027-01-01T18:40:12.840101-03:00",
+   "ultimo_ok": "2027-01-01T22:55:52.200244-03:00",
    "itens": 85,
    "erro": null
   },
   "CEFET-MG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2027-01-01T18:40:13.563665-03:00",
+   "ultima_tentativa": "2027-01-01T22:55:52.917966-03:00",
    "ok": true,
-   "ultimo_ok": "2027-01-01T18:40:13.563679-03:00",
+   "ultimo_ok": "2027-01-01T22:55:52.917984-03:00",
    "itens": 5,
    "erro": null
   },
   "IFMG — concursos": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2027-01-01T18:40:17.323864-03:00",
+   "ultima_tentativa": "2027-01-01T22:55:53.854231-03:00",
    "ok": true,
-   "ultimo_ok": "2027-01-01T18:40:17.323879-03:00",
+   "ultimo_ok": "2027-01-01T22:55:53.854248-03:00",
    "itens": 6,
    "erro": null
   },
   "TRT-3 — concursos de servidores": {
    "falhas_seguidas": 0,
    "alerta_enviado": false,
-   "ultima_tentativa": "2027-01-01T18:40:18.869933-03:00",
+   "ultima_tentativa": "2027-01-01T22:55:54.073322-03:00",
    "ok": true,
-   "ultimo_ok": "2027-01-01T18:40:18.869948-03:00",
+   "ultimo_ok": "2027-01-01T22:55:54.073341-03:00",
    "itens": 15,
    "erro": null
   },
@@ -11758,16 +11768,16 @@
  },
  "ultimo_resumo_semanal": "2026-12-28T17:41:53.329997-03:00",
  "semana": {
-  "verificacoes": 13,
+  "verificacoes": 14,
   "novidades": 6
  },
  "ultima_execucao": {
-  "quando": "2027-01-01T18:40:18.873405-03:00",
+  "quando": "2027-01-01T22:55:54.076447-03:00",
   "gatilho": "schedule",
   "modo": "normal",
   "fontes_ok": 9,
   "fontes_ativas": 9,
   "notificados": 0,
-  "duracao_s": 25
+  "duracao_s": 21
  }
 }
